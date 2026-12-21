@@ -1,5 +1,7 @@
 # Desktop MRI
 
+Made with <a href="https://github.com/BackplaneWorks/Backplane"><img src="https://raw.githubusercontent.com/BackplaneWorks/Backplane/b25d653ed177773ffa354bd727b68f56671b9385/assets/icon/backplane-128.png" width="22" height="22" align="absmiddle" alt=""> <strong>Backplane</strong></a>
+
 A tabletop magnetic resonance scanner for small samples. The design pairs a **36 mT permanent magnet** with a printed frame, a hand-wound RF coil and a USB console. One motor turns the specimen while the coils stay fixed.
 
 [Quick start](#quick-start) · [Hardware](#hardware) · [1 mm study](#1-mm-study) · [How it works](#how-it-gets-depth) · [Build and safety](#before-any-build) · [File directory](#file-directory)
@@ -9,7 +11,7 @@ A tabletop magnetic resonance scanner for small samples. The design pairs a **36
 **[Watch the 15-second concept film](extra/media/desktop-mri.mp4)** · [See the mechanism](extra/media/inside.mp4) · [Open the illustrated build guide](extra/build/build-guide.pdf) · [Download the project](https://github.com/jlcjak/desktop_mri/archive/refs/heads/main.zip)
 
 > [!IMPORTANT]
-> This is an experimental design for inanimate samples. No physical MR image has been acquired. The hardware views are renders and all scan images are simulations. The design is under review. Hold off on ordering or building.
+> This prototype hasn’t been tested yet. Check [@jlcjak on X](https://x.com/jlcjak) for updates.
 
 ## Quick start
 
