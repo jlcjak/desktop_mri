@@ -1,0 +1,2041 @@
+{
+  "provenance": {
+    "board": "boards/console/console.kicad_pcb",
+    "board_sha256": "fdd54c592fb707882b2e89cbeace0b805ad7895475019e6992398b07d4ba9633",
+    "coordinates": "KiCad millimetres. Top left at (75,55). plane_nm is first F then B, relative to top left in nm.",
+    "method": "Tracks, vias and pads from kicad_edit. Filled ground polygons from GetItemsById. first is a superseded trial without zone fill, for counting centreline crossings only."
+  },
+  "outline_area_mm2": 13492.274334,
+  "back_fill_area_mm2": 13035.730103,
+  "ground_shape_count": [
+    18,
+    1
+  ],
+  "front_via_counts": [
+    160,
+    1,
+    2,
+    4,
+    3,
+    2,
+    5,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    4,
+    4,
+    4,
+    1
+  ],
+  "group_summary": {
+    "ADC data": {
+      "front_length": 153.134228,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 24.820714,
+      "missing_area": 0.0,
+      "edge_to_void": 0.247,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "ADC clock": {
+      "front_length": 24.871782,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 4.017734,
+      "missing_area": 0.0,
+      "edge_to_void": 0.247,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "USB data": {
+      "front_length": 59.709748,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 33.345821,
+      "missing_area": 0.0,
+      "edge_to_void": 0.344412,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "Oscillator": {
+      "front_length": 24.063689,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 3.908112,
+      "missing_area": 0.0,
+      "edge_to_void": 0.35,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "Flash": {
+      "front_length": 91.883983,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 14.810184,
+      "missing_area": 0.0,
+      "edge_to_void": 0.310937,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "Transmit": {
+      "front_length": 201.391671,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 36.324669,
+      "missing_area": 0.0,
+      "edge_to_void": 0.311918,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "Receive": {
+      "front_length": 71.951683,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 14.862837,
+      "missing_area": 0.0,
+      "edge_to_void": 0.62,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "Gain and coupling": {
+      "front_length": 38.599149,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 7.829217,
+      "missing_area": 0.0,
+      "edge_to_void": 0.45333,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "ADC references": {
+      "front_length": 70.184053,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 14.658651,
+      "missing_area": 0.0,
+      "edge_to_void": 0.535862,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "Control": {
+      "front_length": 370.025211,
+      "back_length": 55.089404,
+      "via_count": 16,
+      "centreline_gap": 16.145627,
+      "area": 65.252032,
+      "missing_area": 3.024176,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 95.365391,
+      "missing_excluding_ground_drill": 3.024176,
+      "back_gap_length": 27.245786,
+      "max_via_to_nearest_ground_via": 9.2358
+    },
+    "Resonator": {
+      "front_length": 73.079515,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 10.984499,
+      "area": 46.355526,
+      "missing_area": 7.531645,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 83.752434,
+      "missing_excluding_ground_drill": 7.531645,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "Monitor": {
+      "front_length": 15.318986,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 3.282636,
+      "missing_area": 0.0,
+      "edge_to_void": 2.048139,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "Motor": {
+      "front_length": 208.227464,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 22.627971,
+      "area": 33.474758,
+      "missing_area": 3.680332,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 89.005649,
+      "missing_excluding_ground_drill": 3.680332,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "Gradients": {
+      "front_length": 114.096208,
+      "back_length": 40.104581,
+      "via_count": 0,
+      "centreline_gap": 11.339844,
+      "area": 70.094057,
+      "missing_area": 8.423298,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 87.982864,
+      "missing_excluding_ground_drill": 8.423298,
+      "back_gap_length": 7.018321,
+      "max_via_to_nearest_ground_via": null
+    },
+    "Power": {
+      "front_length": 520.944044,
+      "back_length": 20.52,
+      "via_count": 7,
+      "centreline_gap": 18.25988,
+      "area": 210.878917,
+      "missing_area": 7.875199,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 96.265535,
+      "missing_excluding_ground_drill": 7.875199,
+      "back_gap_length": 9.745636,
+      "max_via_to_nearest_ground_via": 4.693826
+    },
+    "Service": {
+      "front_length": 49.722743,
+      "back_length": 44.052731,
+      "via_count": 8,
+      "centreline_gap": 5.128416,
+      "area": 8.271984,
+      "missing_area": 0.9212,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 88.86361,
+      "missing_excluding_ground_drill": 0.9212,
+      "back_gap_length": 31.477096,
+      "max_via_to_nearest_ground_via": 8.990239
+    }
+  },
+  "net_summary": {
+    "+1V1": {
+      "front_length": 20.167378,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 2.966591,
+      "area": 3.994708,
+      "missing_area": 0.577464,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 85.544271,
+      "missing_excluding_ground_drill": 0.577464,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "+3V3": {
+      "front_length": 96.488716,
+      "back_length": 4.62,
+      "via_count": 3,
+      "centreline_gap": 9.61929,
+      "area": 19.739295,
+      "missing_area": 1.975203,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 89.99355,
+      "missing_excluding_ground_drill": 1.975203,
+      "back_gap_length": 3.421,
+      "max_via_to_nearest_ground_via": 1.99
+    },
+    "+3V3A": {
+      "front_length": 133.073887,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 38.574938,
+      "missing_area": 0.0,
+      "edge_to_void": 0.355,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "+5V": {
+      "front_length": 151.275166,
+      "back_length": 15.9,
+      "via_count": 4,
+      "centreline_gap": 4.153501,
+      "area": 118.767994,
+      "missing_area": 4.268962,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 96.405629,
+      "missing_excluding_ground_drill": 4.268962,
+      "back_gap_length": 6.324636,
+      "max_via_to_nearest_ground_via": 4.693826
+    },
+    "/AC1": {
+      "front_length": 1.9,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.411394,
+      "missing_area": 0.0,
+      "edge_to_void": 2.175,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/AC2": {
+      "front_length": 1.9,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.411394,
+      "missing_area": 0.0,
+      "edge_to_void": 2.175,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/AC3": {
+      "front_length": 1.9,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.411394,
+      "missing_area": 0.0,
+      "edge_to_void": 2.175,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/A_MID": {
+      "front_length": 0.0,
+      "back_length": 21.284062,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.0,
+      "missing_area": 0.0,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": null,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 4.471202,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/BOOT": {
+      "front_length": 20.470119,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 3.294892,
+      "missing_area": 0.0,
+      "edge_to_void": 1.509013,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/CC1": {
+      "front_length": 3.652361,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.60433,
+      "missing_area": 0.0,
+      "edge_to_void": 1.158655,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/CC2": {
+      "front_length": 3.445254,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.571193,
+      "missing_area": 0.0,
+      "edge_to_void": 1.180177,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/CSEL0": {
+      "front_length": 3.05,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.070499,
+      "area": 2.112542,
+      "missing_area": 0.78357,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 62.908648,
+      "missing_excluding_ground_drill": 0.78357,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/CSEL1": {
+      "front_length": 3.05,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.0705,
+      "area": 2.112542,
+      "missing_area": 0.776041,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 63.265055,
+      "missing_excluding_ground_drill": 0.776041,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/CSEL2": {
+      "front_length": 3.05,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.0705,
+      "area": 2.112542,
+      "missing_area": 0.776041,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 63.265055,
+      "missing_excluding_ground_drill": 0.776041,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/CSEL3": {
+      "front_length": 3.05,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.0705,
+      "area": 2.112542,
+      "missing_area": 0.776041,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 63.265055,
+      "missing_excluding_ground_drill": 0.776041,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/CSEL4": {
+      "front_length": 3.05,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.0705,
+      "area": 2.112542,
+      "missing_area": 0.776041,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 63.265055,
+      "missing_excluding_ground_drill": 0.776041,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/CSEL5": {
+      "front_length": 3.05,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.0705,
+      "area": 2.112542,
+      "missing_area": 0.776041,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 63.265055,
+      "missing_excluding_ground_drill": 0.776041,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/DC": {
+      "front_length": 2.6625,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.520499,
+      "area": 1.880042,
+      "missing_area": 1.05357,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 43.96027,
+      "missing_excluding_ground_drill": 1.05357,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/DIV": {
+      "front_length": 6.186701,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.331206,
+      "missing_area": 0.0,
+      "edge_to_void": 2.28,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/DM": {
+      "front_length": 19.312152,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 13.924422,
+      "missing_area": 0.0,
+      "edge_to_void": 0.344412,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/DP": {
+      "front_length": 20.139397,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 14.059241,
+      "missing_area": 0.0,
+      "edge_to_void": 0.35,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/DRIVE": {
+      "front_length": 4.195526,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.778531,
+      "missing_area": 0.0,
+      "edge_to_void": 1.275,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/FB1": {
+      "front_length": 8.59099,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.748938,
+      "missing_area": 0.0,
+      "edge_to_void": 2.165036,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/FB2": {
+      "front_length": 8.59099,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.748938,
+      "missing_area": 0.0,
+      "edge_to_void": 2.165036,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/FB3": {
+      "front_length": 8.59099,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.748938,
+      "missing_area": 0.0,
+      "edge_to_void": 1.889081,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/FUSED": {
+      "front_length": 4.425,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.937542,
+      "missing_area": 0.0,
+      "edge_to_void": 2.178831,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/GATE_A": {
+      "front_length": 8.547588,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.387148,
+      "missing_area": 0.0,
+      "edge_to_void": 0.592012,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/GATE_T": {
+      "front_length": 8.547588,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.387148,
+      "missing_area": 0.0,
+      "edge_to_void": 0.592012,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/GREEN": {
+      "front_length": 2.1175,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.406579,
+      "missing_area": 0.0,
+      "edge_to_void": 2.197705,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/IN1": {
+      "front_length": 4.393752,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.907338,
+      "missing_area": 0.0,
+      "edge_to_void": 1.205387,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/IN2": {
+      "front_length": 4.393752,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.907338,
+      "missing_area": 0.0,
+      "edge_to_void": 1.205387,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/IN3": {
+      "front_length": 4.393752,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.907338,
+      "missing_area": 0.0,
+      "edge_to_void": 1.205387,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/LIM": {
+      "front_length": 3.075,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.680361,
+      "missing_area": 0.0,
+      "edge_to_void": 2.875,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/PEAK": {
+      "front_length": 9.132285,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.95143,
+      "missing_area": 0.0,
+      "edge_to_void": 2.048139,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/PH1": {
+      "front_length": 12.754889,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.155499,
+      "area": 2.060735,
+      "missing_area": 0.194926,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 90.540957,
+      "missing_excluding_ground_drill": 0.194926,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/PH2": {
+      "front_length": 12.679594,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.0305,
+      "area": 2.048687,
+      "missing_area": 0.174926,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 91.461561,
+      "missing_excluding_ground_drill": 0.174926,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/PH3": {
+      "front_length": 13.189077,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.0305,
+      "area": 2.130205,
+      "missing_area": 0.174926,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 91.788305,
+      "missing_excluding_ground_drill": 0.174926,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/PH4": {
+      "front_length": 13.69856,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.0305,
+      "area": 2.211722,
+      "missing_area": 0.174926,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 92.090963,
+      "missing_excluding_ground_drill": 0.174926,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/SEND": {
+      "front_length": 7.0875,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.5205,
+      "area": 4.535042,
+      "missing_area": 1.053571,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 76.768222,
+      "missing_excluding_ground_drill": 1.053571,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/TERM": {
+      "front_length": 4.051179,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.667862,
+      "missing_area": 0.0,
+      "edge_to_void": 0.45333,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/TX_EN": {
+      "front_length": 90.296193,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 16.278037,
+      "missing_area": 0.0,
+      "edge_to_void": 1.23,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/TX_IN": {
+      "front_length": 97.771002,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 17.623326,
+      "missing_area": 0.0,
+      "edge_to_void": 0.511612,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/T_MID": {
+      "front_length": 0.0,
+      "back_length": 18.820519,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.0,
+      "missing_area": 0.0,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": null,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 2.547119,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/VAMP1": {
+      "front_length": 6.731003,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.376722,
+      "missing_area": 0.0,
+      "edge_to_void": 1.082948,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/VAMP2": {
+      "front_length": 6.731003,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.376722,
+      "missing_area": 0.0,
+      "edge_to_void": 2.185,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/VAMP3": {
+      "front_length": 6.731003,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.376722,
+      "missing_area": 0.0,
+      "edge_to_void": 2.185,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/VIN": {
+      "front_length": 5.857475,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.200301,
+      "missing_area": 0.0,
+      "edge_to_void": 1.079481,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "/XTAL": {
+      "front_length": 5.466726,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.893252,
+      "missing_area": 0.0,
+      "edge_to_void": 1.575049,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "AD0": {
+      "front_length": 5.772603,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.943569,
+      "missing_area": 0.0,
+      "edge_to_void": 1.136967,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "AD1": {
+      "front_length": 5.3791,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.880608,
+      "missing_area": 0.0,
+      "edge_to_void": 1.541024,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "AD2": {
+      "front_length": 4.985597,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.817648,
+      "missing_area": 0.0,
+      "edge_to_void": 2.061098,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "AD3": {
+      "front_length": 4.592094,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.754687,
+      "missing_area": 0.0,
+      "edge_to_void": 1.117038,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "AD4": {
+      "front_length": 4.488541,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.738119,
+      "missing_area": 0.0,
+      "edge_to_void": 1.098313,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "AD5": {
+      "front_length": 4.882044,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.801079,
+      "missing_area": 0.0,
+      "edge_to_void": 1.541024,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "AD6": {
+      "front_length": 5.275547,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.86404,
+      "missing_area": 0.0,
+      "edge_to_void": 1.891215,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "AD7": {
+      "front_length": 5.669049,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.927,
+      "missing_area": 0.0,
+      "edge_to_void": 1.832767,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "ADC_CLK": {
+      "front_length": 15.19622,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.449831,
+      "missing_area": 0.0,
+      "edge_to_void": 1.136967,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "A_RET": {
+      "front_length": 32.232213,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 4.4915,
+      "area": 22.240824,
+      "missing_area": 3.235674,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 85.451643,
+      "missing_excluding_ground_drill": 3.235674,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "A_SRC": {
+      "front_length": 13.087121,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.0705,
+      "area": 9.259632,
+      "missing_area": 0.898285,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 90.298917,
+      "missing_excluding_ground_drill": 0.898285,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "BIAS": {
+      "front_length": 51.169839,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 10.771479,
+      "missing_area": 0.0,
+      "edge_to_void": 0.624013,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "BIT0": {
+      "front_length": 14.394354,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.323049,
+      "missing_area": 0.0,
+      "edge_to_void": 0.247,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "BIT1": {
+      "front_length": 13.897298,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.24352,
+      "missing_area": 0.0,
+      "edge_to_void": 0.247,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "BIT2": {
+      "front_length": 13.400242,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.163991,
+      "missing_area": 0.0,
+      "edge_to_void": 0.247,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "BIT3": {
+      "front_length": 12.903185,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.084462,
+      "missing_area": 0.0,
+      "edge_to_void": 0.247,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "BIT4": {
+      "front_length": 13.669481,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.207069,
+      "missing_area": 0.0,
+      "edge_to_void": 0.247,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "BIT5": {
+      "front_length": 14.166537,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.286598,
+      "missing_area": 0.0,
+      "edge_to_void": 0.247,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "BIT6": {
+      "front_length": 14.663593,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.366127,
+      "missing_area": 0.0,
+      "edge_to_void": 0.247,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "BIT7": {
+      "front_length": 14.994964,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.419147,
+      "missing_area": 0.0,
+      "edge_to_void": 0.286561,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "CLIP": {
+      "front_length": 23.664692,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 4.999958,
+      "missing_area": 0.0,
+      "edge_to_void": 0.62,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "CLK_SRC": {
+      "front_length": 9.675561,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.567903,
+      "missing_area": 0.0,
+      "edge_to_void": 0.247,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "CS": {
+      "front_length": 21.158115,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 3.395399,
+      "missing_area": 0.0,
+      "edge_to_void": 0.310937,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "G_A": {
+      "front_length": 47.541747,
+      "back_length": 6.180113,
+      "via_count": 2,
+      "centreline_gap": 0.977569,
+      "area": 8.295279,
+      "missing_area": 0.200426,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 97.583852,
+      "missing_excluding_ground_drill": 0.200426,
+      "back_gap_length": 2.49118,
+      "max_via_to_nearest_ground_via": 3.943872
+    },
+    "G_T": {
+      "front_length": 61.94226,
+      "back_length": 6.180113,
+      "via_count": 2,
+      "centreline_gap": 1.696876,
+      "area": 10.879184,
+      "missing_area": 0.315161,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 97.103081,
+      "missing_excluding_ground_drill": 0.315161,
+      "back_gap_length": 2.49118,
+      "max_via_to_nearest_ground_via": 3.258071
+    },
+    "IO0": {
+      "front_length": 11.159734,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.80551,
+      "missing_area": 0.0,
+      "edge_to_void": 0.557,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "IO1": {
+      "front_length": 17.401794,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.803821,
+      "missing_area": 0.0,
+      "edge_to_void": 0.387,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "IO2": {
+      "front_length": 15.353188,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.476323,
+      "missing_area": 0.0,
+      "edge_to_void": 0.44935,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "IO3": {
+      "front_length": 14.136546,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.281381,
+      "missing_area": 0.0,
+      "edge_to_void": 0.49,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "JACK_N": {
+      "front_length": 111.475661,
+      "back_length": 15.4,
+      "via_count": 4,
+      "centreline_gap": 4.756127,
+      "area": 19.866057,
+      "missing_area": 0.892689,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 95.506459,
+      "missing_excluding_ground_drill": 0.892689,
+      "back_gap_length": 6.48011,
+      "max_via_to_nearest_ground_via": 9.136706
+    },
+    "LED": {
+      "front_length": 2.027432,
+      "back_length": 9.926408,
+      "via_count": 2,
+      "centreline_gap": 0.982215,
+      "area": 0.39367,
+      "missing_area": 0.188575,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 52.098268,
+      "missing_excluding_ground_drill": 0.188575,
+      "back_gap_length": 4.829939,
+      "max_via_to_nearest_ground_via": 4.410215
+    },
+    "M1": {
+      "front_length": 40.600013,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 3.00379,
+      "area": 6.515676,
+      "missing_area": 0.480606,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 92.623843,
+      "missing_excluding_ground_drill": 0.480606,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "M2": {
+      "front_length": 38.537119,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 3.786288,
+      "area": 6.185612,
+      "missing_area": 0.605806,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 90.206206,
+      "missing_excluding_ground_drill": 0.605806,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "M3": {
+      "front_length": 38.21635,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 6.01666,
+      "area": 6.134289,
+      "missing_area": 0.972572,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 84.145319,
+      "missing_excluding_ground_drill": 0.972572,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "M4": {
+      "front_length": 38.551863,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 5.574233,
+      "area": 6.187832,
+      "missing_area": 0.901644,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 85.428753,
+      "missing_excluding_ground_drill": 0.901644,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "OUT1": {
+      "front_length": 11.403559,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.311015,
+      "missing_area": 0.0,
+      "edge_to_void": 1.205387,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "OUT2": {
+      "front_length": 11.403559,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.311015,
+      "missing_area": 0.0,
+      "edge_to_void": 1.205387,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "OUT3": {
+      "front_length": 6.441143,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.318532,
+      "missing_area": 0.0,
+      "edge_to_void": 1.205387,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "RESET": {
+      "front_length": 10.924571,
+      "back_length": 17.099192,
+      "via_count": 2,
+      "centreline_gap": 1.091902,
+      "area": 1.787944,
+      "missing_area": 0.204686,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 88.551901,
+      "missing_excluding_ground_drill": 0.204686,
+      "back_gap_length": 9.805425,
+      "max_via_to_nearest_ground_via": 8.990239
+    },
+    "RF_ARM": {
+      "front_length": 14.505601,
+      "back_length": 2.021076,
+      "via_count": 2,
+      "centreline_gap": 0.965646,
+      "area": 2.360675,
+      "missing_area": 0.174286,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 92.61713,
+      "missing_excluding_ground_drill": 0.174286,
+      "back_gap_length": 2.021076,
+      "max_via_to_nearest_ground_via": 1.308835
+    },
+    "RF_BIT": {
+      "front_length": 13.324476,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.423305,
+      "missing_area": 0.0,
+      "edge_to_void": 0.311918,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "RX_EN": {
+      "front_length": 24.000179,
+      "back_length": 7.980507,
+      "via_count": 2,
+      "centreline_gap": 0.999303,
+      "area": 3.877301,
+      "missing_area": 0.179512,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 95.370188,
+      "missing_excluding_ground_drill": 0.179512,
+      "back_gap_length": 6.481815,
+      "max_via_to_nearest_ground_via": 1.632491
+    },
+    "SCK": {
+      "front_length": 12.674605,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.04775,
+      "missing_area": 0.0,
+      "edge_to_void": 0.557,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "SWCLK": {
+      "front_length": 4.218921,
+      "back_length": 7.353911,
+      "via_count": 2,
+      "centreline_gap": 1.687214,
+      "area": 0.714951,
+      "missing_area": 0.289463,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 59.512924,
+      "missing_excluding_ground_drill": 0.289463,
+      "back_gap_length": 7.353911,
+      "max_via_to_nearest_ground_via": 2.837199
+    },
+    "SWDIO": {
+      "front_length": 2.866584,
+      "back_length": 9.673221,
+      "via_count": 2,
+      "centreline_gap": 1.367085,
+      "area": 0.498425,
+      "missing_area": 0.238477,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 52.153784,
+      "missing_excluding_ground_drill": 0.238477,
+      "back_gap_length": 9.487821,
+      "max_via_to_nearest_ground_via": 2.755949
+    },
+    "TANK": {
+      "front_length": 43.496489,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 3.041,
+      "area": 26.366704,
+      "missing_area": 1.814299,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 93.118978,
+      "missing_excluding_ground_drill": 1.814299,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "TUNE": {
+      "front_length": 110.559764,
+      "back_length": 17.327595,
+      "via_count": 4,
+      "centreline_gap": 6.750106,
+      "area": 19.973537,
+      "missing_area": 1.262102,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 93.681128,
+      "missing_excluding_ground_drill": 1.262102,
+      "back_gap_length": 7.280425,
+      "max_via_to_nearest_ground_via": 9.2358
+    },
+    "T_RET": {
+      "front_length": 40.644197,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 4.582344,
+      "area": 27.950896,
+      "missing_area": 3.294945,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 88.211667,
+      "missing_excluding_ground_drill": 3.294945,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "T_SRC": {
+      "front_length": 11.0375,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 1.1955,
+      "area": 7.868409,
+      "missing_area": 0.994394,
+      "edge_to_void": 0,
+      "front_area_over_ground_pct": 87.362192,
+      "missing_excluding_ground_drill": 0.994394,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "USB_N": {
+      "front_length": 9.096257,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.377339,
+      "missing_area": 0.0,
+      "edge_to_void": 0.527,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "USB_P": {
+      "front_length": 11.161943,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.984821,
+      "missing_area": 0.0,
+      "edge_to_void": 0.500059,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "VBUS": {
+      "front_length": 92.658387,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 20.854233,
+      "missing_area": 0.0,
+      "edge_to_void": 0.27941,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "VRB": {
+      "front_length": 5.274784,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.085801,
+      "missing_area": 0.0,
+      "edge_to_void": 1.23846,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "VRM": {
+      "front_length": 5.546067,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.139953,
+      "missing_area": 0.0,
+      "edge_to_void": 0.535862,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "VRT": {
+      "front_length": 8.193364,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 1.661418,
+      "missing_area": 0.0,
+      "edge_to_void": 1.394013,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "XIN": {
+      "front_length": 13.5291,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 2.184329,
+      "missing_area": 0.0,
+      "edge_to_void": 0.35,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    },
+    "XOUT": {
+      "front_length": 5.067863,
+      "back_length": 0.0,
+      "via_count": 0,
+      "centreline_gap": 0.0,
+      "area": 0.830531,
+      "missing_area": 0.0,
+      "edge_to_void": 0.771217,
+      "front_area_over_ground_pct": 100.0,
+      "missing_excluding_ground_drill": 0.0,
+      "back_gap_length": 0.0,
+      "max_via_to_nearest_ground_via": null
+    }
+  },
+  "coverage_with_extra_width_on_each_side_pct": {
+    "ADC data": {
+      "0.0": 100.0,
+      "0.25": 99.998687,
+      "0.5": 99.382237,
+      "1.51": 97.946645
+    },
+    "ADC clock": {
+      "0.0": 100.0,
+      "0.25": 99.999003,
+      "0.5": 99.373987,
+      "1.51": 97.308134
+    },
+    "USB data": {
+      "0.0": 100.0,
+      "0.25": 100.0,
+      "0.5": 100.0,
+      "1.51": 98.64639
+    },
+    "Oscillator": {
+      "0.0": 100.0,
+      "0.25": 100.0,
+      "0.5": 100.0,
+      "1.51": 98.540935
+    },
+    "Flash": {
+      "0.0": 100.0,
+      "0.25": 100.0,
+      "0.5": 99.821926,
+      "1.51": 97.338452
+    },
+    "Transmit": {
+      "0.0": 100.0,
+      "0.25": 100.0,
+      "0.5": 99.967894,
+      "1.51": 99.471908
+    },
+    "Receive": {
+      "0.0": 100.0,
+      "0.25": 100.0,
+      "0.5": 100.0,
+      "1.51": 100.0
+    }
+  },
+  "first_front_vs_back": {
+    "+3V3": [
+      "+1V1",
+      "LED",
+      "RESET",
+      "RX_EN",
+      "SWDIO"
+    ],
+    "/GREEN": [
+      "LED"
+    ],
+    "ADC_CLK": [
+      "RX_EN"
+    ],
+    "A_RET": [
+      "/A_MID"
+    ],
+    "BIT0": [
+      "RX_EN"
+    ],
+    "BIT1": [
+      "RX_EN"
+    ],
+    "BIT2": [
+      "RX_EN"
+    ],
+    "BIT3": [
+      "RX_EN"
+    ],
+    "BIT4": [
+      "RX_EN"
+    ],
+    "BIT5": [
+      "RX_EN"
+    ],
+    "CS": [
+      "+3V3"
+    ],
+    "IO0": [
+      "+1V1",
+      "+3V3"
+    ],
+    "IO1": [
+      "+1V1",
+      "+3V3"
+    ],
+    "IO2": [
+      "+1V1",
+      "+3V3"
+    ],
+    "IO3": [
+      "+1V1",
+      "+3V3"
+    ],
+    "RF_ARM": [
+      "+3V3"
+    ],
+    "RF_BIT": [
+      "+3V3"
+    ],
+    "SCK": [
+      "+1V1",
+      "+3V3"
+    ],
+    "T_RET": [
+      "/A_MID"
+    ],
+    "USB_N": [
+      "+1V1"
+    ],
+    "USB_P": [
+      "+1V1"
+    ],
+    "VBUS": [
+      "RX_EN"
+    ],
+    "XIN": [
+      "+3V3"
+    ],
+    "XOUT": [
+      "+3V3"
+    ]
+  },
+  "final_front_vs_back": {
+    "+1V1": [
+      "+3V3",
+      "RESET"
+    ],
+    "+3V3": [
+      "LED",
+      "RESET",
+      "RX_EN",
+      "TUNE"
+    ],
+    "+5V": [
+      "JACK_N"
+    ],
+    "A_RET": [
+      "+5V",
+      "/A_MID"
+    ],
+    "G_T": [
+      "RF_ARM"
+    ],
+    "JACK_N": [
+      "G_A",
+      "G_T",
+      "TUNE"
+    ],
+    "M1": [
+      "JACK_N",
+      "RESET",
+      "SWDIO",
+      "TUNE"
+    ],
+    "M2": [
+      "JACK_N",
+      "RESET",
+      "SWCLK",
+      "SWDIO",
+      "TUNE"
+    ],
+    "M3": [
+      "JACK_N",
+      "RESET",
+      "SWCLK",
+      "TUNE"
+    ],
+    "M4": [
+      "JACK_N",
+      "RESET",
+      "SWCLK",
+      "TUNE"
+    ],
+    "SWCLK": [
+      "RESET"
+    ],
+    "SWDIO": [
+      "SWCLK"
+    ],
+    "TUNE": [
+      "G_A",
+      "G_T",
+      "JACK_N",
+      "LED",
+      "RESET",
+      "SWDIO"
+    ],
+    "T_RET": [
+      "+5V",
+      "/A_MID"
+    ]
+  },
+  "critical_first": 18,
+  "critical_final": 0,
+  "track_separations": {
+    "ADC clock vs USB data": {
+      "mm": 4.446831,
+      "route1": "CLK_SRC",
+      "route2": "USB_P"
+    },
+    "ADC clock vs Receive": {
+      "mm": 6.403175,
+      "route1": "ADC_CLK",
+      "route2": "/VIN"
+    },
+    "ADC clock vs ADC data": {
+      "mm": 0.24,
+      "route1": "CLK_SRC",
+      "route2": "BIT0"
+    },
+    "Receive vs Transmit": {
+      "mm": 6.931179,
+      "route1": "CLIP",
+      "route2": "/TX_IN"
+    },
+    "Receive vs Flash": {
+      "mm": 20.313772,
+      "route1": "/VIN",
+      "route2": "CS"
+    },
+    "Receive vs ADC data": {
+      "mm": 5.545,
+      "route1": "/VIN",
+      "route2": "AD3"
+    },
+    "Receive vs Gradients": {
+      "mm": 24.803818,
+      "route1": "/IN2",
+      "route2": "T_RET"
+    },
+    "Receive vs Motor": {
+      "mm": 30.117038,
+      "route1": "/VIN",
+      "route2": "M4"
+    },
+    "Receive vs Control": {
+      "mm": 10.60332,
+      "route1": "CLIP",
+      "route2": "TUNE"
+    }
+  },
+  "lane_lengths_no_resistor_mm": {
+    "0": 20.166957,
+    "1": 19.276398,
+    "2": 18.385839,
+    "3": 17.495279,
+    "4": 18.158022,
+    "5": 19.048581,
+    "6": 19.93914,
+    "7": 20.664013
+  },
+  "ADC_data_spread_mm": 3.168734,
+  "usb_to_connector_mm": {
+    "A": {
+      "D+": 32.951339,
+      "D-": 29.087422,
+      "difference_mm": 3.863917,
+      "skew_ps_at_7ps_per_mm": 27.047422
+    },
+    "B": {
+      "D+": 30.324785,
+      "D-": 28.2591,
+      "difference_mm": 2.065685,
+      "skew_ps_at_7ps_per_mm": 14.459798
+    }
+  },
+  "main_guard_min_median_max_mm": [
+    0.1805,
+    0.1805,
+    1.561943
+  ],
+  "gnd_vias": 199,
+  "same_net_min_drill_edge_to_pad": {
+    "reference": "U3.57",
+    "margin_mm": 0.15
+  },
+  "closest_ground_via_to_pin": {
+    "U1.2": {
+      "hole_centre_mm": 1.0375,
+      "point_near_via": [
+        138.1,
+        29.0
+      ]
+    },
+    "U10.5": {
+      "hole_centre_mm": 1.495008,
+      "point_near_via": [
+        104.37,
+        63.02
+      ]
+    },
+    "U10.6": {
+      "hole_centre_mm": 1.495008,
+      "point_near_via": [
+        103.09,
+        63.02
+      ]
+    },
+    "U10.7": {
+      "hole_centre_mm": 1.495008,
+      "point_near_via": [
+        101.82,
+        63.02
+      ]
+    },
+    "U10.8": {
+      "hole_centre_mm": 1.402016,
+      "point_near_via": [
+        99.3,
+        60.9
+      ]
+    },
+    "U2.2": {
+      "hole_centre_mm": 1.1225,
+      "point_near_via": [
+        105.26,
+        10.0
+      ]
+    },
+    "U3.19": {
+      "hole_centre_mm": 0.955775,
+      "point_near_via": [
+        118.75,
+        32.36
+      ]
+    },
+    "U3.57": {
+      "hole_centre_mm": 2.035412,
+      "point_near_via": [
+        119.27,
+        26.1
+      ]
+    },
+    "U4.4": {
+      "hole_centre_mm": 1.095071,
+      "point_near_via": [
+        110.2,
+        15.0
+      ]
+    },
+    "U5.4": {
+      "hole_centre_mm": 2.101773,
+      "point_near_via": [
+        27.64,
+        25.39
+      ]
+    },
+    "U5.5": {
+      "hole_centre_mm": 0.918069,
+      "point_near_via": [
+        28.82,
+        22.45
+      ]
+    },
+    "U6.2": {
+      "hole_centre_mm": 1.1025,
+      "point_near_via": [
+        44.0,
+        25.76
+      ]
+    },
+    "U7.2": {
+      "hole_centre_mm": 1.1025,
+      "point_near_via": [
+        61.0,
+        25.76
+      ]
+    },
+    "U8.2": {
+      "hole_centre_mm": 1.1025,
+      "point_near_via": [
+        78.0,
+        25.76
+      ]
+    },
+    "U9.2": {
+      "hole_centre_mm": 2.265928,
+      "point_near_via": [
+        93.3,
+        27.02
+      ]
+    },
+    "U9.5": {
+      "hole_centre_mm": 1.162511,
+      "point_near_via": [
+        93.3,
+        27.02
+      ]
+    },
+    "U9.7": {
+      "hole_centre_mm": 1.162511,
+      "point_near_via": [
+        93.3,
+        28.32
+      ]
+    },
+    "U9.8": {
+      "hole_centre_mm": 1.192322,
+      "point_near_via": [
+        93.3,
+        29.24
+      ]
+    },
+    "U9.11": {
+      "hole_centre_mm": 2.047103,
+      "point_near_via": [
+        93.3,
+        29.24
+      ]
+    },
+    "U9.17": {
+      "hole_centre_mm": 1.2025,
+      "point_near_via": [
+        96.66,
+        28.975
+      ]
+    },
+    "U9.23": {
+      "hole_centre_mm": 1.2025,
+      "point_near_via": [
+        96.66,
+        25.075
+      ]
+    }
+  }
+}

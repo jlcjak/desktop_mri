@@ -1,0 +1,281 @@
+{
+  "method": "Median-spread magnet realization, actual B1, finite 41/82 us pulses, refocused echo pathway, linear common thermal drift sampled at view starts, ideal further stability within each view. No common-mode pickup. Calibrate at the first view. Independent Gaussian I/Q window noise. Results for survivors are 10/50/90th percentiles. Limits and failure counts matter as much as the survivors. This cannot validate thermal stability or identify MR.",
+  "cases": [
+    {
+      "preset": "control",
+      "temperature_ramp_K": 0.0,
+      "noise_multiplier": 1.0,
+      "attempts": 160,
+      "stops": 0,
+      "last_view_dropouts": 0,
+      "last_reference_SNR_without_tracking": 11.36,
+      "last_reference_SNR_with_tracking": [
+        11.29,
+        11.36,
+        11.37
+      ],
+      "absolute_residual_Hz": [
+        29.9,
+        162.5,
+        393.3
+      ],
+      "carrier_change_Hz": [
+        -147.0,
+        112.5,
+        374.2
+      ],
+      "untrusted_references": 14
+    },
+    {
+      "preset": "control",
+      "temperature_ramp_K": 1.0,
+      "noise_multiplier": 1.0,
+      "attempts": 160,
+      "stops": 0,
+      "last_view_dropouts": 0,
+      "last_reference_SNR_without_tracking": 8.69,
+      "last_reference_SNR_with_tracking": [
+        10.99,
+        11.24,
+        11.35
+      ],
+      "absolute_residual_Hz": [
+        307.8,
+        561.5,
+        866.8
+      ],
+      "carrier_change_Hz": [
+        -1858.2,
+        -1604.5,
+        -1299.2
+      ],
+      "untrusted_references": 14
+    },
+    {
+      "preset": "control",
+      "temperature_ramp_K": 2.0,
+      "noise_multiplier": 1.0,
+      "attempts": 160,
+      "stops": 0,
+      "last_view_dropouts": 0,
+      "last_reference_SNR_without_tracking": 3.23,
+      "last_reference_SNR_with_tracking": [
+        10.37,
+        10.8,
+        11.07
+      ],
+      "absolute_residual_Hz": [
+        787.8,
+        1032.0,
+        1332.2
+      ],
+      "carrier_change_Hz": [
+        -3544.2,
+        -3300.0,
+        -2999.8
+      ],
+      "untrusted_references": 14
+    },
+    {
+      "preset": "control",
+      "temperature_ramp_K": 0.0,
+      "noise_multiplier": 2.0,
+      "attempts": 160,
+      "stops": 130,
+      "last_view_dropouts": 0,
+      "last_reference_SNR_without_tracking": 5.68,
+      "last_reference_SNR_with_tracking": [
+        5.6,
+        5.66,
+        5.68
+      ],
+      "absolute_residual_Hz": [
+        81.1,
+        277.5,
+        565.4
+      ],
+      "carrier_change_Hz": [
+        -258.2,
+        229.5,
+        522.2
+      ],
+      "untrusted_references": 517
+    },
+    {
+      "preset": "control",
+      "temperature_ramp_K": 1.0,
+      "noise_multiplier": 2.0,
+      "attempts": 160,
+      "stops": 144,
+      "last_view_dropouts": 0,
+      "last_reference_SNR_without_tracking": 4.34,
+      "last_reference_SNR_with_tracking": [
+        5.09,
+        5.51,
+        5.59
+      ],
+      "absolute_residual_Hz": [
+        655.5,
+        834.0,
+        1431.0
+      ],
+      "carrier_change_Hz": [
+        -1510.5,
+        -1332.0,
+        -735.0
+      ],
+      "untrusted_references": 482
+    },
+    {
+      "preset": "control",
+      "temperature_ramp_K": 2.0,
+      "noise_multiplier": 2.0,
+      "attempts": 160,
+      "stops": 151,
+      "last_view_dropouts": 2,
+      "last_reference_SNR_without_tracking": 1.61,
+      "last_reference_SNR_with_tracking": [
+        3.67,
+        4.67,
+        5.03
+      ],
+      "absolute_residual_Hz": [
+        1517.6,
+        1876.0,
+        2703.6
+      ],
+      "carrier_change_Hz": [
+        -2814.4,
+        -2456.0,
+        -1628.4
+      ],
+      "untrusted_references": 477
+    },
+    {
+      "preset": "volume",
+      "temperature_ramp_K": 0.0,
+      "noise_multiplier": 1.0,
+      "attempts": 160,
+      "stops": 6,
+      "last_view_dropouts": 0,
+      "last_reference_SNR_without_tracking": 8.33,
+      "last_reference_SNR_with_tracking": [
+        8.22,
+        8.3,
+        8.32
+      ],
+      "absolute_residual_Hz": [
+        38.0,
+        199.5,
+        442.3
+      ],
+      "carrier_change_Hz": [
+        -362.0,
+        -68.0,
+        258.7
+      ],
+      "untrusted_references": 239
+    },
+    {
+      "preset": "volume",
+      "temperature_ramp_K": 1.0,
+      "noise_multiplier": 1.0,
+      "attempts": 160,
+      "stops": 7,
+      "last_view_dropouts": 0,
+      "last_reference_SNR_without_tracking": 6.06,
+      "last_reference_SNR_with_tracking": [
+        7.87,
+        8.19,
+        8.32
+      ],
+      "absolute_residual_Hz": [
+        122.2,
+        505.0,
+        925.8
+      ],
+      "carrier_change_Hz": [
+        -2099.8,
+        -1661.0,
+        -1240.2
+      ],
+      "untrusted_references": 268
+    },
+    {
+      "preset": "volume",
+      "temperature_ramp_K": 2.0,
+      "noise_multiplier": 1.0,
+      "attempts": 160,
+      "stops": 20,
+      "last_view_dropouts": 0,
+      "last_reference_SNR_without_tracking": 2.04,
+      "last_reference_SNR_with_tracking": [
+        6.84,
+        7.74,
+        8.11
+      ],
+      "absolute_residual_Hz": [
+        635.5,
+        1049.5,
+        1712.4
+      ],
+      "carrier_change_Hz": [
+        -3696.5,
+        -3282.5,
+        -2619.6
+      ],
+      "untrusted_references": 303
+    },
+    {
+      "preset": "volume",
+      "temperature_ramp_K": 0.0,
+      "noise_multiplier": 2.0,
+      "attempts": 160,
+      "stops": 160,
+      "last_view_dropouts": 0,
+      "last_reference_SNR_without_tracking": 4.16,
+      "last_reference_SNR_with_tracking": [],
+      "absolute_residual_Hz": [],
+      "carrier_change_Hz": [],
+      "untrusted_references": 351
+    },
+    {
+      "preset": "volume",
+      "temperature_ramp_K": 1.0,
+      "noise_multiplier": 2.0,
+      "attempts": 160,
+      "stops": 159,
+      "last_view_dropouts": 1,
+      "last_reference_SNR_without_tracking": 3.03,
+      "last_reference_SNR_with_tracking": [
+        3.77,
+        3.77,
+        3.77
+      ],
+      "absolute_residual_Hz": [
+        1226.0,
+        1226.0,
+        1226.0
+      ],
+      "carrier_change_Hz": [
+        -940.0,
+        -940.0,
+        -940.0
+      ],
+      "untrusted_references": 355
+    },
+    {
+      "preset": "volume",
+      "temperature_ramp_K": 2.0,
+      "noise_multiplier": 2.0,
+      "attempts": 160,
+      "stops": 160,
+      "last_view_dropouts": 0,
+      "last_reference_SNR_without_tracking": 1.02,
+      "last_reference_SNR_with_tracking": [],
+      "absolute_residual_Hz": [],
+      "carrier_change_Hz": [],
+      "untrusted_references": 345
+    }
+  ]
+}

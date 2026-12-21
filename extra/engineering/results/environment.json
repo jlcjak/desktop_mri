@@ -1,0 +1,521 @@
+{
+  "centrefrequency_Hz": 1536508.7128498915,
+  "Br_T": 1.24,
+  "packs_per_case": 300,
+  "seed": 4450,
+  "variables": [
+    "relative strength",
+    "axis SD per component deg",
+    "centre SD per component mm",
+    "tray axial SD mm",
+    "tray rotation SD deg"
+  ],
+  "cases": {
+    "illustrative_selected": [
+      0.005,
+      0.5,
+      0.1,
+      0.07,
+      0.07
+    ],
+    "ordinary_mixed": [
+      0.01,
+      1.0,
+      0.15,
+      0.13,
+      0.15
+    ],
+    "wide_spread": [
+      0.035,
+      2.0,
+      0.2,
+      0.2,
+      0.3
+    ]
+  },
+  "packs": {
+    "illustrative_selected": [
+      {
+        "observers": 232,
+        "radial_mm": 5,
+        "half_length_mm": 5,
+        "nominal_pp_Hz": 12.651308255735785,
+        "nominal_pp_ppm": 8.233801832643268,
+        "perturbed_pp_Hz": {
+          "p5": 959.349,
+          "p50": 2091.19,
+          "p90": 3290.101,
+          "p95": 3691.787,
+          "p99": 4490.049
+        },
+        "residual_pp_Hz_after_plane_subtraction": {
+          "p5": 255.23,
+          "p50": 456.628,
+          "p90": 660.468,
+          "p95": 706.693,
+          "p99": 814.394
+        },
+        "signed_centre_difference_Hz": {
+          "p5": -4373.981,
+          "p50": -108.041,
+          "p90": 3266.005,
+          "p95": 4288.711,
+          "p99": 6416.153
+        },
+        "slope_norm_mT_m": {
+          "p5": 1.322,
+          "p50": 3.734,
+          "p90": 6.006,
+          "p95": 6.628,
+          "p99": 7.862
+        },
+        "flipped_one_cube_pp_Hz": [
+          19489.096102942713,
+          27164.29251734889,
+          67345.32072027633
+        ],
+        "flipped_one_cube_worst_pocket": 17
+      },
+      {
+        "observers": 232,
+        "radial_mm": 8,
+        "half_length_mm": 8,
+        "nominal_pp_Hz": 42.17908576549962,
+        "nominal_pp_ppm": 27.451250626015998,
+        "perturbed_pp_Hz": {
+          "p5": 1889.337,
+          "p50": 3574.697,
+          "p90": 5447.646,
+          "p95": 6028.5,
+          "p99": 7421.578
+        },
+        "residual_pp_Hz_after_plane_subtraction": {
+          "p5": 719.176,
+          "p50": 1237.821,
+          "p90": 1763.905,
+          "p95": 1891.366,
+          "p99": 2185.469
+        },
+        "signed_centre_difference_Hz": {
+          "p5": -4373.981,
+          "p50": -108.041,
+          "p90": 3266.005,
+          "p95": 4288.711,
+          "p99": 6416.153
+        },
+        "slope_norm_mT_m": {
+          "p5": 1.313,
+          "p50": 3.703,
+          "p90": 6.011,
+          "p95": 6.572,
+          "p99": 7.853
+        },
+        "flipped_one_cube_pp_Hz": [
+          33322.953188938554,
+          45739.59272872354,
+          112255.10404094681
+        ],
+        "flipped_one_cube_worst_pocket": 17
+      },
+      {
+        "observers": 232,
+        "radial_mm": 10,
+        "half_length_mm": 10,
+        "nominal_pp_Hz": 86.31171280238777,
+        "nominal_pp_ppm": 56.17391693295263,
+        "perturbed_pp_Hz": {
+          "p5": 2675.917,
+          "p50": 4734.303,
+          "p90": 7011.563,
+          "p95": 7594.245,
+          "p99": 9685.763
+        },
+        "residual_pp_Hz_after_plane_subtraction": {
+          "p5": 1188.078,
+          "p50": 1998.391,
+          "p90": 2814.09,
+          "p95": 3056.969,
+          "p99": 3501.232
+        },
+        "signed_centre_difference_Hz": {
+          "p5": -4373.981,
+          "p50": -108.041,
+          "p90": 3266.005,
+          "p95": 4288.711,
+          "p99": 6416.153
+        },
+        "slope_norm_mT_m": {
+          "p5": 1.294,
+          "p50": 3.682,
+          "p90": 6.013,
+          "p95": 6.521,
+          "p99": 7.844
+        },
+        "flipped_one_cube_pp_Hz": [
+          44380.70388640789,
+          59923.4778763674,
+          145257.93972852128
+        ],
+        "flipped_one_cube_worst_pocket": 17
+      }
+    ],
+    "ordinary_mixed": [
+      {
+        "observers": 232,
+        "radial_mm": 5,
+        "half_length_mm": 5,
+        "nominal_pp_Hz": 12.651308255735785,
+        "nominal_pp_ppm": 8.233801832643268,
+        "perturbed_pp_Hz": {
+          "p5": 1647.406,
+          "p50": 3748.112,
+          "p90": 5970.705,
+          "p95": 6844.48,
+          "p99": 8192.161
+        },
+        "residual_pp_Hz_after_plane_subtraction": {
+          "p5": 435.468,
+          "p50": 787.428,
+          "p90": 1176.316,
+          "p95": 1275.461,
+          "p99": 1370.37
+        },
+        "signed_centre_difference_Hz": {
+          "p5": -7873.818,
+          "p50": -478.033,
+          "p90": 5655.718,
+          "p95": 7816.489,
+          "p99": 11387.117
+        },
+        "slope_norm_mT_m": {
+          "p5": 2.671,
+          "p50": 6.683,
+          "p90": 10.829,
+          "p95": 12.006,
+          "p99": 14.136
+        },
+        "flipped_one_cube_pp_Hz": [
+          19489.096102942713,
+          27164.29251734889,
+          67345.32072027633
+        ],
+        "flipped_one_cube_worst_pocket": 17
+      },
+      {
+        "observers": 232,
+        "radial_mm": 8,
+        "half_length_mm": 8,
+        "nominal_pp_Hz": 42.17908576549962,
+        "nominal_pp_ppm": 27.451250626015998,
+        "perturbed_pp_Hz": {
+          "p5": 3346.681,
+          "p50": 6362.761,
+          "p90": 9808.062,
+          "p95": 11017.754,
+          "p99": 13559.205
+        },
+        "residual_pp_Hz_after_plane_subtraction": {
+          "p5": 1247.844,
+          "p50": 2178.156,
+          "p90": 3102.923,
+          "p95": 3356.362,
+          "p99": 3706.581
+        },
+        "signed_centre_difference_Hz": {
+          "p5": -7873.818,
+          "p50": -478.033,
+          "p90": 5655.718,
+          "p95": 7816.489,
+          "p99": 11387.117
+        },
+        "slope_norm_mT_m": {
+          "p5": 2.607,
+          "p50": 6.679,
+          "p90": 10.829,
+          "p95": 11.922,
+          "p99": 14.117
+        },
+        "flipped_one_cube_pp_Hz": [
+          33322.953188938554,
+          45739.59272872354,
+          112255.10404094681
+        ],
+        "flipped_one_cube_worst_pocket": 17
+      },
+      {
+        "observers": 232,
+        "radial_mm": 10,
+        "half_length_mm": 10,
+        "nominal_pp_Hz": 86.31171280238777,
+        "nominal_pp_ppm": 56.17391693295263,
+        "perturbed_pp_Hz": {
+          "p5": 4682.24,
+          "p50": 8505.862,
+          "p90": 12618.89,
+          "p95": 14119.377,
+          "p99": 17745.717
+        },
+        "residual_pp_Hz_after_plane_subtraction": {
+          "p5": 2150.405,
+          "p50": 3505.753,
+          "p90": 4911.641,
+          "p95": 5283.695,
+          "p99": 5834.555
+        },
+        "signed_centre_difference_Hz": {
+          "p5": -7873.818,
+          "p50": -478.033,
+          "p90": 5655.718,
+          "p95": 7816.489,
+          "p99": 11387.117
+        },
+        "slope_norm_mT_m": {
+          "p5": 2.599,
+          "p50": 6.667,
+          "p90": 10.807,
+          "p95": 11.845,
+          "p99": 14.099
+        },
+        "flipped_one_cube_pp_Hz": [
+          44380.70388640789,
+          59923.4778763674,
+          145257.93972852128
+        ],
+        "flipped_one_cube_worst_pocket": 17
+      }
+    ],
+    "wide_spread": [
+      {
+        "observers": 232,
+        "radial_mm": 5,
+        "half_length_mm": 5,
+        "nominal_pp_Hz": 12.651308255735785,
+        "nominal_pp_ppm": 8.233801832643268,
+        "perturbed_pp_Hz": {
+          "p5": 3252.021,
+          "p50": 7900.142,
+          "p90": 12460.573,
+          "p95": 13889.927,
+          "p99": 15775.561
+        },
+        "residual_pp_Hz_after_plane_subtraction": {
+          "p5": 853.029,
+          "p50": 1636.829,
+          "p90": 2356.177,
+          "p95": 2617.49,
+          "p99": 3061.315
+        },
+        "signed_centre_difference_Hz": {
+          "p5": -17753.446,
+          "p50": -1283.726,
+          "p90": 10803.745,
+          "p95": 14615.92,
+          "p99": 22148.576
+        },
+        "slope_norm_mT_m": {
+          "p5": 4.518,
+          "p50": 14.09,
+          "p90": 21.949,
+          "p95": 25.118,
+          "p99": 27.756
+        },
+        "flipped_one_cube_pp_Hz": [
+          19489.096102942713,
+          27164.29251734889,
+          67345.32072027633
+        ],
+        "flipped_one_cube_worst_pocket": 17
+      },
+      {
+        "observers": 232,
+        "radial_mm": 8,
+        "half_length_mm": 8,
+        "nominal_pp_Hz": 42.17908576549962,
+        "nominal_pp_ppm": 27.451250626015998,
+        "perturbed_pp_Hz": {
+          "p5": 6338.278,
+          "p50": 13109.818,
+          "p90": 20138.206,
+          "p95": 22495.999,
+          "p99": 25606.05
+        },
+        "residual_pp_Hz_after_plane_subtraction": {
+          "p5": 2477.771,
+          "p50": 4389.555,
+          "p90": 6313.062,
+          "p95": 6827.302,
+          "p99": 7909.69
+        },
+        "signed_centre_difference_Hz": {
+          "p5": -17753.446,
+          "p50": -1283.726,
+          "p90": 10803.745,
+          "p95": 14615.92,
+          "p99": 22148.576
+        },
+        "slope_norm_mT_m": {
+          "p5": 4.41,
+          "p50": 14.102,
+          "p90": 21.809,
+          "p95": 24.822,
+          "p99": 27.74
+        },
+        "flipped_one_cube_pp_Hz": [
+          33322.953188938554,
+          45739.59272872354,
+          112255.10404094681
+        ],
+        "flipped_one_cube_worst_pocket": 17
+      },
+      {
+        "observers": 232,
+        "radial_mm": 10,
+        "half_length_mm": 10,
+        "nominal_pp_Hz": 86.31171280238777,
+        "nominal_pp_ppm": 56.17391693295263,
+        "perturbed_pp_Hz": {
+          "p5": 9447.126,
+          "p50": 17323.916,
+          "p90": 26139.681,
+          "p95": 28938.481,
+          "p99": 33473.688
+        },
+        "residual_pp_Hz_after_plane_subtraction": {
+          "p5": 4116.368,
+          "p50": 7119.79,
+          "p90": 9981.101,
+          "p95": 10999.139,
+          "p99": 12496.265
+        },
+        "signed_centre_difference_Hz": {
+          "p5": -17753.446,
+          "p50": -1283.726,
+          "p90": 10803.745,
+          "p95": 14615.92,
+          "p99": 22148.576
+        },
+        "slope_norm_mT_m": {
+          "p5": 4.324,
+          "p50": 14.042,
+          "p90": 21.691,
+          "p95": 24.739,
+          "p99": 27.725
+        },
+        "flipped_one_cube_pp_Hz": [
+          44380.70388640789,
+          59923.4778763674,
+          145257.93972852128
+        ],
+        "flipped_one_cube_worst_pocket": 17
+      }
+    ]
+  },
+  "parallel_50uT_offset_Hz": 2128.8739,
+  "thermal": {
+    "reference": "Arnold N38UH, reversible induction coefficient as a scenario. Cube grade unknown.",
+    "dBr_fraction_per_K": -0.0012,
+    "assumed_fitted_expansion_per_K": 7e-05,
+    "temperature_offset_K": [
+      -5.0,
+      -1.0,
+      -0.1,
+      0.0,
+      0.1,
+      1.0,
+      5.0
+    ],
+    "induction_shift_Hz": [
+      9219.052277099341,
+      1843.8104554200545,
+      184.38104554172605,
+      0.0,
+      -184.38104554195888,
+      -1843.8104554198217,
+      -9219.052277099341
+    ],
+    "incl_tray_scale_shift_Hz": [
+      10843.203642880777,
+      2166.909805331612,
+      216.65206088405102,
+      0.0,
+      -216.64341352460906,
+      -2166.045058290474,
+      -10821.584949958138
+    ],
+    "end_to_end_one_K_additional_pp_Hz": 286.17190340986326
+  },
+  "motor": {
+    "centre_mm": [
+      0.0,
+      -8.0,
+      -143.3
+    ],
+    "ambient_mT": [
+      0.5021502647343002,
+      3.751475042071406e-13,
+      -3.505276445622471e-13
+    ],
+    "assumed_induced_moment_Am2": [
+      0.011032241316212577,
+      8.241990667430878e-15,
+      -7.701092351032569e-15
+    ],
+    "sphere_centre_shift_Hz": -15.88831927890199,
+    "sphere_extra_spatial_pp_Hz": 5.653763061334715,
+    "rotating_transverse_moment_sweep_Am2": {
+      "0.002": {
+        "centre_variation_over_angle_Hz": 5.760685911006541,
+        "extra_spatial_span_worst_Hz": 1.0249525700102948
+      },
+      "0.02": {
+        "centre_variation_over_angle_Hz": 57.60685910888365,
+        "extra_spatial_span_worst_Hz": 10.249529374497723
+      },
+      "0.1": {
+        "centre_variation_over_angle_Hz": 288.0342955444182,
+        "extra_spatial_span_worst_Hz": 51.24772859460913
+      }
+    }
+  },
+  "sampled_fringe_field_mm": {
+    "80": {
+      "radial_plane_peak_mT": 3.5506808946476522,
+      "on_axis_mT": 8.354917708987347
+    },
+    "100": {
+      "radial_plane_peak_mT": 1.4874908314771025,
+      "on_axis_mT": 3.1447099943737244
+    },
+    "150": {
+      "radial_plane_peak_mT": 0.2599314527905143,
+      "on_axis_mT": 0.4004096649742955
+    },
+    "200": {
+      "radial_plane_peak_mT": 0.06875280980943223,
+      "on_axis_mT": 0.08890351635023519
+    },
+    "250": {
+      "radial_plane_peak_mT": 0.023634832465583143,
+      "on_axis_mT": 0.027954779610615963
+    },
+    "350": {
+      "radial_plane_peak_mT": 0.00457280315352893,
+      "on_axis_mT": 0.004988044763557075
+    },
+    "500": {
+      "radial_plane_peak_mT": 0.0007842658390645422,
+      "on_axis_mT": 0.0008186238163863498
+    },
+    "700": {
+      "radial_plane_peak_mT": 0.00014718345765186836,
+      "on_axis_mT": 0.00015044821679627743
+    }
+  },
+  "caveats": [
+    "Forward sensitivity study. All distributions and moments assumed.",
+    "Unclipped normal deviations are sensitivity scenarios, not simulated quality control.",
+    "Finite ideal field plus dipolar tolerance deltas. One reversed cube uses full cuboids.",
+    "Plane subtraction is a mathematical diagnostic, not implemented static shimming.",
+    "Exterior values ignore nearby magnetic objects and individual magnet handling. They do not define safe access."
+  ]
+}

@@ -1,0 +1,3880 @@
+{
+  "origin": "synthetic only",
+  "calibration": {
+    "origin": "simulated",
+    "cal": {
+      "gt": -6.34354542769972,
+      "gx": 0.34074462281916446,
+      "ga": 8.038390739121624,
+      "off_t": -0.18674276412261348,
+      "off_a": 1.1728505350626068,
+      "steps": 4075.77,
+      "direction": 1
+    },
+    "scores": [
+      0.9558868793973038,
+      0.9435231232431378,
+      0.9571449885725234,
+      0.9698984163478002,
+      0.9514167505412341,
+      0.9490307075188155
+    ],
+    "check": {
+      "measured_yz_mm": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -2.2,
+          0.0
+        ],
+        [
+          2.2,
+          0.0
+        ],
+        [
+          0.0,
+          -2.2
+        ],
+        [
+          0.0,
+          2.2
+        ],
+        [
+          1.6,
+          -1.6
+        ]
+      ],
+      "nominal_encoding_yz_mm": [
+        [
+          -0.2581039616101089,
+          1.1668404660813194
+        ],
+        [
+          -2.35423318981009,
+          1.161700968221875
+        ],
+        [
+          1.9664479064559721,
+          1.1985259321451738
+        ],
+        [
+          -0.11106726928521209,
+          -1.013837177175116
+        ],
+        [
+          -0.15992522530629816,
+          3.491757632014074
+        ],
+        [
+          1.3490326109139985,
+          -0.35807100514338747
+        ]
+      ],
+      "residual_mm": [
+        [
+          -0.0760994604669114,
+          -0.03335657961708427
+        ],
+        [
+          -0.010709351497845354,
+          -0.03837562627779012
+        ],
+        [
+          -0.010709351497846242,
+          -0.0024137060154414414
+        ],
+        [
+          0.07363652601648138,
+          0.037072955955158804
+        ],
+        [
+          0.0238816374461214,
+          0.037072955955157916
+        ],
+        [
+          -0.03945913419585567,
+          0.07747034611879977
+        ]
+      ],
+      "worst_fit_axis_mm": 0.0760994604669114,
+      "worst_heldout_axis_mm": 0.07747034611879977,
+      "prescribed_limit_mm": 0.25,
+      "fit_placements": 5,
+      "holdouts": 1
+    },
+    "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+  },
+  "field": {
+    "index": 97,
+    "count": 300,
+    "seed": 4450,
+    "span_Hz": 6371.591264786748,
+    "q_Hz": [
+      3733.0640414452614,
+      6362.761429324106,
+      9808.062212306235
+    ]
+  },
+  "assumptions": "Fixed magnet pack. 8 mm liquid length. Noise-only repeats of the same acquisition. Known line. No online drift or reference veto. Peak test replicated for controls.",
+  "seed_case": 626,
+  "draws": 256,
+  "cases": {
+    "scout-z": {
+      "case": "scout-z",
+      "preset": "scout",
+      "object": "z",
+      "geometry": {
+        "length": 8.0,
+        "axis": "x",
+        "roll": 90
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 6,
+        "ref": 96,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -1.92,
+            -0.04,
+            1.8800000000000001
+          ],
+          "max_deviation_mm": 0.11999999999999988,
+          "highest_valley_fraction": 0.3097930962919682,
+          "min_dip_over_noise": 5.9500192086810815
+        },
+        "test_line_xyz": [
+          6.123233995736766e-17,
+          0.0,
+          1.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.007459053163547252
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 10.4,
+        "grid_mm": [
+          0.6933333333333334,
+          0.6933333333333334
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9669234688042869,
+          null,
+          0.9685486517125544
+        ],
+        "kspace_shape": [
+          1,
+          15,
+          15
+        ],
+        "frames": 3072,
+        "ADC_bytes": 454164480,
+        "acquisition_min": 15.359999999999998,
+        "minimum_with_rests_min": 15.443333333333332,
+        "peak_T_and_A_us": [
+          2493,
+          1967
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 256,
+          "estimated_linear_noise_mV": 0.007459053163547252,
+          "mc_noise_mV": 0.00743126760202653,
+          "central_peak_mV": 0.07214313482309202,
+          "central_peak_over_noise": 9.671889077779866,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 242,
+          "three_peaks": 253,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 242,
+          "estimated_linear_noise_mV": 0.01118857974532088,
+          "mc_noise_mV": 0.011147781707195662,
+          "central_peak_mV": 0.07180328831919051,
+          "central_peak_over_noise": 6.417551642264426,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 138,
+          "three_peaks": 195,
+          "any_low_reference_estimate": 49,
+          "pass_and_reference": 115,
+          "estimated_linear_noise_mV": 0.014918106327094505,
+          "mc_noise_mV": 0.01490124256593871,
+          "central_peak_mV": 0.0714046285269647,
+          "central_peak_over_noise": 4.7864405147239415,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 1,
+          "three_peaks": 2,
+          "any_low_reference_estimate": 254,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.02983621265418901,
+          "mc_noise_mV": 0.029938461184293635,
+          "central_peak_mV": 0.06914958230862824,
+          "central_peak_over_noise": 2.317639410540923,
+          "seed": 98541
+        }
+      }
+    },
+    "detail-z": {
+      "case": "detail-z",
+      "preset": "detail",
+      "object": "z",
+      "geometry": {
+        "length": 8.0,
+        "axis": "x",
+        "roll": 90
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 32,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -1.92,
+            0.0,
+            1.92
+          ],
+          "max_deviation_mm": 0.08000000000000007,
+          "highest_valley_fraction": 0.18762739988758795,
+          "min_dip_over_noise": 16.197334548697842
+        },
+        "test_line_xyz": [
+          6.123233995736766e-17,
+          0.0,
+          1.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.003231579128868795
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 10.4,
+        "grid_mm": [
+          0.6933333333333334,
+          0.6933333333333334
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9669234688042869,
+          null,
+          0.9685486517125544
+        ],
+        "kspace_shape": [
+          1,
+          15,
+          15
+        ],
+        "frames": 14912,
+        "ADC_bytes": 2204590080,
+        "acquisition_min": 74.55999999999999,
+        "minimum_with_rests_min": 74.64333333333333,
+        "peak_T_and_A_us": [
+          2493,
+          1967
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 256,
+          "estimated_linear_noise_mV": 0.003231579128868795,
+          "mc_noise_mV": 0.0032139185202890263,
+          "central_peak_mV": 0.0724013317174154,
+          "central_peak_over_noise": 22.40431963142406,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 256,
+          "estimated_linear_noise_mV": 0.004847368693303193,
+          "mc_noise_mV": 0.004828332161019476,
+          "central_peak_mV": 0.07219764783941135,
+          "central_peak_over_noise": 14.894193614600617,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 2,
+          "pass_and_reference": 254,
+          "estimated_linear_noise_mV": 0.00646315825773759,
+          "mc_noise_mV": 0.006440681679084477,
+          "central_peak_mV": 0.07194809843682327,
+          "central_peak_over_noise": 11.132034149200688,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 190,
+          "three_peaks": 230,
+          "any_low_reference_estimate": 247,
+          "pass_and_reference": 6,
+          "estimated_linear_noise_mV": 0.01292631651547518,
+          "mc_noise_mV": 0.012942799581409833,
+          "central_peak_mV": 0.07047011352286721,
+          "central_peak_over_noise": 5.451677857222629,
+          "seed": 98541
+        }
+      }
+    },
+    "detail-transverse": {
+      "case": "detail-transverse",
+      "preset": "detail",
+      "object": "transverse",
+      "geometry": {
+        "length": 8.0,
+        "axis": "x",
+        "roll": 0
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 32,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -2.04,
+            -0.04,
+            1.96
+          ],
+          "max_deviation_mm": 0.040000000000000036,
+          "highest_valley_fraction": 0.08030914728916054,
+          "min_dip_over_noise": 19.727944523200804
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.003231579128868795
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 10.4,
+        "grid_mm": [
+          0.6933333333333334,
+          0.6933333333333334
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9669234688042869,
+          null,
+          0.9685486517125544
+        ],
+        "kspace_shape": [
+          1,
+          15,
+          15
+        ],
+        "frames": 14912,
+        "ADC_bytes": 2204590080,
+        "acquisition_min": 74.55999999999999,
+        "minimum_with_rests_min": 74.64333333333333,
+        "peak_T_and_A_us": [
+          2493,
+          1967
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 256,
+          "estimated_linear_noise_mV": 0.003231579128868795,
+          "mc_noise_mV": 0.0032013117212131687,
+          "central_peak_mV": 0.07110400322641279,
+          "central_peak_over_noise": 22.002866212130336,
+          "seed": 98541
+        }
+      }
+    },
+    "detail-fixed_shift": {
+      "case": "detail-fixed_shift",
+      "preset": "detail",
+      "object": "fixed_shift",
+      "geometry": {
+        "length": 8.0,
+        "axis": "x",
+        "roll": 83,
+        "shift": [
+          0.3,
+          -0.24,
+          0.27
+        ]
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 32,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -1.8800000000000001,
+            0.0,
+            1.92
+          ],
+          "max_deviation_mm": 0.11999999999999988,
+          "highest_valley_fraction": 0.2338669852283495,
+          "min_dip_over_noise": 15.531720223473844
+        },
+        "test_line_xyz": [
+          0.12186934340514749,
+          0.0,
+          0.992546151641322
+        ],
+        "point_xyz_mm": [
+          -0.24,
+          0.0,
+          0.27
+        ],
+        "std_mV": 0.003231579128868795
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 10.4,
+        "grid_mm": [
+          0.6933333333333334,
+          0.6933333333333334
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9669234688042869,
+          null,
+          0.9685486517125544
+        ],
+        "kspace_shape": [
+          1,
+          15,
+          15
+        ],
+        "frames": 14912,
+        "ADC_bytes": 2204590080,
+        "acquisition_min": 74.55999999999999,
+        "minimum_with_rests_min": 74.64333333333333,
+        "peak_T_and_A_us": [
+          2493,
+          1967
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 256,
+          "estimated_linear_noise_mV": 0.003231579128868795,
+          "mc_noise_mV": 0.003210930401544736,
+          "central_peak_mV": 0.07188703438217492,
+          "central_peak_over_noise": 22.245172256493305,
+          "seed": 98541
+        }
+      }
+    },
+    "detail-fixed_gap": {
+      "case": "detail-fixed_gap",
+      "preset": "detail",
+      "object": "fixed_gap",
+      "geometry": {
+        "length": 8.0,
+        "axis": "x",
+        "roll": 90,
+        "centres": [
+          -2.0,
+          2.0
+        ]
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 32,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -1.92,
+            1.92
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          6.123233995736766e-17,
+          0.0,
+          1.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.003231579128868795
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 10.4,
+        "grid_mm": [
+          0.6933333333333334,
+          0.6933333333333334
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9669234688042869,
+          null,
+          0.9685486517125544
+        ],
+        "kspace_shape": [
+          1,
+          15,
+          15
+        ],
+        "frames": 14912,
+        "ADC_bytes": 2204590080,
+        "acquisition_min": 74.55999999999999,
+        "minimum_with_rests_min": 74.64333333333333,
+        "peak_T_and_A_us": [
+          2493,
+          1967
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 4,
+          "three_peaks": 5,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 4,
+          "estimated_linear_noise_mV": 0.003231579128868795,
+          "mc_noise_mV": 0.003221198419268665,
+          "central_peak_mV": 0.0035959111746544235,
+          "central_peak_over_noise": 1.1127411804745633,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 1,
+          "three_peaks": 1,
+          "any_low_reference_estimate": 20,
+          "pass_and_reference": 1,
+          "estimated_linear_noise_mV": 0.004847368693303193,
+          "mc_noise_mV": 0.004842461125466051,
+          "central_peak_mV": 0.0035374667756185017,
+          "central_peak_over_noise": 0.7297705207581248,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 174,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.00646315825773759,
+          "mc_noise_mV": 0.006468200874049394,
+          "central_peak_mV": 0.0034913822248430243,
+          "central_peak_over_noise": 0.5401975451650433,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.01292631651547518,
+          "mc_noise_mV": 0.013170561091821336,
+          "central_peak_mV": 0.003408677506828661,
+          "central_peak_over_noise": 0.26370060664597267,
+          "seed": 98541
+        }
+      }
+    },
+    "detail-fixed_filled": {
+      "case": "detail-fixed_filled",
+      "preset": "detail",
+      "object": "fixed_filled",
+      "geometry": {
+        "length": 8.0,
+        "axis": "x",
+        "roll": 90,
+        "centres": [
+          0.0
+        ],
+        "diameter": 4.8
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 32,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -0.6,
+            0.8
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          6.123233995736766e-17,
+          0.0,
+          1.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.003231579128868795
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 10.4,
+        "grid_mm": [
+          0.6933333333333334,
+          0.6933333333333334
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9669234688042869,
+          null,
+          0.9685486517125544
+        ],
+        "kspace_shape": [
+          1,
+          15,
+          15
+        ],
+        "frames": 14912,
+        "ADC_bytes": 2204590080,
+        "acquisition_min": 74.55999999999999,
+        "minimum_with_rests_min": 74.64333333333333,
+        "peak_T_and_A_us": [
+          2493,
+          1967
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.003231579128868795,
+          "mc_noise_mV": 0.003214909378923404,
+          "central_peak_mV": 0.11891223031798931,
+          "central_peak_over_noise": 36.796942168522484,
+          "seed": 98541
+        }
+      }
+    },
+    "detail-fixed_one": {
+      "case": "detail-fixed_one",
+      "preset": "detail",
+      "object": "fixed_one",
+      "geometry": {
+        "length": 8.0,
+        "axis": "x",
+        "roll": 90,
+        "centres": [
+          0.0
+        ]
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 32,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            0.0
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          6.123233995736766e-17,
+          0.0,
+          1.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.003231579128868795
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 10.4,
+        "grid_mm": [
+          0.6933333333333334,
+          0.6933333333333334
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9669234688042869,
+          null,
+          0.9685486517125544
+        ],
+        "kspace_shape": [
+          1,
+          15,
+          15
+        ],
+        "frames": 14912,
+        "ADC_bytes": 2204590080,
+        "acquisition_min": 74.55999999999999,
+        "minimum_with_rests_min": 74.64333333333333,
+        "peak_T_and_A_us": [
+          2493,
+          1967
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 148,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.003231579128868795,
+          "mc_noise_mV": 0.0032403525897865527,
+          "central_peak_mV": 0.06789758956144941,
+          "central_peak_over_noise": 21.010653570230467,
+          "seed": 98541
+        }
+      }
+    },
+    "detail-fixed_water": {
+      "case": "detail-fixed_water",
+      "preset": "detail",
+      "object": "fixed_water",
+      "geometry": {
+        "length": 8.0,
+        "axis": "x",
+        "roll": 90,
+        "material": "water"
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 32,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -1.96
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          6.123233995736766e-17,
+          0.0,
+          1.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.003231579128868795
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 10.4,
+        "grid_mm": [
+          0.6933333333333334,
+          0.6933333333333334
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9669234688042869,
+          null,
+          0.9685486517125544
+        ],
+        "kspace_shape": [
+          1,
+          15,
+          15
+        ],
+        "frames": 14912,
+        "ADC_bytes": 2204590080,
+        "acquisition_min": 74.55999999999999,
+        "minimum_with_rests_min": 74.64333333333333,
+        "peak_T_and_A_us": [
+          2493,
+          1967
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 8,
+          "three_peaks": 17,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.003231579128868795,
+          "mc_noise_mV": 0.0033014051509285347,
+          "central_peak_mV": 0.009635387847827682,
+          "central_peak_over_noise": 2.98163450857554,
+          "seed": 98541
+        }
+      }
+    },
+    "end-x": {
+      "case": "end-x",
+      "preset": "end",
+      "object": "x",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 0
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 22,
+        "nr": 17,
+        "nz": 1,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 18,
+        "ref": 96,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -2.08,
+            -0.08,
+            1.92
+          ],
+          "max_deviation_mm": 0.08000000000000007,
+          "highest_valley_fraction": 0.021410211367120586,
+          "min_dip_over_noise": 17.339919975435162
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0033889570059541275
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": null,
+        "grid_mm": [
+          0.611764705882353,
+          null
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.943444760114492,
+          0.9435182013579119,
+          null
+        ],
+        "kspace_shape": [
+          22,
+          1,
+          17
+        ],
+        "frames": 21120,
+        "ADC_bytes": 3122380800,
+        "acquisition_min": 105.6,
+        "minimum_with_rests_min": 107.43333333333334,
+        "peak_T_and_A_us": [
+          2849,
+          0
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 256,
+          "estimated_linear_noise_mV": 0.0033889570059541275,
+          "mc_noise_mV": 0.003428951802870328,
+          "central_peak_mV": 0.06401329133486401,
+          "central_peak_over_noise": 18.88878826801218,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 46,
+          "pass_and_reference": 210,
+          "estimated_linear_noise_mV": 0.005083435508931192,
+          "mc_noise_mV": 0.005147935403596439,
+          "central_peak_mV": 0.06391064767456685,
+          "central_peak_over_noise": 12.57233372239717,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.006777914011908255,
+          "mc_noise_mV": 0.006876649883013273,
+          "central_peak_mV": 0.0637372519319078,
+          "central_peak_over_noise": 9.403667827583313,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 160,
+          "three_peaks": 211,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.01355582802381651,
+          "mc_noise_mV": 0.01368886293588047,
+          "central_peak_mV": 0.062186951017617606,
+          "central_peak_over_noise": 4.587469751634506,
+          "seed": 98541
+        }
+      }
+    },
+    "end-oblique": {
+      "case": "end-oblique",
+      "preset": "end",
+      "object": "oblique",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 31,
+        "shift": [
+          0.23,
+          -0.33,
+          0.4
+        ]
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 22,
+        "nr": 17,
+        "nz": 1,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 18,
+        "ref": 96,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -2.04,
+            -0.08,
+            1.92
+          ],
+          "max_deviation_mm": 0.08000000000000007,
+          "highest_valley_fraction": 0.07125227029843888,
+          "min_dip_over_noise": 17.977576711387044
+        },
+        "test_line_xyz": [
+          0.8571673007021123,
+          0.5150380749100542,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.23,
+          -0.33,
+          0.4
+        ],
+        "std_mV": 0.0033889570059541275
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": null,
+        "grid_mm": [
+          0.611764705882353,
+          null
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.943444760114492,
+          0.9435182013579119,
+          null
+        ],
+        "kspace_shape": [
+          22,
+          1,
+          17
+        ],
+        "frames": 21120,
+        "ADC_bytes": 3122380800,
+        "acquisition_min": 105.6,
+        "minimum_with_rests_min": 107.43333333333334,
+        "peak_T_and_A_us": [
+          2849,
+          0
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 255,
+          "three_peaks": 255,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 255,
+          "estimated_linear_noise_mV": 0.0033889570059541275,
+          "mc_noise_mV": 0.0034462538577508957,
+          "central_peak_mV": 0.06326550161588726,
+          "central_peak_over_noise": 18.668133441862736,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 255,
+          "three_peaks": 255,
+          "any_low_reference_estimate": 44,
+          "pass_and_reference": 211,
+          "estimated_linear_noise_mV": 0.005083435508931192,
+          "mc_noise_mV": 0.005179178135529684,
+          "central_peak_mV": 0.06315191022060647,
+          "central_peak_over_noise": 12.423076895468347,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.006777914011908255,
+          "mc_noise_mV": 0.006910252826977867,
+          "central_peak_mV": 0.06296357292535355,
+          "central_peak_over_noise": 9.289520760330031,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 150,
+          "three_peaks": 204,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.01355582802381651,
+          "mc_noise_mV": 0.013831378637360312,
+          "central_peak_mV": 0.06132468171798434,
+          "central_peak_over_noise": 4.5238609998770825,
+          "seed": 98541
+        }
+      }
+    },
+    "end-gap": {
+      "case": "end-gap",
+      "preset": "end",
+      "object": "gap",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 0,
+        "centres": [
+          -2.0,
+          2.0
+        ]
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 22,
+        "nr": 17,
+        "nz": 1,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 18,
+        "ref": 96,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -2.12,
+            1.92
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0033889570059541275
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": null,
+        "grid_mm": [
+          0.611764705882353,
+          null
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.943444760114492,
+          0.9435182013579119,
+          null
+        ],
+        "kspace_shape": [
+          22,
+          1,
+          17
+        ],
+        "frames": 21120,
+        "ADC_bytes": 3122380800,
+        "acquisition_min": 105.6,
+        "minimum_with_rests_min": 107.43333333333334,
+        "peak_T_and_A_us": [
+          2849,
+          0
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 46,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0033889570059541275,
+          "mc_noise_mV": 0.0034321279934392147,
+          "central_peak_mV": 0.0013292047496841198,
+          "central_peak_over_noise": 0.39221646876865446,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 1,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.005083435508931192,
+          "mc_noise_mV": 0.005155476000447595,
+          "central_peak_mV": 0.0013668499441643904,
+          "central_peak_over_noise": 0.2688831090239944,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 1,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.006777914011908255,
+          "mc_noise_mV": 0.006867542292988983,
+          "central_peak_mV": 0.001433434315948285,
+          "central_peak_over_noise": 0.21148605801576342,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 1,
+          "three_peaks": 2,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.01355582802381651,
+          "mc_noise_mV": 0.013587124911873258,
+          "central_peak_mV": 0.0018785299804223816,
+          "central_peak_over_noise": 0.13857729510303274,
+          "seed": 98541
+        }
+      }
+    },
+    "end-filled": {
+      "case": "end-filled",
+      "preset": "end",
+      "object": "filled",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 0,
+        "centres": [
+          0.0
+        ],
+        "diameter": 4.8
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 22,
+        "nr": 17,
+        "nz": 1,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 18,
+        "ref": 96,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -1.76,
+            -0.2
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0033889570059541275
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": null,
+        "grid_mm": [
+          0.611764705882353,
+          null
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.943444760114492,
+          0.9435182013579119,
+          null
+        ],
+        "kspace_shape": [
+          22,
+          1,
+          17
+        ],
+        "frames": 21120,
+        "ADC_bytes": 3122380800,
+        "acquisition_min": 105.6,
+        "minimum_with_rests_min": 107.43333333333334,
+        "peak_T_and_A_us": [
+          2849,
+          0
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 42,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0033889570059541275,
+          "mc_noise_mV": 0.0034255627575669203,
+          "central_peak_mV": 0.09460524066907267,
+          "central_peak_over_noise": 27.915739415654667,
+          "seed": 98541
+        }
+      }
+    },
+    "volume-x": {
+      "case": "volume-x",
+      "preset": "volume",
+      "object": "x",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 0
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -1.92,
+            -0.12,
+            1.84
+          ],
+          "max_deviation_mm": 0.15999999999999992,
+          "highest_valley_fraction": 0.06590219556559543,
+          "min_dip_over_noise": 2.8517286400580537
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0013558336355509843
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 95472,
+        "ADC_bytes": 14114580480,
+        "acquisition_min": 477.35999999999996,
+        "minimum_with_rests_min": 478.85999999999996,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 238,
+          "three_peaks": 249,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 238,
+          "estimated_linear_noise_mV": 0.0013558336355509843,
+          "mc_noise_mV": 0.0013568966245276748,
+          "central_peak_mV": 0.008235623428864346,
+          "central_peak_over_noise": 6.074213836358728,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 111,
+          "three_peaks": 177,
+          "any_low_reference_estimate": 118,
+          "pass_and_reference": 59,
+          "estimated_linear_noise_mV": 0.0020337504533264766,
+          "mc_noise_mV": 0.0020370362102266576,
+          "central_peak_mV": 0.00825121085409788,
+          "central_peak_over_noise": 4.057140265464673,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 33,
+          "three_peaks": 54,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0027116672711019686,
+          "mc_noise_mV": 0.0027158682487328045,
+          "central_peak_mV": 0.008257613409124486,
+          "central_peak_over_noise": 3.045216312902856,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.005423334542203937,
+          "mc_noise_mV": 0.005474655502991062,
+          "central_peak_mV": 0.008182195625802828,
+          "central_peak_over_noise": 1.5087019917598046,
+          "seed": 98541
+        }
+      }
+    },
+    "volume-y": {
+      "case": "volume-y",
+      "preset": "volume",
+      "object": "y",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 90
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -1.76,
+            0.2,
+            2.08
+          ],
+          "max_deviation_mm": 0.24,
+          "highest_valley_fraction": 0.28096351182398605,
+          "min_dip_over_noise": 4.076068348695632
+        },
+        "test_line_xyz": [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0013558336355509843
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 95472,
+        "ADC_bytes": 14114580480,
+        "acquisition_min": 477.35999999999996,
+        "minimum_with_rests_min": 478.85999999999996,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 231,
+          "three_peaks": 251,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 231,
+          "estimated_linear_noise_mV": 0.0013558336355509843,
+          "mc_noise_mV": 0.0013206611402556316,
+          "central_peak_mV": 0.008076240603594213,
+          "central_peak_over_noise": 5.956660457322396,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 97,
+          "three_peaks": 157,
+          "any_low_reference_estimate": 120,
+          "pass_and_reference": 54,
+          "estimated_linear_noise_mV": 0.0020337504533264766,
+          "mc_noise_mV": 0.0019839433060778065,
+          "central_peak_mV": 0.008094154487495972,
+          "central_peak_over_noise": 3.9799152714419197,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 21,
+          "three_peaks": 42,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0027116672711019686,
+          "mc_noise_mV": 0.002645650108383677,
+          "central_peak_mV": 0.008103191186096611,
+          "central_peak_over_noise": 2.988268978444259,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.005423334542203937,
+          "mc_noise_mV": 0.0053153037870006395,
+          "central_peak_mV": 0.008058211063957321,
+          "central_peak_over_noise": 1.485840676294076,
+          "seed": 98541
+        }
+      }
+    },
+    "volume-z": {
+      "case": "volume-z",
+      "preset": "volume",
+      "object": "z",
+      "geometry": {
+        "length": 8.0,
+        "axis": "x",
+        "roll": 90
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -1.96,
+            0.0,
+            1.92
+          ],
+          "max_deviation_mm": 0.08000000000000007,
+          "highest_valley_fraction": 0.21717013465828766,
+          "min_dip_over_noise": 3.0086756269544015
+        },
+        "test_line_xyz": [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0013558336355509843
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 95472,
+        "ADC_bytes": 14114580480,
+        "acquisition_min": 477.35999999999996,
+        "minimum_with_rests_min": 478.85999999999996,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 214,
+          "three_peaks": 244,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 214,
+          "estimated_linear_noise_mV": 0.0013558336355509843,
+          "mc_noise_mV": 0.0013466782365115055,
+          "central_peak_mV": 0.008249759496770977,
+          "central_peak_over_noise": 6.084639944353081,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 56,
+          "three_peaks": 102,
+          "any_low_reference_estimate": 59,
+          "pass_and_reference": 44,
+          "estimated_linear_noise_mV": 0.0020337504533264766,
+          "mc_noise_mV": 0.0020215790931550452,
+          "central_peak_mV": 0.00826183082353279,
+          "central_peak_over_noise": 4.062362130033917,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 15,
+          "three_peaks": 26,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0027116672711019686,
+          "mc_noise_mV": 0.002696904312442758,
+          "central_peak_mV": 0.008265584115286774,
+          "central_peak_over_noise": 3.0481557244771413,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.005423334542203937,
+          "mc_noise_mV": 0.005416003160542105,
+          "central_peak_mV": 0.0081908877679962,
+          "central_peak_over_noise": 1.510304721985228,
+          "seed": 98541
+        }
+      }
+    },
+    "volume-gap": {
+      "case": "volume-gap",
+      "preset": "volume",
+      "object": "gap",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 0,
+        "centres": [
+          -2.0,
+          2.0
+        ]
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -1.96,
+            1.92
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0013558336355509843
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 95472,
+        "ADC_bytes": 14114580480,
+        "acquisition_min": 477.35999999999996,
+        "minimum_with_rests_min": 478.85999999999996,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 2,
+          "three_peaks": 2,
+          "any_low_reference_estimate": 118,
+          "pass_and_reference": 2,
+          "estimated_linear_noise_mV": 0.0013558336355509843,
+          "mc_noise_mV": 0.0013581410664115126,
+          "central_peak_mV": 0.00020789085021887438,
+          "central_peak_over_noise": 0.1533306482210051,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0020337504533264766,
+          "mc_noise_mV": 0.0020399761280034904,
+          "central_peak_mV": 0.00024294044208411416,
+          "central_peak_over_noise": 0.11945440095010275,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 1,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0027116672711019686,
+          "mc_noise_mV": 0.0027246756262454094,
+          "central_peak_mV": 0.00029184443448736,
+          "central_peak_over_noise": 0.10762545891877072,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.005423334542203937,
+          "mc_noise_mV": 0.005507263265176911,
+          "central_peak_mV": 0.0005821489491162282,
+          "central_peak_over_noise": 0.10734151555394446,
+          "seed": 98541
+        }
+      }
+    },
+    "volume-filled": {
+      "case": "volume-filled",
+      "preset": "volume",
+      "object": "filled",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 0,
+        "centres": [
+          0.0
+        ],
+        "diameter": 4.8
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -1.68,
+            1.08
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0013558336355509843
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 95472,
+        "ADC_bytes": 14114580480,
+        "acquisition_min": 477.35999999999996,
+        "minimum_with_rests_min": 478.85999999999996,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 1,
+          "three_peaks": 12,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 1,
+          "estimated_linear_noise_mV": 0.0013558336355509843,
+          "mc_noise_mV": 0.0013548171259217543,
+          "central_peak_mV": 0.012132019288134973,
+          "central_peak_over_noise": 8.948014690021138,
+          "seed": 98541
+        }
+      }
+    },
+    "volume-one": {
+      "case": "volume-one",
+      "preset": "volume",
+      "object": "one",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 0,
+        "centres": [
+          0.0
+        ]
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -0.12
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0013558336355509843
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 95472,
+        "ADC_bytes": 14114580480,
+        "acquisition_min": 477.35999999999996,
+        "minimum_with_rests_min": 478.85999999999996,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0013558336355509843,
+          "mc_noise_mV": 0.0013622218471219816,
+          "central_peak_mV": 0.007948118729415742,
+          "central_peak_over_noise": 5.862163705789598,
+          "seed": 98541
+        }
+      }
+    },
+    "volume-oblique": {
+      "case": "volume-oblique",
+      "preset": "volume",
+      "object": "oblique",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 31,
+        "shift": [
+          0.23,
+          -0.33,
+          0.4
+        ]
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -2.0,
+            1.8800000000000001
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          0.8571673007021123,
+          0.5150380749100542,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.23,
+          -0.33,
+          0.4
+        ],
+        "std_mV": 0.0013558336355509843
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 95472,
+        "ADC_bytes": 14114580480,
+        "acquisition_min": 477.35999999999996,
+        "minimum_with_rests_min": 478.85999999999996,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 243,
+          "three_peaks": 254,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 243,
+          "estimated_linear_noise_mV": 0.0013558336355509843,
+          "mc_noise_mV": 0.0013536072903933163,
+          "central_peak_mV": 0.008043158980809493,
+          "central_peak_over_noise": 5.932260986828896,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 107,
+          "three_peaks": 156,
+          "any_low_reference_estimate": 112,
+          "pass_and_reference": 58,
+          "estimated_linear_noise_mV": 0.0020337504533264766,
+          "mc_noise_mV": 0.002033430553202452,
+          "central_peak_mV": 0.008026902686343658,
+          "central_peak_over_noise": 3.946847398713329,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 26,
+          "three_peaks": 45,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0027116672711019686,
+          "mc_noise_mV": 0.002715117450048391,
+          "central_peak_mV": 0.007999753511307965,
+          "central_peak_over_noise": 2.9501235629314584,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.005423334542203937,
+          "mc_noise_mV": 0.005474424842115303,
+          "central_peak_mV": 0.007790499373208839,
+          "central_peak_over_noise": 1.4364777449341954,
+          "seed": 98541
+        }
+      }
+    },
+    "volume-tilted": {
+      "case": "volume-tilted",
+      "preset": "volume",
+      "object": "tilted",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 31,
+        "tilt": 6,
+        "shift": [
+          0.23,
+          -0.33,
+          0.4
+        ]
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -2.0,
+            1.8800000000000001
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          0.8571673007021123,
+          0.5150380749100542,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.23,
+          -0.33,
+          0.4
+        ],
+        "std_mV": 0.0013558336355509843
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 95472,
+        "ADC_bytes": 14114580480,
+        "acquisition_min": 477.35999999999996,
+        "minimum_with_rests_min": 478.85999999999996,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 244,
+          "three_peaks": 254,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 244,
+          "estimated_linear_noise_mV": 0.0013558336355509843,
+          "mc_noise_mV": 0.001353555507501141,
+          "central_peak_mV": 0.008058872804110672,
+          "central_peak_over_noise": 5.94385077401897,
+          "seed": 98541
+        }
+      }
+    },
+    "volume-water": {
+      "case": "volume-water",
+      "preset": "volume",
+      "object": "water",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 0,
+        "material": "water"
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0013558336355509843
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 95472,
+        "ADC_bytes": 14114580480,
+        "acquisition_min": 477.35999999999996,
+        "minimum_with_rests_min": 478.85999999999996,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0013558336355509843,
+          "mc_noise_mV": 0.0013731553778975492,
+          "central_peak_mV": 0.0011271176867695654,
+          "central_peak_over_noise": 0.8313097250397736,
+          "seed": 98541
+        }
+      }
+    },
+    "deep-x": {
+      "case": "deep-x",
+      "preset": "deep",
+      "object": "x",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 0
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -1.96,
+            -0.12,
+            1.8800000000000001
+          ],
+          "max_deviation_mm": 0.12,
+          "highest_valley_fraction": 0.07583759017648445,
+          "min_dip_over_noise": 5.152252960700257
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0009587192441960554
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 189792,
+        "ADC_bytes": 28058849280,
+        "acquisition_min": 948.9599999999999,
+        "minimum_with_rests_min": 950.4599999999999,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 255,
+          "three_peaks": 255,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 255,
+          "estimated_linear_noise_mV": 0.0009587192441960554,
+          "mc_noise_mV": 0.0009585692120997201,
+          "central_peak_mV": 0.008222183385797676,
+          "central_peak_over_noise": 8.576216066980567,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 226,
+          "three_peaks": 248,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 226,
+          "estimated_linear_noise_mV": 0.0014380788662940833,
+          "mc_noise_mV": 0.0014395166527636817,
+          "central_peak_mV": 0.00823642116804612,
+          "central_peak_over_noise": 5.727377935308447,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 134,
+          "three_peaks": 195,
+          "any_low_reference_estimate": 111,
+          "pass_and_reference": 74,
+          "estimated_linear_noise_mV": 0.0019174384883921109,
+          "mc_noise_mV": 0.001920766749123746,
+          "central_peak_mV": 0.008245631575339765,
+          "central_peak_over_noise": 4.300336947055981,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 2,
+          "three_peaks": 4,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0038348769767842217,
+          "mc_noise_mV": 0.0038526867209746516,
+          "central_peak_mV": 0.008228822111420734,
+          "central_peak_over_noise": 2.1457851610982064,
+          "seed": 98541
+        }
+      }
+    },
+    "deep-y": {
+      "case": "deep-y",
+      "preset": "deep",
+      "object": "y",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 90
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -1.8,
+            0.16,
+            2.04
+          ],
+          "max_deviation_mm": 0.19999999999999996,
+          "highest_valley_fraction": 0.22177418955471045,
+          "min_dip_over_noise": 6.226228041875016
+        },
+        "test_line_xyz": [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0009587192441960554
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 189792,
+        "ADC_bytes": 28058849280,
+        "acquisition_min": 948.9599999999999,
+        "minimum_with_rests_min": 950.4599999999999,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 256,
+          "estimated_linear_noise_mV": 0.0009587192441960554,
+          "mc_noise_mV": 0.0009344977115919521,
+          "central_peak_mV": 0.008061691124942996,
+          "central_peak_over_noise": 8.408813293096266,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 215,
+          "three_peaks": 247,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 215,
+          "estimated_linear_noise_mV": 0.0014380788662940833,
+          "mc_noise_mV": 0.0014011117094958885,
+          "central_peak_mV": 0.00807742879368659,
+          "central_peak_over_noise": 5.616819065356307,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 115,
+          "three_peaks": 175,
+          "any_low_reference_estimate": 111,
+          "pass_and_reference": 65,
+          "estimated_linear_noise_mV": 0.0019174384883921109,
+          "mc_noise_mV": 0.0018704784575321034,
+          "central_peak_mV": 0.008088333831881353,
+          "central_peak_over_noise": 4.218301593947827,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 3,
+          "three_peaks": 3,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0038348769767842217,
+          "mc_noise_mV": 0.0037517857790974603,
+          "central_peak_mV": 0.008079716228529378,
+          "central_peak_over_noise": 2.106903631444447,
+          "seed": 98541
+        }
+      }
+    },
+    "deep-z": {
+      "case": "deep-z",
+      "preset": "deep",
+      "object": "z",
+      "geometry": {
+        "length": 8.0,
+        "axis": "x",
+        "roll": 90
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -1.92,
+            0.0,
+            1.92
+          ],
+          "max_deviation_mm": 0.08000000000000007,
+          "highest_valley_fraction": 0.18685637887129145,
+          "min_dip_over_noise": 4.87319175768173
+        },
+        "test_line_xyz": [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0009587192441960554
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 189792,
+        "ADC_bytes": 28058849280,
+        "acquisition_min": 948.9599999999999,
+        "minimum_with_rests_min": 950.4599999999999,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 253,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 253,
+          "estimated_linear_noise_mV": 0.0009587192441960554,
+          "mc_noise_mV": 0.0009519377547419002,
+          "central_peak_mV": 0.00824077170526776,
+          "central_peak_over_noise": 8.595604766626073,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 198,
+          "three_peaks": 235,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 198,
+          "estimated_linear_noise_mV": 0.0014380788662940833,
+          "mc_noise_mV": 0.0014287067805580516,
+          "central_peak_mV": 0.00825226881716218,
+          "central_peak_over_noise": 5.738397949222496,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 76,
+          "three_peaks": 134,
+          "any_low_reference_estimate": 56,
+          "pass_and_reference": 60,
+          "estimated_linear_noise_mV": 0.0019174384883921109,
+          "mc_noise_mV": 0.001905985851654522,
+          "central_peak_mV": 0.008259101235509114,
+          "central_peak_over_noise": 4.307361767018077,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 2,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0038348769767842217,
+          "mc_noise_mV": 0.003822854893388379,
+          "central_peak_mV": 0.00823852834842195,
+          "central_peak_over_noise": 2.148316203700088,
+          "seed": 98541
+        }
+      }
+    },
+    "deep-gap": {
+      "case": "deep-gap",
+      "preset": "deep",
+      "object": "gap",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 0,
+        "centres": [
+          -2.0,
+          2.0
+        ]
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -2.0,
+            1.92
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0009587192441960554
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9434475932539401,
+          0.9435259875300043,
+          0.9603523774246143
+        ],
+        "kspace_shape": [
+          18,
+          21,
+          17
+        ],
+        "frames": 189792,
+        "ADC_bytes": 28058849280,
+        "acquisition_min": 948.9599999999999,
+        "minimum_with_rests_min": 950.4599999999999,
+        "peak_T_and_A_us": [
+          2849,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 2,
+          "three_peaks": 3,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 2,
+          "estimated_linear_noise_mV": 0.0009587192441960554,
+          "mc_noise_mV": 0.000959570662945575,
+          "central_peak_mV": 0.00019685641283177704,
+          "central_peak_over_noise": 0.20533270195994985,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 2,
+          "three_peaks": 2,
+          "any_low_reference_estimate": 240,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0014380788662940833,
+          "mc_noise_mV": 0.0014400796702168938,
+          "central_peak_mV": 0.00021214201208145486,
+          "central_peak_over_noise": 0.1475176480606679,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0019174384883921109,
+          "mc_noise_mV": 0.001923004722462721,
+          "central_peak_mV": 0.00023701257835590978,
+          "central_peak_over_noise": 0.12360896049117033,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.0038348769767842217,
+          "mc_noise_mV": 0.003882464067478821,
+          "central_peak_mV": 0.0004060456440295552,
+          "central_peak_over_noise": 0.10588231291060848,
+          "seed": 98541
+        }
+      }
+    },
+    "wide-side-z": {
+      "case": "wide-side-z",
+      "preset": "wide-side",
+      "object": "z",
+      "geometry": {
+        "length": 8.0,
+        "axis": "x",
+        "roll": 90
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 1,
+        "nr": 21,
+        "nz": 21,
+        "fov": 14.4,
+        "fovz": 14.4,
+        "tau": 3750,
+        "pairs": 16,
+        "ref": 128,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -1.8800000000000001,
+            0.0,
+            1.8800000000000001
+          ],
+          "max_deviation_mm": 0.11999999999999988,
+          "highest_valley_fraction": 0.1378274814872738,
+          "min_dip_over_noise": 15.579383356404463
+        },
+        "test_line_xyz": [
+          6.123233995736766e-17,
+          0.0,
+          1.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.003281236776787386
+      },
+      "metrics": {
+        "fov_mm": 14.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.6857142857142857,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9590122918850721,
+          null,
+          0.9603523774246147
+        ],
+        "kspace_shape": [
+          1,
+          21,
+          21
+        ],
+        "frames": 14592,
+        "ADC_bytes": 2157281280,
+        "acquisition_min": 72.96,
+        "minimum_with_rests_min": 73.04333333333332,
+        "peak_T_and_A_us": [
+          2572,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 256,
+          "estimated_linear_noise_mV": 0.003281236776787386,
+          "mc_noise_mV": 0.0032899832344219695,
+          "central_peak_mV": 0.07048619576433406,
+          "central_peak_over_noise": 21.48159384990989,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 256,
+          "estimated_linear_noise_mV": 0.004921855165181079,
+          "mc_noise_mV": 0.004943806022295114,
+          "central_peak_mV": 0.07025478219411997,
+          "central_peak_over_noise": 14.274045016831625,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 256,
+          "three_peaks": 256,
+          "any_low_reference_estimate": 12,
+          "pass_and_reference": 244,
+          "estimated_linear_noise_mV": 0.006562473553574772,
+          "mc_noise_mV": 0.006601781459561728,
+          "central_peak_mV": 0.06996606491981085,
+          "central_peak_over_noise": 10.661538572098058,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 161,
+          "three_peaks": 216,
+          "any_low_reference_estimate": 254,
+          "pass_and_reference": 2,
+          "estimated_linear_noise_mV": 0.013124947107149544,
+          "mc_noise_mV": 0.013317389688046978,
+          "central_peak_mV": 0.06813183175464503,
+          "central_peak_over_noise": 5.191017624561064,
+          "seed": 98541
+        }
+      }
+    },
+    "wide-x": {
+      "case": "wide-x",
+      "preset": "wide",
+      "object": "x",
+      "geometry": {
+        "length": 8.0,
+        "axis": "z",
+        "roll": 0
+      },
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94
+      },
+      "plan": {
+        "angles": 23,
+        "nr": 23,
+        "nz": 21,
+        "fov": 14.4,
+        "fovz": 14.4,
+        "tau": 3750,
+        "pairs": 4,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.34354542769972,
+        "gx": 0.34074462281916446,
+        "ga": 8.038390739121624,
+        "off_t": -0.18674276412261348,
+        "off_a": 1.1728505350626068,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "origin": "simulated",
+      "sigma_single_echo_mV": 1.778974841249076,
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -2.16,
+            -0.2,
+            1.96
+          ],
+          "max_deviation_mm": 0.2,
+          "highest_valley_fraction": 0.050032323717747226,
+          "min_dip_over_noise": 5.955357268784583
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0013641522342836745
+      },
+      "metrics": {
+        "fov_mm": 14.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.6260869565217392,
+          0.6857142857142857
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9654372782092401,
+          0.9654800220217477,
+          0.9603523774246149
+        ],
+        "kspace_shape": [
+          23,
+          21,
+          23
+        ],
+        "frames": 96048,
+        "ADC_bytes": 14199736320,
+        "acquisition_min": 480.23999999999995,
+        "minimum_with_rests_min": 482.15666666666664,
+        "peak_T_and_A_us": [
+          2829,
+          2030
+        ]
+      },
+      "noise": {
+        "1.0": {
+          "trials": 256,
+          "separated": 241,
+          "three_peaks": 253,
+          "any_low_reference_estimate": 0,
+          "pass_and_reference": 241,
+          "estimated_linear_noise_mV": 0.0013641522342836745,
+          "mc_noise_mV": 0.0013388690452522595,
+          "central_peak_mV": 0.008306596056974796,
+          "central_peak_over_noise": 6.08920019937265,
+          "seed": 98541
+        },
+        "1.5": {
+          "trials": 256,
+          "separated": 110,
+          "three_peaks": 175,
+          "any_low_reference_estimate": 139,
+          "pass_and_reference": 45,
+          "estimated_linear_noise_mV": 0.0020462283514255117,
+          "mc_noise_mV": 0.0020111459137738576,
+          "central_peak_mV": 0.00826721361704728,
+          "central_peak_over_noise": 4.040220443279411,
+          "seed": 98541
+        },
+        "2.0": {
+          "trials": 256,
+          "separated": 31,
+          "three_peaks": 57,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.002728304468567349,
+          "mc_noise_mV": 0.002682180263905603,
+          "central_peak_mV": 0.008211824823163585,
+          "central_peak_over_noise": 3.0098637882141026,
+          "seed": 98541
+        },
+        "4.0": {
+          "trials": 256,
+          "separated": 0,
+          "three_peaks": 0,
+          "any_low_reference_estimate": 256,
+          "pass_and_reference": 0,
+          "estimated_linear_noise_mV": 0.005456608937134698,
+          "mc_noise_mV": 0.00536222949446437,
+          "central_peak_mV": 0.007832280124743893,
+          "central_peak_over_noise": 1.4353750131224678,
+          "seed": 98541
+        }
+      }
+    }
+  }
+}

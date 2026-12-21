@@ -1,0 +1,331 @@
+{
+  "boolean_ms": 11658.266,
+  "budget_exceeded": false,
+  "budget_s": 90,
+  "checked": 353,
+  "count": 6,
+  "interferences": [
+    {
+      "a": "Plywood",
+      "a_part": {
+        "component": "base",
+        "path": [
+          "base:1"
+        ],
+        "path_ids": [
+          375
+        ]
+      },
+      "area_mm2": 118.63527883969849,
+      "b": "Brass fixing",
+      "b_part": {
+        "component": "wood screw",
+        "path": [
+          "wood screw:1"
+        ],
+        "path_ids": [
+          414
+        ]
+      },
+      "bbox": {
+        "max": [
+          -41.25,
+          -76.5,
+          -95.99999999999999
+        ],
+        "min": [
+          -44.25000000000009,
+          -79.50000000000011,
+          -103.01000000000009
+        ]
+      },
+      "center": [
+        -42.75,
+        -78,
+        -99.40084448885708
+      ],
+      "intent": "unintended",
+      "volume_mm3": 22.216505488146282
+    },
+    {
+      "a": "Plywood",
+      "a_part": {
+        "component": "base",
+        "path": [
+          "base:1"
+        ],
+        "path_ids": [
+          375
+        ]
+      },
+      "area_mm2": 118.63527883969768,
+      "b": "Brass fixing (wood screw:2)",
+      "b_part": {
+        "component": "wood screw",
+        "path": [
+          "wood screw:2"
+        ],
+        "path_ids": [
+          416
+        ]
+      },
+      "bbox": {
+        "max": [
+          -41.25,
+          79.50000000000001,
+          -95.99999999999999
+        ],
+        "min": [
+          -44.25000000000002,
+          76.49999999999997,
+          -103.01000000000003
+        ]
+      },
+      "center": [
+        -42.75,
+        78,
+        -99.40084448885705
+      ],
+      "intent": "unintended",
+      "volume_mm3": 22.216505488146275
+    },
+    {
+      "a": "Plywood",
+      "a_part": {
+        "component": "base",
+        "path": [
+          "base:1"
+        ],
+        "path_ids": [
+          375
+        ]
+      },
+      "area_mm2": 118.63527883969824,
+      "b": "Brass fixing (wood screw:3)",
+      "b_part": {
+        "component": "wood screw",
+        "path": [
+          "wood screw:3"
+        ],
+        "path_ids": [
+          417
+        ]
+      },
+      "bbox": {
+        "max": [
+          44.45,
+          -76.5,
+          -95.99999999999999
+        ],
+        "min": [
+          41.44999999999992,
+          -79.50000000000011,
+          -103.01000000000005
+        ]
+      },
+      "center": [
+        42.949999999999996,
+        -78,
+        -99.40084448885706
+      ],
+      "intent": "unintended",
+      "volume_mm3": 22.216505488146243
+    },
+    {
+      "a": "Plywood",
+      "a_part": {
+        "component": "base",
+        "path": [
+          "base:1"
+        ],
+        "path_ids": [
+          375
+        ]
+      },
+      "area_mm2": 118.63527883969755,
+      "b": "Brass fixing (wood screw:4)",
+      "b_part": {
+        "component": "wood screw",
+        "path": [
+          "wood screw:4"
+        ],
+        "path_ids": [
+          418
+        ]
+      },
+      "bbox": {
+        "max": [
+          44.45,
+          79.50000000000001,
+          -95.99999999999999
+        ],
+        "min": [
+          41.44999999999999,
+          76.49999999999997,
+          -103.01000000000002
+        ]
+      },
+      "center": [
+        42.95000000000001,
+        78,
+        -99.40084448885705
+      ],
+      "intent": "unintended",
+      "volume_mm3": 22.21650548814609
+    },
+    {
+      "a": "Plywood",
+      "a_part": {
+        "component": "base",
+        "path": [
+          "base:1"
+        ],
+        "path_ids": [
+          375
+        ]
+      },
+      "area_mm2": 118.63527883969768,
+      "b": "Brass fixing (wood screw:5)",
+      "b_part": {
+        "component": "wood screw",
+        "path": [
+          "wood screw:5"
+        ],
+        "path_ids": [
+          419
+        ]
+      },
+      "bbox": {
+        "max": [
+          82.00000000000001,
+          -64.5,
+          -95.99999999999999
+        ],
+        "min": [
+          78.99999999999999,
+          -67.50000000000006,
+          -103.01000000000002
+        ]
+      },
+      "center": [
+        80.50000000000001,
+        -66,
+        -99.40084448885706
+      ],
+      "intent": "unintended",
+      "volume_mm3": 22.216505488146126
+    },
+    {
+      "a": "Plywood",
+      "a_part": {
+        "component": "base",
+        "path": [
+          "base:1"
+        ],
+        "path_ids": [
+          375
+        ]
+      },
+      "area_mm2": 118.63527883968187,
+      "b": "Brass fixing (wood screw:6)",
+      "b_part": {
+        "component": "wood screw",
+        "path": [
+          "wood screw:6"
+        ],
+        "path_ids": [
+          420
+        ]
+      },
+      "bbox": {
+        "max": [
+          115,
+          -64.5,
+          -95.99999999999999
+        ],
+        "min": [
+          111.99999999999997,
+          -67.50000000000006,
+          -103.01000000000003
+        ]
+      },
+      "center": [
+        113.5,
+        -66,
+        -99.40084448885706
+      ],
+      "intent": "unintended",
+      "volume_mm3": 22.216505488145927
+    }
+  ],
+  "ms": 58622.181,
+  "pairs_below_threshold": 0,
+  "pairs_candidate": 318,
+  "pairs_cleared": 191,
+  "pairs_excluded": 0,
+  "pairs_intersected": 127,
+  "pairs_not_checked": 0,
+  "skipped_pairs": 0,
+  "slowest": [
+    {
+      "a": "RF former",
+      "b": "Winding",
+      "boolean_ms": 3899.842,
+      "ms": 3899.847,
+      "tessellate_ms": 0
+    },
+    {
+      "a": "Brass fixing (wood screw:5)",
+      "b": "Coil terminal guard",
+      "boolean_ms": 305.887,
+      "ms": 305.894,
+      "tessellate_ms": 0
+    },
+    {
+      "a": "Brass fixing (wood screw:6)",
+      "b": "Coil terminal guard",
+      "boolean_ms": 292.044,
+      "ms": 292.048,
+      "tessellate_ms": 0
+    },
+    {
+      "a": "Bore frame",
+      "b": "Brass fixing",
+      "boolean_ms": 283.787,
+      "ms": 285.997,
+      "tessellate_ms": 0
+    },
+    {
+      "a": "Bore frame (stand:2)",
+      "b": "Brass fixing (wood screw:3)",
+      "boolean_ms": 283.345,
+      "ms": 283.361,
+      "tessellate_ms": 0
+    },
+    {
+      "a": "Bore frame (stand:2)",
+      "b": "Brass fixing (wood screw:4)",
+      "boolean_ms": 281.952,
+      "ms": 281.965,
+      "tessellate_ms": 0
+    },
+    {
+      "a": "Plywood",
+      "b": "Brass fixing",
+      "boolean_ms": 132.467,
+      "ms": 281.63,
+      "tessellate_ms": 0
+    },
+    {
+      "a": "board post (board post:3)",
+      "b": "console_PCB",
+      "boolean_ms": 235.335,
+      "ms": 235.342,
+      "tessellate_ms": 0
+    }
+  ],
+  "tessellate_ms": 0,
+  "threads": 16,
+  "truncated": false,
+  "unchecked": []
+}

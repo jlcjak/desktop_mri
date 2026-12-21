@@ -1,0 +1,414 @@
+{
+  "checked_digests": 14,
+  "method": "Fitted plate R-L and diode decay. RF resistor uses sinusoidal peak current. R22/R23 series limiter assumes full sinusoid divided equally. First-order values. No nonlinear driver, parasitic, pulse rating, temperature, failure, emissions or electrical safety approval.",
+  "open_measurements": [
+    "Gradient current, voltage and ballast temperature on both polarities and axes",
+    "Actual pulse and pulse-train tank, driver and clamp voltages, duty and rise time, return currents and ringing",
+    "Supply sag at U5 and simultaneous gradient load, ADC timing, trigger feedthrough, sample and chassis heating",
+    "Idle pickup and reversal of phase when excitation changes sign, RF containment and physical guard"
+  ],
+  "v1_us": {
+    "max_gradient": 2180,
+    "maximum_width": 90,
+    "min_TR": 100000
+  },
+  "train_limits_us": {
+    "tau": 4000,
+    "max_gradient": 3580,
+    "gradient_end_before_echo": 210,
+    "earliest_receive_after_gradient": 70,
+    "earliest_receive_after_repeat_RF": 500,
+    "detector_tail": 90,
+    "maximum_width": 60,
+    "minimum_TR": 250000
+  },
+  "rf": {
+    "estimated_tank_Vpeak": 34.35098708014244,
+    "sinusoidal_Apeak": 0.5739987620477055,
+    "estimated_90_us": 40.73301011693588,
+    "capacitor_Vdc_rating": 100,
+    "driver_specification": "4.5 to 26 V recommended. The application-specific output, including any reverse voltage and 5 V drive behaviour, is unverified. A peak rating at 12 V does not qualify this waveform."
+  },
+  "per_axis": {
+    "T": {
+      "ref": "R51",
+      "ballast_ohm": 2.2,
+      "nameplate_W": 1.0,
+      "current_A": 0.6067782765126296,
+      "upper_model_A": 0.7634683567522879,
+      "nominal_during_pulse_W": 0.8099957290648019,
+      "upper_during_pulse_W": 1.2823446498764852,
+      "upper_exceeds_continuous": true,
+      "nameplate_current_A_no_derating": 0.6579516949597689,
+      "decay_us": 9.704674916922919,
+      "before_earliest_receive_after_decay_us": 60.29532508307708,
+      "max_energy_3580us_mJ": 2.8966872352540003
+    },
+    "A": {
+      "ref": "R54",
+      "ballast_ohm": 3.3,
+      "nameplate_W": 2.0,
+      "current_A": 0.6902845163653838,
+      "upper_model_A": 0.8220972101941422,
+      "nominal_during_pulse_W": 1.572425954661513,
+      "upper_during_pulse_W": 2.2302846159296723,
+      "upper_exceeds_continuous": true,
+      "nameplate_current_A_no_derating": 0.7746354019799251,
+      "decay_us": 9.358234647070764,
+      "before_earliest_receive_after_decay_us": 60.641765352929234,
+      "max_energy_3580us_mJ": 5.623490497825942
+    }
+  },
+  "presets": {
+    "cal": {
+      "T": {
+        "longest_pulse_us": 910,
+        "worst_mJ": 0.7339986386509795,
+        "average_ballast_mW": 0.8549973823026029,
+        "average_per_plate_mW": 1.146909474284061
+      },
+      "A": {
+        "longest_pulse_us": 749,
+        "worst_mJ": 1.1719526201791988,
+        "average_ballast_mW": 1.3638979786227388,
+        "average_per_plate_mW": 0.7863884548463308
+      },
+      "nominal_RF_41us": {
+        "active_us": 2009,
+        "duty_percent": 0.6696666666666666,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 2.4270195725383212,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.9877502248252692
+      },
+      "longest_RF_60us": {
+        "active_us": 2940,
+        "duty_percent": 0.98,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 3.551735959812177,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 1.4454881338906378
+      }
+    },
+    "scout": {
+      "T": {
+        "longest_pulse_us": 2448,
+        "worst_mJ": 1.9797720699526447,
+        "average_ballast_mW": 3.0900804106037785,
+        "average_per_plate_mW": 4.14509163721245
+      },
+      "A": {
+        "longest_pulse_us": 2014,
+        "worst_mJ": 3.1610714528260124,
+        "average_ballast_mW": 4.934226495930162,
+        "average_per_plate_mW": 2.8449479439177567
+      },
+      "nominal_RF_41us": {
+        "active_us": 2009,
+        "duty_percent": 0.6696666666666666,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 2.4270195725383212,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.9877502248252692
+      },
+      "longest_RF_60us": {
+        "active_us": 2940,
+        "duty_percent": 0.98,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 3.551735959812177,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 1.4454881338906378
+      }
+    },
+    "detail": {
+      "T": {
+        "longest_pulse_us": 2448,
+        "worst_mJ": 1.9797720699526447,
+        "average_ballast_mW": 3.395109807358658,
+        "average_per_plate_mW": 4.554263773074624
+      },
+      "A": {
+        "longest_pulse_us": 2014,
+        "worst_mJ": 3.1610714528260124,
+        "average_ballast_mW": 5.421296064197946,
+        "average_per_plate_mW": 3.1257797152057756
+      },
+      "nominal_RF_41us": {
+        "active_us": 2009,
+        "duty_percent": 0.6696666666666666,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 2.4270195725383212,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.9877502248252692
+      },
+      "longest_RF_60us": {
+        "active_us": 2940,
+        "duty_percent": 0.98,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 3.551735959812177,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 1.4454881338906378
+      }
+    },
+    "water": {
+      "T": {
+        "longest_pulse_us": 2448,
+        "worst_mJ": 1.9797720699526447,
+        "average_ballast_mW": 0.5650432750818337,
+        "average_per_plate_mW": 0.7579596136617051
+      },
+      "A": {
+        "longest_pulse_us": 2014,
+        "worst_mJ": 3.1610714528260124,
+        "average_ballast_mW": 0.902258559255801,
+        "average_per_plate_mW": 0.520219052602104
+      },
+      "nominal_RF_41us": {
+        "active_us": 2009,
+        "duty_percent": 0.1148,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 0.41606049814942647,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.16932860997004615
+      },
+      "longest_RF_60us": {
+        "active_us": 2940,
+        "duty_percent": 0.16799999999999998,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 0.6088690216820876,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.24779796580982363
+      }
+    },
+    "plant": {
+      "T": {
+        "longest_pulse_us": 2448,
+        "worst_mJ": 1.9797720699526447,
+        "average_ballast_mW": 1.5846566208224506,
+        "average_per_plate_mW": 2.1256880190833076
+      },
+      "A": {
+        "longest_pulse_us": 2014,
+        "worst_mJ": 3.1610714528260124,
+        "average_ballast_mW": 2.5303725620154673,
+        "average_per_plate_mW": 1.4589476635475676
+      },
+      "nominal_RF_41us": {
+        "active_us": 2009,
+        "duty_percent": 0.3348333333333333,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 1.2135097862691606,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.4938751124126346
+      },
+      "longest_RF_60us": {
+        "active_us": 2940,
+        "duty_percent": 0.49,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 1.7758679799060886,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.7227440669453189
+      }
+    },
+    "end": {
+      "T": {
+        "longest_pulse_us": 2797,
+        "worst_mJ": 2.2624605793962607,
+        "average_ballast_mW": 2.5432666076354833,
+        "average_per_plate_mW": 3.4115853782755376
+      },
+      "A": {
+        "longest_pulse_us": 0,
+        "worst_mJ": 0.0,
+        "average_ballast_mW": 0.0,
+        "average_per_plate_mW": 0.0
+      },
+      "nominal_RF_41us": {
+        "active_us": 2009,
+        "duty_percent": 0.6696666666666666,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 2.4270195725383212,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.9877502248252692
+      },
+      "longest_RF_60us": {
+        "active_us": 2940,
+        "duty_percent": 0.98,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 3.551735959812177,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 1.4454881338906378
+      }
+    },
+    "slices": {
+      "T": {
+        "longest_pulse_us": 2797,
+        "worst_mJ": 2.2624605793962607,
+        "average_ballast_mW": 3.552499388443215,
+        "average_per_plate_mW": 4.765389099813449
+      },
+      "A": {
+        "longest_pulse_us": 1040,
+        "worst_mJ": 1.6295285729856988,
+        "average_ballast_mW": 2.632030061808043,
+        "average_per_plate_mW": 1.5175607603029053
+      },
+      "nominal_RF_41us": {
+        "active_us": 2009,
+        "duty_percent": 0.6696666666666666,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 2.4270195725383212,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.9877502248252692
+      },
+      "longest_RF_60us": {
+        "active_us": 2940,
+        "duty_percent": 0.98,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 3.551735959812177,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 1.4454881338906378
+      }
+    },
+    "volume": {
+      "T": {
+        "longest_pulse_us": 2797,
+        "worst_mJ": 2.2624605793962607,
+        "average_ballast_mW": 3.759277941904636,
+        "average_per_plate_mW": 5.042765717511353
+      },
+      "A": {
+        "longest_pulse_us": 2078,
+        "worst_mJ": 3.2617067139243496,
+        "average_ballast_mW": 5.361035007215341,
+        "average_per_plate_mW": 3.0910347414388886
+      },
+      "nominal_RF_41us": {
+        "active_us": 2009,
+        "duty_percent": 0.6696666666666666,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 2.4270195725383212,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.9877502248252692
+      },
+      "longest_RF_60us": {
+        "active_us": 2940,
+        "duty_percent": 0.98,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 3.551735959812177,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 1.4454881338906378
+      }
+    },
+    "wide-side": {
+      "T": {
+        "longest_pulse_us": 2525,
+        "worst_mJ": 2.0421417410906346,
+        "average_ballast_mW": 3.4456904114704034,
+        "average_per_plate_mW": 4.622113541122498
+      },
+      "A": {
+        "longest_pulse_us": 2078,
+        "worst_mJ": 3.2617067139243496,
+        "average_ballast_mW": 5.502114875826272,
+        "average_per_plate_mW": 3.1723777609504387
+      },
+      "nominal_RF_41us": {
+        "active_us": 2009,
+        "duty_percent": 0.6696666666666666,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 2.4270195725383212,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.9877502248252692
+      },
+      "longest_RF_60us": {
+        "active_us": 2940,
+        "duty_percent": 0.98,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 3.551735959812177,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 1.4454881338906378
+      }
+    },
+    "wide": {
+      "T": {
+        "longest_pulse_us": 2778,
+        "worst_mJ": 2.2470706605440296,
+        "average_ballast_mW": 3.612691034687103,
+        "average_per_plate_mW": 4.846131299472532
+      },
+      "A": {
+        "longest_pulse_us": 2078,
+        "worst_mJ": 3.2617067139243496,
+        "average_ballast_mW": 5.2642018625858364,
+        "average_per_plate_mW": 3.0352032436460683
+      },
+      "nominal_RF_41us": {
+        "active_us": 2009,
+        "duty_percent": 0.6696666666666666,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 2.4270195725383212,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.9877502248252692
+      },
+      "longest_RF_60us": {
+        "active_us": 2940,
+        "duty_percent": 0.98,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 3.551735959812177,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 1.4454881338906378
+      }
+    },
+    "deep": {
+      "T": {
+        "longest_pulse_us": 2797,
+        "worst_mJ": 2.2624605793962607,
+        "average_ballast_mW": 3.782096017424543,
+        "average_per_plate_mW": 5.073374310637369
+      },
+      "A": {
+        "longest_pulse_us": 2078,
+        "worst_mJ": 3.2617067139243496,
+        "average_ballast_mW": 5.393575432145329,
+        "average_per_plate_mW": 3.109796712555361
+      },
+      "nominal_RF_41us": {
+        "active_us": 2009,
+        "duty_percent": 0.6696666666666666,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 2.4270195725383212,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 0.9877502248252692
+      },
+      "longest_RF_60us": {
+        "active_us": 2940,
+        "duty_percent": 0.98,
+        "R17_W_during": 0.3624220367155283,
+        "R17_average_mW": 3.551735959812177,
+        "R22_R23_each_W_during": 0.14749878917251408,
+        "R22_R23_each_average_mW": 1.4454881338906378
+      }
+    }
+  },
+  "both_windings_A": {
+    "nominal": 1.2970627928780134,
+    "upper_model": 1.5855655669464301
+  },
+  "RF_upper_duty": {
+    "active_us": 2940,
+    "duty_percent": 1.176,
+    "R17_W_during": 0.3624220367155283,
+    "R17_average_mW": 4.262083151774613,
+    "R22_R23_each_W_during": 0.14749878917251408,
+    "R22_R23_each_average_mW": 1.7345857606687656
+  },
+  "DAQ": {
+    "max_shot_us": 40686,
+    "min_train_shot_interval_us": 250000,
+    "peak_buffer_us": 42240,
+    "ica": "ADC08100 reads at 22 MS/s. Clocking continues during gaps. The data-sheet minimum conversion rate is 20 MHz typical.",
+    "payload_MB_s_300ms": 0.4928,
+    "transfer_min_MB_s_after_longest_sequence_300ms": 0.5701196233138204
+  }
+}

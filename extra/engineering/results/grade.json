@@ -1,0 +1,407 @@
+{
+  "scope": "Lot sensitivity for the graded 10 mm alternative. Estimates only.\n\nThe same three dimensions and polarization are used for every cube in each\ncase. Real magnets can vary independently. See environment.json and sorting.json\nfor separate estimates of placement, angle and within-lot variation. Load values\ndescribe restrained trays in the fitted positions only. They are NOT limits on\nforces during handling. There is NO bench or USB access.\n",
+  "source": "https://www.supermagnete.de/eng/data_sheet_W-10-N.pdf",
+  "assumptions": "Pocket centres fixed. Uniform equal cubes. Finite cuboids, 5 by 5 by 5 cells per load integration. Full separation load applied conservatively at both stands plus an extra one-sided perturbation up to the same load. Existing compliance matrices. Nominal 6.18056 uH and 40 pF stray for tuning.",
+  "reference": {
+    "edge_mm": 10.0,
+    "br_T": 1.24,
+    "field_mT": 36.08735850559048,
+    "proton_Hz": 1536508.7128498915,
+    "matched_16mm_cylinder_span_Hz": 42.17908576557569,
+    "isolated_mT": [
+      21.358055425100865,
+      14.668906122616342,
+      14.668906122616342,
+      21.358055425100865
+    ],
+    "cumulative_mT": [
+      5.2196399774265245,
+      18.043679252795236,
+      30.867718528163948,
+      36.08735850559047
+    ],
+    "nominal_full_width_pocket_gap_mm": 0.5,
+    "interfaces_N": [
+      7.018565953717933,
+      12.858554751857783,
+      7.01856595376285
+    ],
+    "highest_interface_N": 12.858554751857783,
+    "max_in_place_cube_N": 2.257176157351191,
+    "max_in_place_cube_Nmm": 47.84693856499286,
+    "support_load_cases": 36,
+    "max_bearing_mismatch_mm": 0.22629796213933462,
+    "max_additional_tie_N": 5.723141390637631,
+    "max_force_residual_N": 1.2598181436486223e-11,
+    "closest_ideal_C_pF": 1690.0,
+    "closest_ideal_rows": [
+      3,
+      4
+    ],
+    "estimated_peak_Hz": 1539157.8677041896
+  },
+  "graded": [
+    {
+      "edge_mm": 9.9,
+      "br_T": 1.29,
+      "field_mT": 36.427444025878174,
+      "proton_Hz": 1550988.6966080593,
+      "matched_16mm_cylinder_span_Hz": 42.27354443593202,
+      "isolated_mT": [
+        21.559435599622237,
+        14.80718796575696,
+        14.80718796575696,
+        21.559435599622237
+      ],
+      "cumulative_mT": [
+        5.268824669937181,
+        18.213722012939087,
+        31.158619355940992,
+        36.427444025878174
+      ],
+      "nominal_full_width_pocket_gap_mm": 0.5999999999999996,
+      "interfaces_N": [
+        7.152558542751818,
+        13.110618560961418,
+        7.152558542811884
+      ],
+      "highest_interface_N": 13.110618560961418,
+      "max_in_place_cube_N": 2.298695531892519,
+      "max_in_place_cube_Nmm": 48.71207531807199,
+      "support_load_cases": 36,
+      "max_bearing_mismatch_mm": 0.23080050311317576,
+      "max_additional_tie_N": 5.820108006497632,
+      "max_force_residual_N": 2.4347452154822518e-11,
+      "closest_ideal_C_pF": 1690.0,
+      "closest_ideal_rows": [
+        3,
+        4
+      ],
+      "estimated_peak_Hz": 1539157.8677041896
+    },
+    {
+      "edge_mm": 9.9,
+      "br_T": 1.305,
+      "field_mT": 36.851018956411636,
+      "proton_Hz": 1569023.4488941994,
+      "matched_16mm_cylinder_span_Hz": 42.76509727578837,
+      "isolated_mT": [
+        21.81012671124575,
+        14.979364570009942,
+        14.979364570009942,
+        21.81012671124575
+      ],
+      "cumulative_mT": [
+        5.3300900730759855,
+        18.425509478205818,
+        31.52092888333565,
+        36.851018956411636
+      ],
+      "nominal_full_width_pocket_gap_mm": 0.5999999999999996,
+      "interfaces_N": [
+        7.319864198227221,
+        13.41728933043767,
+        7.319864198288693
+      ],
+      "highest_interface_N": 13.41728933043767,
+      "max_in_place_cube_N": 2.352464370050633,
+      "max_in_place_cube_Nmm": 49.85150055198581,
+      "support_load_cases": 36,
+      "max_bearing_mismatch_mm": 0.23627847206085997,
+      "max_additional_tie_N": 5.9380814149227445,
+      "max_force_residual_N": 1.3297321477986113e-11,
+      "closest_ideal_C_pF": 1617.0,
+      "closest_ideal_rows": [
+        1,
+        2,
+        4
+      ],
+      "estimated_peak_Hz": 1572696.6583611674
+    },
+    {
+      "edge_mm": 9.9,
+      "br_T": 1.32,
+      "field_mT": 37.27459388694511,
+      "proton_Hz": 1587058.2011803398,
+      "matched_16mm_cylinder_span_Hz": 43.25665011889458,
+      "isolated_mT": [
+        22.060817822869264,
+        15.151541174262933,
+        15.151541174262933,
+        22.060817822869264
+      ],
+      "cumulative_mT": [
+        5.39135547621479,
+        18.637296943472556,
+        31.883238410730318,
+        37.27459388694511
+      ],
+      "nominal_full_width_pocket_gap_mm": 0.5999999999999996,
+      "interfaces_N": [
+        7.489104023130084,
+        13.727505426728673,
+        7.489104023192977
+      ],
+      "highest_interface_N": 13.727505426728673,
+      "max_in_place_cube_N": 2.4068548132741583,
+      "max_in_place_cube_Nmm": 51.00409833195641,
+      "support_load_cases": 36,
+      "max_bearing_mismatch_mm": 0.24181977018761835,
+      "max_additional_tie_N": 6.057418677776807,
+      "max_force_residual_N": 1.2553979673040767e-11,
+      "closest_ideal_C_pF": 1570.0,
+      "closest_ideal_rows": [
+        2,
+        4
+      ],
+      "estimated_peak_Hz": 1595487.0377668678
+    },
+    {
+      "edge_mm": 10.0,
+      "br_T": 1.29,
+      "field_mT": 37.542493929203,
+      "proton_Hz": 1598464.7093357742,
+      "matched_16mm_cylinder_span_Hz": 43.879855352663796,
+      "isolated_mT": [
+        22.21926733740332,
+        15.26039427272184,
+        15.26039427272184,
+        22.21926733740332
+      ],
+      "cumulative_mT": [
+        5.4301093313550135,
+        18.771246964601502,
+        32.112384597847985,
+        37.542493929203005
+      ],
+      "nominal_full_width_pocket_gap_mm": 0.5,
+      "interfaces_N": [
+        7.595990897230756,
+        13.91644183309478,
+        7.595990897279369
+      ],
+      "highest_interface_N": 13.91644183309478,
+      "max_in_place_cube_N": 2.4428764590583483,
+      "max_in_place_cube_Nmm": 51.78335748309353,
+      "support_load_cases": 36,
+      "max_bearing_mismatch_mm": 0.24519468520840182,
+      "max_additional_tie_N": 6.130100765711908,
+      "max_force_residual_N": 1.4570872219498735e-11,
+      "closest_ideal_C_pF": 1570.0,
+      "closest_ideal_rows": [
+        2,
+        4
+      ],
+      "estimated_peak_Hz": 1595487.0377668678
+    },
+    {
+      "edge_mm": 10.0,
+      "br_T": 1.305,
+      "field_mT": 37.979034556286756,
+      "proton_Hz": 1617051.508281539,
+      "matched_16mm_cylinder_span_Hz": 44.39008622837661,
+      "isolated_mT": [
+        22.477630911094053,
+        15.43784071775349,
+        15.43784071775349,
+        22.477630911094053
+      ],
+      "cumulative_mT": [
+        5.49325013753356,
+        18.989517278143378,
+        32.4857844187532,
+        37.979034556286756
+      ],
+      "nominal_full_width_pocket_gap_mm": 0.5,
+      "interfaces_N": [
+        7.773668888742511,
+        14.241961632597949,
+        7.773668888792261
+      ],
+      "highest_interface_N": 14.241961632597949,
+      "max_in_place_cube_N": 2.500017836480888,
+      "max_in_place_cube_Nmm": 52.99462314623243,
+      "support_load_cases": 36,
+      "max_bearing_mismatch_mm": 0.2510093489387817,
+      "max_additional_tie_N": 6.255325221637225,
+      "max_force_residual_N": 1.797829044723119e-11,
+      "closest_ideal_C_pF": 1517.0,
+      "closest_ideal_rows": [
+        1,
+        4
+      ],
+      "estimated_peak_Hz": 1622414.8468377856
+    },
+    {
+      "edge_mm": 10.0,
+      "br_T": 1.32,
+      "field_mT": 38.4155751833705,
+      "proton_Hz": 1635638.3072273035,
+      "matched_16mm_cylinder_span_Hz": 44.90031710497575,
+      "isolated_mT": [
+        22.73599448478479,
+        15.615287162785139,
+        15.615287162785139,
+        22.73599448478479
+      ],
+      "cumulative_mT": [
+        5.556390943712107,
+        19.207787591685253,
+        32.859184239658404,
+        38.415575183370514
+      ],
+      "nominal_full_width_pocket_gap_mm": 0.5,
+      "interfaces_N": [
+        7.953400961080989,
+        14.57124466677745,
+        7.953400961131889
+      ],
+      "highest_interface_N": 14.57124466677745,
+      "max_in_place_cube_N": 2.557819807862068,
+      "max_in_place_cube_Nmm": 54.219891880621475,
+      "support_load_cases": 36,
+      "max_bearing_mismatch_mm": 0.25689123426995714,
+      "max_additional_tie_N": 6.381997359136189,
+      "max_force_residual_N": 1.2613540920098021e-11,
+      "closest_ideal_C_pF": 1470.0,
+      "closest_ideal_rows": [
+        4
+      ],
+      "estimated_peak_Hz": 1647470.8710542654
+    },
+    {
+      "edge_mm": 10.1,
+      "br_T": 1.29,
+      "field_mT": 38.680069355728904,
+      "proton_Hz": 1646899.8020320216,
+      "matched_16mm_cylinder_span_Hz": 45.54128062221244,
+      "isolated_mT": [
+        22.892420942152455,
+        15.722752791861407,
+        15.722752791861407,
+        22.892420942152455
+      ],
+      "cumulative_mT": [
+        5.5946525259357545,
+        19.340034677864452,
+        33.085416829793154,
+        38.680069355728904
+      ],
+      "nominal_full_width_pocket_gap_mm": 0.40000000000000036,
+      "interfaces_N": [
+        8.062039377464686,
+        14.762688249277337,
+        8.062039377544922
+      ],
+      "highest_interface_N": 14.762688249277337,
+      "max_in_place_cube_N": 2.5947328691878506,
+      "max_in_place_cube_Nmm": 55.01597381268006,
+      "support_load_cases": 36,
+      "max_bearing_mismatch_mm": 0.2603109343171073,
+      "max_additional_tie_N": 6.455643934541113,
+      "max_force_residual_N": 1.3598333902363864e-11,
+      "closest_ideal_C_pF": 1470.0,
+      "closest_ideal_rows": [
+        4
+      ],
+      "estimated_peak_Hz": 1647470.8710542654
+    },
+    {
+      "edge_mm": 10.1,
+      "br_T": 1.305,
+      "field_mT": 39.12983760405131,
+      "proton_Hz": 1666049.7997300674,
+      "matched_16mm_cylinder_span_Hz": 46.07083039644617,
+      "isolated_mT": [
+        23.158611883340274,
+        15.90557549874351,
+        15.90557549874351,
+        23.158611883340274
+      ],
+      "cumulative_mT": [
+        5.659706625074542,
+        19.564918802025662,
+        33.47013097897678,
+        39.129837604051325
+      ],
+      "nominal_full_width_pocket_gap_mm": 0.40000000000000036,
+      "interfaces_N": [
+        8.25061871931182,
+        15.108002617466225,
+        8.250618719393934
+      ],
+      "highest_interface_N": 15.108002617466225,
+      "max_in_place_cube_N": 2.6554263232670157,
+      "max_in_place_cube_Nmm": 56.30285367606483,
+      "support_load_cases": 36,
+      "max_bearing_mismatch_mm": 0.26647918270525345,
+      "max_additional_tie_N": 6.588483177949981,
+      "max_force_residual_N": 1.6089292051275664e-11,
+      "closest_ideal_C_pF": 1470.0,
+      "closest_ideal_rows": [
+        4
+      ],
+      "estimated_peak_Hz": 1647470.8710542654
+    },
+    {
+      "edge_mm": 10.1,
+      "br_T": 1.32,
+      "field_mT": 39.57960585237373,
+      "proton_Hz": 1685199.7974281139,
+      "matched_16mm_cylinder_span_Hz": 46.600380172452546,
+      "isolated_mT": [
+        23.4248028245281,
+        16.088398205625627,
+        16.088398205625627,
+        23.4248028245281
+      ],
+      "cumulative_mT": [
+        5.724760724213331,
+        19.78980292618688,
+        33.85484512816043,
+        39.57960585237376
+      ],
+      "nominal_full_width_pocket_gap_mm": 0.40000000000000036,
+      "interfaces_N": [
+        8.441378169157186,
+        15.45730905927579,
+        8.441378169241199
+      ],
+      "highest_interface_N": 15.45730905927579,
+      "max_in_place_cube_N": 2.7168214357748406,
+      "max_in_place_cube_Nmm": 57.60461076330375,
+      "support_load_cases": 36,
+      "max_bearing_mismatch_mm": 0.27271874037484006,
+      "max_additional_tie_N": 6.722858135152714,
+      "max_force_residual_N": 1.2924377314042443e-11,
+      "closest_ideal_C_pF": 1367.0,
+      "closest_ideal_rows": [
+        1,
+        2,
+        3
+      ],
+      "estimated_peak_Hz": 1706707.7850402
+    }
+  ],
+  "tuning_sweep": {
+    "conditions": "301 field frequencies across graded range, 5.7 to 6.8 uH, 25 to 75 pF, capacitances at -5%, nominal or +5% together. Assumes effective L and capacitors known. No driver, noise, parasitic or loading effects.",
+    "cases": 119196,
+    "worst": {
+      "fraction": 0.020942409465322935,
+      "target_Hz": 1551883.437280193,
+      "inductance_uH": 5.7,
+      "stray_pF": 25.0,
+      "tolerance": -0.05
+    },
+    "count_beyond_2p5_pct": 0
+  },
+  "sha256": {
+    "extra/engineering/grade.py": "172bf294f53ebecd6e23ba53dd2b6ab2a67be54d1dc979eb1e632ee9f52802e3",
+    "extra/engineering/magnet.py": "1941585f16911db49de464db4f8e343853ca3334b1dfab834f669f07080345a4",
+    "extra/engineering/loads.py": "8aeee4866c28d753da2541a9a92228e770501b104b87c7a74644facb6a5f3748",
+    "extra/engineering/paired_frame.py": "f5d1d59a49370cf33d3e4c27cdb9edb67eb0e4fc6ffb6c29b5e0d738b5dd15b9",
+    "extra/console/trim.py": "ef138d75be0be21639bde01d29a7fd7bb075c7603ca5936ba62527d2cd538752",
+    "extra/engineering/results/paired-frame.json": "75dd9d1c4bd87d4b28d412abe19c96f2ddf25db259f9dd0a63c013fcbd2936a8",
+    "extra/engineering/results/magnetic-loads.json": "261416b89f3b8b2aecbdbe731101557d2205c4b5aa80e0a8ee97b10b6f585118"
+  }
+}

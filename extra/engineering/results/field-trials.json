@@ -1,0 +1,131 @@
+{
+  "scope": "Synthetic consistency test, no meter or machine. These trials do not certify\nthe assembly or model the environment, laboratory accuracy or a safe threshold.\nAll individual poles must be inspected. Only whole-tray reversals are targeted.\n",
+  "conditions": "Exact finite cuboid nominal with dipole perturbations. Within-set SD 1% in strength, 1 degree axis per component, 0.15 mm position, 0.13 mm axial tray offset and 0.15 degree roll. Plus/minus 1 mm probe per coordinate, gain 0.98 to 1.02, offset \u00b10.08 mT, 0.05 mT independent SD, 0.01 mT rounding, common lot scaling 0.93 to 1.10. Isolated trays read correctly, then 16 assembly orientations. Assumptions only.",
+  "seed": 385508,
+  "packs": 1200,
+  "correct_residual_p01_p50_p99_pct": [
+    -0.8392110892175574,
+    0.007004590300363489,
+    0.8690695675979903
+  ],
+  "assemblies": [
+    {
+      "reversed": [],
+      "holds": 0
+    },
+    {
+      "reversed": [
+        1
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        2
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        1,
+        2
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        3
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        1,
+        3
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        2,
+        3
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        1,
+        2,
+        3
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        4
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        1,
+        4
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        2,
+        4
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        1,
+        2,
+        4
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        3,
+        4
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        1,
+        3,
+        4
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        2,
+        3,
+        4
+      ],
+      "holds": 1200
+    },
+    {
+      "reversed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "holds": 1200
+    }
+  ],
+  "sha256": {
+    "extra/engineering/field_trials.py": "3b18802c4999a02bb71dbdcedcf4302fdfa35f0c683692c373d9f0276199ad45",
+    "extra/engineering/polarity.py": "2ae4bbc2c2fe8cacf142d73f3c884da8f201617b07f8766462e3adb0edc14cd3",
+    "extra/engineering/magnet.py": "1941585f16911db49de464db4f8e343853ca3334b1dfab834f669f07080345a4",
+    "extra/design/placements.json": "5dee81e3084880cee04a2e93e9e960a367eebd80bec34096d48117dd4414e1eb",
+    "extra/console/check_field.py": "9705237577b33583799d3520b47ffc992f764a8a783403c61075678b6ee2d0ba"
+  }
+}

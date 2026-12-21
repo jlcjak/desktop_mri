@@ -1,0 +1,205 @@
+{
+  "plane_order_motor_to_cap": [
+    [
+      "BRIDGE",
+      8
+    ],
+    [
+      "SLEEVE1",
+      68.8
+    ],
+    [
+      "REAR",
+      8
+    ],
+    [
+      "PAN1",
+      12.6
+    ],
+    [
+      "LID1",
+      2
+    ],
+    [
+      "SP1-1",
+      14.4
+    ],
+    [
+      "PAN2",
+      12.6
+    ],
+    [
+      "LID2",
+      2
+    ],
+    [
+      "SP2-1",
+      11
+    ],
+    [
+      "PAN3",
+      12.6
+    ],
+    [
+      "LID3",
+      2
+    ],
+    [
+      "SP3-1",
+      14.4
+    ],
+    [
+      "PAN4",
+      12.6
+    ],
+    [
+      "LID4",
+      2
+    ],
+    [
+      "FRONT",
+      8
+    ]
+  ],
+  "dimensions": "mm",
+  "total": 190.99999999999997,
+  "p": [
+    0.1,
+    1,
+    50,
+    99,
+    99.9
+  ],
+  "nominal_balanced_tip": 0.8,
+  "assumptions": "Rod batch uniform \u00b10.35 mm plus \u00b10.15 independent. Washers 0.45\u20130.55 and nuts 3.05\u20133.30 mm. Four columns share Z scale and common slabs. Dry fit only. No adhesives in the clamping planes. No material compression or creep. Stress cases, not probabilities for real parts.",
+  "scenarios": [
+    {
+      "trials": 50000,
+      "stock_mm": 200,
+      "scale_sigma": 0.0012,
+      "print_sigma_mm": 0.058,
+      "flat_sigma_mm": 0.03,
+      "stack_p": [
+        189.9435,
+        190.2036,
+        191.0002,
+        191.7857,
+        192.0536
+      ],
+      "corner_range_p": [
+        0.0319,
+        0.0726,
+        0.3239,
+        0.7231,
+        0.874
+      ],
+      "worst_balanced_tip_p": [
+        0.1337,
+        0.2666,
+        0.7145,
+        1.1654,
+        1.3089
+      ],
+      "insufficient_full_nut_height": 3,
+      "under_one_full_pitch": 23577,
+      "under_pitch_with_measurement_guard": 33448
+    },
+    {
+      "trials": 50000,
+      "stock_mm": 200,
+      "scale_sigma": 0.00065,
+      "print_sigma_mm": 0.027,
+      "flat_sigma_mm": 0.012,
+      "stack_p": [
+        190.4755,
+        190.6062,
+        191.0001,
+        191.389,
+        191.5193
+      ],
+      "corner_range_p": [
+        0.0142,
+        0.031,
+        0.1407,
+        0.3137,
+        0.3769
+      ],
+      "worst_balanced_tip_p": [
+        0.3542,
+        0.4416,
+        0.7446,
+        1.0512,
+        1.1306
+      ],
+      "insufficient_full_nut_height": 0,
+      "under_one_full_pitch": 19090,
+      "under_pitch_with_measurement_guard": 32308
+    },
+    {
+      "trials": 50000,
+      "stock_mm": 205,
+      "scale_sigma": 0.0012,
+      "print_sigma_mm": 0.058,
+      "flat_sigma_mm": 0.03,
+      "stack_p": [
+        189.9435,
+        190.2036,
+        191.0002,
+        191.7857,
+        192.0536
+      ],
+      "corner_range_p": [
+        0.0319,
+        0.0726,
+        0.3239,
+        0.7231,
+        0.874
+      ],
+      "worst_balanced_tip_p": [
+        2.6337,
+        2.7666,
+        3.2145,
+        3.6654,
+        3.8089
+      ],
+      "insufficient_full_nut_height": 0,
+      "under_one_full_pitch": 0,
+      "under_pitch_with_measurement_guard": 0
+    },
+    {
+      "trials": 50000,
+      "stock_mm": 205,
+      "scale_sigma": 0.00065,
+      "print_sigma_mm": 0.027,
+      "flat_sigma_mm": 0.012,
+      "stack_p": [
+        190.4755,
+        190.6062,
+        191.0001,
+        191.389,
+        191.5193
+      ],
+      "corner_range_p": [
+        0.0142,
+        0.031,
+        0.1407,
+        0.3137,
+        0.3769
+      ],
+      "worst_balanced_tip_p": [
+        2.8542,
+        2.9416,
+        3.2446,
+        3.5512,
+        3.6306
+      ],
+      "insufficient_full_nut_height": 0,
+      "under_one_full_pitch": 0,
+      "under_pitch_with_measurement_guard": 0
+    }
+  ],
+  "min_rod_to_cable_gap": {
+    "200": 28.03211573080455,
+    "205": 26.59066680117375
+  }
+}

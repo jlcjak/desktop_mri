@@ -1,0 +1,16 @@
+{
+  "kind": "pcb",
+  "name": "Pulse console",
+  "source": "console.kicad_pcb",
+  "qty": 5,
+  "options": {
+    "layers": 2,
+    "thickness_mm": 1.6,
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 150,
+    "height_mm": 90,
+    "min_drill_mm": 0.3
+  }
+}

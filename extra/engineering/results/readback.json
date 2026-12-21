@@ -1,0 +1,1529 @@
+{
+  "read_back_utc": "2026-12-21 03:24:44 UTC",
+  "method": "Live KiCad reads using kicad_edit symbol and footprint queries by reference group. Compared every schematic value, MPN, part code, manufacturer and footprint to its PCB. All passed. Included unpopulated holes and test pads. Separate GetNotices on each document.",
+  "fields": [
+    "value",
+    "footprint",
+    "MPN",
+    "part_code",
+    "x_mm",
+    "y_mm_down",
+    "degrees_in_board"
+  ],
+  "sha256": {
+    "boards/console/console.kicad_pcb": "fdd54c592fb707882b2e89cbeace0b805ad7895475019e6992398b07d4ba9633",
+    "boards/console/console.kicad_sch": "cc530e5fefb311e77f9e5e90d7ab69932a2b97a06a003504a62b8e71807860ed",
+    "boards/console/console.kicad_pro": "7f6229ea5bc8f53fa839b7305045615b39faac6b11be1025a788ab6380ff4aa6",
+    "boards/console/console.fab.json": "a44db41cca41391491084de5cb69625bd32e9f050a874479e4a3170e251be234",
+    "mfg/console/console-Gerbers.zip": "0836addf87ef843b480b07a0128a2308a245d23ac3af75c8a6ad9853477f0377",
+    "mfg/console/console-CPL.csv": "cf673db0fa4c89106762a38761790c502e24c877e0b33e3dc406a2333798baca",
+    "mfg/console/console-BOM.csv": "8a3a4245f5c8b906358d9fefffa99f887eb22969da82db4e1f1efede8a40f61b",
+    "boards/gradient/gradient.kicad_pcb": "1ebab7410c763c58f9f1e6d5feb153df5be9651d24de78c7f0a3cac94a149687",
+    "boards/gradient/gradient.kicad_sch": "baeee262dc8890f46f9d8afae1c4d68a63d7829ecc047202300df34f61ef8c1f",
+    "boards/gradient/gradient.kicad_pro": "f1b0b4078f83a9e1b5bc631c786f2c8cc3a254bdfd454ecbb4987186f49519cc",
+    "boards/gradient/gradient.fab.json": "e0490eba77fc991184436faea4a9bfc3bcd2b0116b1f89f10341d991842da2c8",
+    "mfg/gradient/gradient-Gerbers.zip": "cc5880d659cd1df6565ed45fd348c86599aea1902b9e0251f2e0113ba693e02d",
+    "mfg/gradient/gradient-CPL.csv": "221338bfeb41ddfc25d7a8daaeac286cc2ac10be75e50f21d21f18e8430c8b1b",
+    "mfg/gradient/gradient-BOM.csv": "692c8899425b3306f9d5e61b1b7d6ebefa18542cfb2a362c9563f9663757b427"
+  },
+  "boards": {
+    "console": {
+      "pcb": 161,
+      "sch": 264,
+      "power": 103,
+      "records": {
+        "R18": [
+          "47k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF4702T5E",
+          "C25819",
+          93.5,
+          89,
+          -90
+        ],
+        "R29": [
+          "10R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF100JT5E",
+          "C22859",
+          118.15,
+          89.6,
+          90
+        ],
+        "C51": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          155.15,
+          86.45,
+          0
+        ],
+        "J3": [
+          "PLATE 1",
+          "Probe:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+          "B4B-XH-A(LF)(SN)",
+          "C144395",
+          121.25,
+          134,
+          0
+        ],
+        "SW2": [
+          "RESET",
+          "Probe:SW_Push_1P1T_XKB_TS-1187A",
+          "TS-1187A-B-A-B",
+          "C318884",
+          215,
+          101.7,
+          0
+        ],
+        "D1": [
+          "USBLC6-2",
+          "Probe:SOT-23-6",
+          "USBLC6-2SC6",
+          "C2827654",
+          212.7,
+          70.5,
+          180
+        ],
+        "R51": [
+          "2R2",
+          "Probe:R_2512_6332Metric",
+          "25121WJ022JT4E",
+          "C25480",
+          121.25,
+          120,
+          -90
+        ],
+        "C61": [
+          "10u",
+          "Probe:C_0805_2012Metric",
+          "CL21A106KAYNNNE",
+          "C15850",
+          169,
+          73.75,
+          0
+        ],
+        "R27": [
+          "1k5",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1501T5E",
+          "C22843",
+          122.3,
+          82.35,
+          90
+        ],
+        "R4": [
+          "27R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF270JT5E",
+          "C25190",
+          199.6,
+          69.55,
+          180
+        ],
+        "R13": [
+          "47R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF470JT5E",
+          "C23182",
+          185.6,
+          95.5,
+          180
+        ],
+        "C4": [
+          "1u",
+          "Probe:C_0603_1608Metric",
+          "CL10A105KB8NNNC",
+          "C15849",
+          177.35,
+          61.45,
+          90
+        ],
+        "C26": [
+          "1n",
+          "Probe:C_0805_2012Metric",
+          "CC0805JRNPO0BN102",
+          "C326940",
+          91,
+          63,
+          90
+        ],
+        "R24": [
+          "1k5",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1501T5E",
+          "C22843",
+          133,
+          65,
+          -90
+        ],
+        "C22": [
+          "47u",
+          "Probe:C_1206_3216Metric",
+          "CL31A476MPHNNNE",
+          "C96123",
+          112,
+          115,
+          -90
+        ],
+        "R54": [
+          "3R3",
+          "Probe:R_2512_6332Metric",
+          "FRP2512F3R30TS",
+          "C7468316",
+          131.5,
+          120,
+          -90
+        ],
+        "C59": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          170.25,
+          89,
+          0
+        ],
+        "R39": [
+          "33R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF330JT5E",
+          "C23140",
+          178,
+          77.2,
+          0
+        ],
+        "C25": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          96.8,
+          83.2,
+          90
+        ],
+        "R19": [
+          "2k2",
+          "Probe:R_0603_1608Metric",
+          "0603WAF2201T5E",
+          "C4190",
+          93.5,
+          93,
+          -90
+        ],
+        "Q2": [
+          "AO3400A",
+          "Probe:SOT-23",
+          "AO3400A",
+          "C20917",
+          108.5,
+          123,
+          0
+        ],
+        "D7": [
+          "1N4148W",
+          "Probe:D_SOD-123",
+          "1N4148W",
+          "C81598",
+          117,
+          68,
+          90
+        ],
+        "Q4": [
+          "AO3400A",
+          "Probe:SOT-23",
+          "AO3400A",
+          "C20917",
+          147,
+          109,
+          0
+        ],
+        "C55": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          161.25,
+          84.7,
+          180
+        ],
+        "C64": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          173.4,
+          122.5,
+          180
+        ],
+        "C32": [
+          "1n",
+          "Probe:C_0805_2012Metric",
+          "CC0805JRNPO0BN102",
+          "C326940",
+          89.5,
+          67,
+          180
+        ],
+        "R31": [
+          "1k5",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1501T5E",
+          "C22843",
+          139.3,
+          82.35,
+          90
+        ],
+        "C34": [
+          "100p",
+          "Probe:C_0805_2012Metric",
+          "CC0805JRNPO0BN101",
+          "C107105",
+          203.3,
+          81.5,
+          90
+        ],
+        "C19": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          197.22,
+          89.21,
+          -90
+        ],
+        "C7": [
+          "15p",
+          "Probe:C_0603_1608Metric",
+          "CL10C150JB8NNNC",
+          "C1644",
+          192.6,
+          98.9,
+          0
+        ],
+        "C30": [
+          "470p",
+          "Probe:C_0805_2012Metric",
+          "CC0805JRNPO0BN471",
+          "C513677",
+          89.5,
+          72.08,
+          180
+        ],
+        "Y1": [
+          "12 MHz",
+          "Probe:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+          "ABM8-272-T3",
+          "C20625731",
+          194.4,
+          96,
+          0
+        ],
+        "TP5": [
+          "+5V",
+          "Probe:TestPoint_Pad_D1.5mm",
+          "MECHANICAL",
+          "",
+          100,
+          123,
+          0
+        ],
+        "H3": [
+          "M3",
+          "MountingHole:MountingHole_3.2mm_M3_Pad",
+          "MECHANICAL",
+          "",
+          220,
+          140,
+          0
+        ],
+        "C24": [
+          "1u",
+          "Probe:C_0603_1608Metric",
+          "CL10A105KB8NNNC",
+          "C15849",
+          96.8,
+          79.5,
+          90
+        ],
+        "C9": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          189.5,
+          78.6,
+          90
+        ],
+        "C10": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          187.85,
+          78.6,
+          90
+        ],
+        "C1": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          209.8,
+          67.4,
+          90
+        ],
+        "R42": [
+          "33R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF330JT5E",
+          "C23140",
+          178,
+          82,
+          0
+        ],
+        "R32": [
+          "100R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1000T5E",
+          "C22775",
+          132.15,
+          84.25,
+          180
+        ],
+        "C54": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          161.8,
+          80.9,
+          180
+        ],
+        "R21": [
+          "1k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1001T5E",
+          "C21190",
+          107.5,
+          91,
+          0
+        ],
+        "Q1": [
+          "AO3401A",
+          "Probe:SOT-23",
+          "AO3401A",
+          "C15127",
+          101.5,
+          116,
+          180
+        ],
+        "R26": [
+          "10k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1002T5E",
+          "C25804",
+          116.6,
+          78.9,
+          90
+        ],
+        "C47": [
+          "220p",
+          "Probe:C_0603_1608Metric",
+          "CL10C221JB8NNNC",
+          "C27675",
+          148.85,
+          81.86,
+          0
+        ],
+        "C17": [
+          "1u",
+          "Probe:C_0603_1608Metric",
+          "CL10A105KB8NNNC",
+          "C15849",
+          200.45,
+          76.3,
+          90
+        ],
+        "C39": [
+          "4n7",
+          "Probe:C_0603_1608Metric",
+          "CL10B472KB8NNNC",
+          "C1621",
+          111.65,
+          84.25,
+          180
+        ],
+        "J5": [
+          "INDEX",
+          "Probe:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical",
+          "B5B-XH-A(LF)(SN)",
+          "C157991",
+          185,
+          134,
+          180
+        ],
+        "C5": [
+          "4u7",
+          "Probe:C_0603_1608Metric",
+          "CL10A475KO8NNNC",
+          "C19666",
+          175.2,
+          65.3,
+          -90
+        ],
+        "C31": [
+          "1n",
+          "Probe:C_0805_2012Metric",
+          "CC0805JRNPO0BN102",
+          "C326940",
+          89.5,
+          69.54,
+          180
+        ],
+        "R12": [
+          "10k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1002T5E",
+          "C25804",
+          104,
+          121,
+          -90
+        ],
+        "R8": [
+          "10k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1002T5E",
+          "C25804",
+          209,
+          99,
+          -90
+        ],
+        "C38": [
+          "22p",
+          "Probe:C_0603_1608Metric",
+          "CL10C220JB8NNNC",
+          "C1653",
+          124.1,
+          82.35,
+          90
+        ],
+        "U8": [
+          "OPA356",
+          "Probe:SOT-23-5",
+          "OPA356AIDBVR",
+          "C183100",
+          153,
+          83,
+          -90
+        ],
+        "R37": [
+          "10R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF100JT5E",
+          "C22859",
+          152.15,
+          89.6,
+          90
+        ],
+        "R30": [
+          "3k3",
+          "Probe:R_0603_1608Metric",
+          "0603WAF3301T5E",
+          "C22978",
+          133.6,
+          78.9,
+          90
+        ],
+        "C23": [
+          "47u",
+          "Probe:C_1206_3216Metric",
+          "CL31A476MPHNNNE",
+          "C96123",
+          93,
+          83,
+          -90
+        ],
+        "U10": [
+          "ULN2003A",
+          "Probe:SOIC-16_3.9x9.9mm_P1.27mm",
+          "ULN2003ADR",
+          "C7512",
+          180,
+          119,
+          -90
+        ],
+        "C18": [
+          "1u",
+          "Probe:C_0603_1608Metric",
+          "CL10A105KB8NNNC",
+          "C15849",
+          198.86,
+          76.3,
+          90
+        ],
+        "C46": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          138.15,
+          86.45,
+          0
+        ],
+        "R38": [
+          "47R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF470JT5E",
+          "C23182",
+          160.6,
+          82.675,
+          0
+        ],
+        "U2": [
+          "TLV75533",
+          "Probe:SOT-23-5",
+          "TLV75533PDBVR",
+          "C404027",
+          178,
+          65,
+          180
+        ],
+        "C3": [
+          "4u7",
+          "Probe:C_0603_1608Metric",
+          "CL10A475KO8NNNC",
+          "C19666",
+          210.2,
+          84.3,
+          -90
+        ],
+        "TP2": [
+          "SWDIO",
+          "Probe:TestPoint_Pad_D1.5mm",
+          "MECHANICAL",
+          "",
+          204,
+          94,
+          0
+        ],
+        "C14": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          196.71,
+          72.4,
+          90
+        ],
+        "C62": [
+          "47u",
+          "Probe:C_1206_3216Metric",
+          "CL31A476MPHNNNE",
+          "C96123",
+          124,
+          112.5,
+          90
+        ],
+        "R40": [
+          "33R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF330JT5E",
+          "C23140",
+          178,
+          78.8,
+          0
+        ],
+        "R1": [
+          "5k1",
+          "Probe:R_0603_1608Metric",
+          "0603WAF5101T5E",
+          "C23186",
+          215,
+          74.5,
+          -90
+        ],
+        "U6": [
+          "OPA356",
+          "Probe:SOT-23-5",
+          "OPA356AIDBVR",
+          "C183100",
+          119,
+          83,
+          -90
+        ],
+        "U5": [
+          "UCC27614",
+          "Probe:SOIC-8_3.9x4.9mm_P1.27mm",
+          "UCC27614DR",
+          "C5218775",
+          101,
+          80,
+          90
+        ],
+        "C11": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          195.52,
+          88.85,
+          -90
+        ],
+        "D5": [
+          "SS34",
+          "Probe:D_SMA",
+          "SS34",
+          "C8678",
+          136.1,
+          118,
+          -90
+        ],
+        "C28": [
+          "100p",
+          "Probe:C_0805_2012Metric",
+          "CC0805JRNPO0BN101",
+          "C107105",
+          89.5,
+          77.16,
+          180
+        ],
+        "C27": [
+          "47p",
+          "Probe:C_0805_2012Metric",
+          "CC0805JRNPO0BN470",
+          "C113821",
+          89.5,
+          79.7,
+          180
+        ],
+        "R52": [
+          "100R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1000T5E",
+          "C22775",
+          139,
+          109.1,
+          180
+        ],
+        "C13": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          200.5,
+          79.5,
+          90
+        ],
+        "R5": [
+          "10k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1002T5E",
+          "C25804",
+          179.1,
+          61.45,
+          90
+        ],
+        "R33": [
+          "10R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF100JT5E",
+          "C22859",
+          135.15,
+          89.6,
+          90
+        ],
+        "H4": [
+          "M3",
+          "MountingHole:MountingHole_3.2mm_M3_Pad",
+          "MECHANICAL",
+          "",
+          80,
+          140,
+          0
+        ],
+        "R25": [
+          "1k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1001T5E",
+          "C21190",
+          133,
+          69,
+          -90
+        ],
+        "R35": [
+          "1k5",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1501T5E",
+          "C22843",
+          156.3,
+          82.35,
+          90
+        ],
+        "R55": [
+          "100R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1000T5E",
+          "C22775",
+          153,
+          109.1,
+          180
+        ],
+        "D3": [
+          "1N4148W",
+          "Probe:D_SOD-123",
+          "1N4148W",
+          "C81598",
+          98.5,
+          91,
+          180
+        ],
+        "R28": [
+          "100R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1000T5E",
+          "C22775",
+          115.15,
+          84.25,
+          180
+        ],
+        "R9": [
+          "1k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1001T5E",
+          "C21190",
+          195.5,
+          92,
+          -90
+        ],
+        "R20": [
+          "47k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF4702T5E",
+          "C25819",
+          103,
+          94,
+          -90
+        ],
+        "U9": [
+          "ADC08100",
+          "Probe:TSSOP-24_4.4x7.8mm_P0.65mm",
+          "ADC08100CIMTCX/NOPB",
+          "C701581",
+          170,
+          83,
+          0
+        ],
+        "R7": [
+          "1k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1001T5E",
+          "C21190",
+          182.72,
+          69.4,
+          -90
+        ],
+        "C49": [
+          "4n7",
+          "Probe:C_0603_1608Metric",
+          "CL10B472KB8NNNC",
+          "C1621",
+          145.65,
+          84.25,
+          180
+        ],
+        "TP4": [
+          "+3V3",
+          "Probe:TestPoint_Pad_D1.5mm",
+          "MECHANICAL",
+          "",
+          209.4,
+          94,
+          0
+        ],
+        "C8": [
+          "15p",
+          "Probe:C_0603_1608Metric",
+          "CL10C150JB8NNNC",
+          "C1644",
+          198.3,
+          95.2,
+          90
+        ],
+        "R3": [
+          "27R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF270JT5E",
+          "C25190",
+          199.6,
+          71.45,
+          180
+        ],
+        "SW1": [
+          "BOOT",
+          "Probe:SW_Push_1P1T_XKB_TS-1187A",
+          "TS-1187A-B-A-B",
+          "C318884",
+          190,
+          60,
+          0
+        ],
+        "U3": [
+          "RP2040",
+          "Probe:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
+          "RP2040",
+          "C2040",
+          195,
+          83,
+          0
+        ],
+        "C43": [
+          "22p",
+          "Probe:C_0603_1608Metric",
+          "CL10C220JB8NNNC",
+          "C1653",
+          141.1,
+          82.35,
+          90
+        ],
+        "C33": [
+          "1n",
+          "Probe:C_0805_2012Metric",
+          "CC0805JRNPO0BN102",
+          "C326940",
+          106,
+          94,
+          -90
+        ],
+        "R44": [
+          "33R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF330JT5E",
+          "C23140",
+          178,
+          86.65,
+          0
+        ],
+        "R47": [
+          "47R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF470JT5E",
+          "C23182",
+          185.68,
+          75.47,
+          180
+        ],
+        "C48": [
+          "22p",
+          "Probe:C_0603_1608Metric",
+          "CL10C220JB8NNNC",
+          "C1653",
+          158.1,
+          82.35,
+          90
+        ],
+        "C12": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          200.6,
+          84.4,
+          -90
+        ],
+        "R22": [
+          "1k",
+          "Probe:R_1206_3216Metric",
+          "1206W4F1001T5E",
+          "C4410",
+          107.5,
+          62.3,
+          0
+        ],
+        "R48": [
+          "47R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF470JT5E",
+          "C23182",
+          176.5,
+          74.3,
+          180
+        ],
+        "R14": [
+          "10k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1002T5E",
+          "C25804",
+          97.3,
+          87,
+          90
+        ],
+        "C50": [
+          "1u",
+          "Probe:C_0603_1608Metric",
+          "CL10A105KB8NNNC",
+          "C15849",
+          155.15,
+          88.25,
+          0
+        ],
+        "C29": [
+          "220p",
+          "Probe:C_0805_2012Metric",
+          "CC0805JRNPO0BN221",
+          "C113819",
+          89.5,
+          74.62,
+          180
+        ],
+        "R34": [
+          "3k3",
+          "Probe:R_0603_1608Metric",
+          "0603WAF3301T5E",
+          "C22978",
+          150.6,
+          78.9,
+          90
+        ],
+        "R45": [
+          "33R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF330JT5E",
+          "C23140",
+          178,
+          88.25,
+          0
+        ],
+        "R16": [
+          "1k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1001T5E",
+          "C21190",
+          104.6,
+          85.5,
+          90
+        ],
+        "C15": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          202.3,
+          76.3,
+          90
+        ],
+        "R43": [
+          "33R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF330JT5E",
+          "C23140",
+          178,
+          85.05,
+          0
+        ],
+        "R11": [
+          "10k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1002T5E",
+          "C25804",
+          205.55,
+          98.95,
+          -90
+        ],
+        "C57": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          167.5,
+          77,
+          0
+        ],
+        "C41": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          121.15,
+          86.45,
+          0
+        ],
+        "J2": [
+          "5V 3A",
+          "Probe:BarrelJack_CUI_PJ-102AH_Horizontal",
+          "PJ-102AH",
+          "C3096093",
+          89.2,
+          116,
+          -90
+        ],
+        "R56": [
+          "10k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1002T5E",
+          "C25804",
+          149.5,
+          112,
+          -90
+        ],
+        "F1": [
+          "2A",
+          "Probe:Fuse_1812_4532Metric",
+          "BSMD1812-200-30V",
+          "C960026",
+          94,
+          116,
+          0
+        ],
+        "C56": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          164.9,
+          87,
+          -90
+        ],
+        "U7": [
+          "OPA356",
+          "Probe:SOT-23-5",
+          "OPA356AIDBVR",
+          "C183100",
+          136,
+          83,
+          -90
+        ],
+        "R53": [
+          "10k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1002T5E",
+          "C25804",
+          135.5,
+          112,
+          -90
+        ],
+        "R6": [
+          "10k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1002T5E",
+          "C25804",
+          183.05,
+          64,
+          -90
+        ],
+        "Q3": [
+          "AO3400A",
+          "Probe:SOT-23",
+          "AO3400A",
+          "C20917",
+          133,
+          109,
+          0
+        ],
+        "C20": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          195.07,
+          76.5,
+          90
+        ],
+        "R41": [
+          "33R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF330JT5E",
+          "C23140",
+          178,
+          80.4,
+          0
+        ],
+        "C2": [
+          "1u",
+          "Probe:C_0603_1608Metric",
+          "CL10A105KB8NNNC",
+          "C15849",
+          215.8,
+          84.3,
+          -90
+        ],
+        "C63": [
+          "10u",
+          "Probe:C_0805_2012Metric",
+          "CL21A106KAYNNNE",
+          "C15850",
+          171.5,
+          119,
+          -90
+        ],
+        "R46": [
+          "33R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF330JT5E",
+          "C23140",
+          178,
+          89.85,
+          0
+        ],
+        "C44": [
+          "4n7",
+          "Probe:C_0603_1608Metric",
+          "CL10B472KB8NNNC",
+          "C1621",
+          128.65,
+          84.25,
+          180
+        ],
+        "R15": [
+          "100R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1000T5E",
+          "C22775",
+          185.6,
+          98.5,
+          180
+        ],
+        "H1": [
+          "M3",
+          "MountingHole:MountingHole_3.2mm_M3_Pad",
+          "MECHANICAL",
+          "",
+          80,
+          60,
+          0
+        ],
+        "TP1": [
+          "SWCLK",
+          "Probe:TestPoint_Pad_D1.5mm",
+          "MECHANICAL",
+          "",
+          201.3,
+          94,
+          0
+        ],
+        "U1": [
+          "TLV75533",
+          "Probe:SOT-23-5",
+          "TLV75533PDBVR",
+          "C404027",
+          213,
+          84,
+          180
+        ],
+        "R49": [
+          "150R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1500T5E",
+          "C22808",
+          162.55,
+          77,
+          -90
+        ],
+        "J6": [
+          "RF COIL",
+          "Probe:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal",
+          "KF301-5.0-2P",
+          "C474881",
+          101,
+          61.85,
+          180
+        ],
+        "C6": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          193.55,
+          63.6,
+          180
+        ],
+        "C35": [
+          "10u",
+          "Probe:C_0805_2012Metric",
+          "CL21A106KAYNNNE",
+          "C15850",
+          136,
+          69,
+          -90
+        ],
+        "R23": [
+          "1k",
+          "Probe:R_1206_3216Metric",
+          "1206W4F1001T5E",
+          "C4410",
+          113.5,
+          62.3,
+          0
+        ],
+        "C45": [
+          "1u",
+          "Probe:C_0603_1608Metric",
+          "CL10A105KB8NNNC",
+          "C15849",
+          138.15,
+          88.25,
+          0
+        ],
+        "TP3": [
+          "GND",
+          "Probe:TestPoint_Pad_D1.5mm",
+          "MECHANICAL",
+          "",
+          206.7,
+          94,
+          0
+        ],
+        "J1": [
+          "USB-C",
+          "Probe:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+          "TYPE-C-31-M-12",
+          "C165948",
+          221.9,
+          70.5,
+          90
+        ],
+        "C40": [
+          "1u",
+          "Probe:C_0603_1608Metric",
+          "CL10A105KB8NNNC",
+          "C15849",
+          121.15,
+          88.25,
+          0
+        ],
+        "C53": [
+          "15p",
+          "Probe:C_0603_1608Metric",
+          "CL10C150JB8NNNC",
+          "C1644",
+          173,
+          74.3,
+          0
+        ],
+        "C60": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          175.85,
+          83.55,
+          0
+        ],
+        "C52": [
+          "470p",
+          "Probe:C_0805_2012Metric",
+          "CC0805JRNPO0BN471",
+          "C513677",
+          164.65,
+          83.45,
+          -90
+        ],
+        "D4": [
+          "1N4148W",
+          "Probe:D_SOD-123",
+          "1N4148W",
+          "C81598",
+          113.5,
+          68,
+          -90
+        ],
+        "H2": [
+          "M3",
+          "MountingHole:MountingHole_3.2mm_M3_Pad",
+          "MECHANICAL",
+          "",
+          220,
+          60,
+          0
+        ],
+        "C58": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          164.9,
+          80.13,
+          90
+        ],
+        "D2": [
+          "GREEN",
+          "Probe:LED_0603_1608Metric",
+          "XL-1608UGC-04",
+          "C965804",
+          212.75,
+          77.2,
+          180
+        ],
+        "C21": [
+          "47u",
+          "Probe:C_1206_3216Metric",
+          "CL31A476MPHNNNE",
+          "C96123",
+          108,
+          115,
+          -90
+        ],
+        "R50": [
+          "68R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF680JT5E",
+          "C27592",
+          162.55,
+          87.85,
+          -90
+        ],
+        "D6": [
+          "SS34",
+          "Probe:D_SMA",
+          "SS34",
+          "C8678",
+          147,
+          118,
+          -90
+        ],
+        "C36": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          139,
+          69,
+          -90
+        ],
+        "C42": [
+          "220p",
+          "Probe:C_0603_1608Metric",
+          "CL10C221JB8NNNC",
+          "C27675",
+          131.85,
+          81.86,
+          0
+        ],
+        "R36": [
+          "100R",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1000T5E",
+          "C22775",
+          149.15,
+          84.25,
+          180
+        ],
+        "J7": [
+          "TRIM",
+          "Probe:PinHeader_2x06_P2.54mm_Vertical",
+          "PZ254V-12-12P",
+          "C492423",
+          85.5,
+          79.7,
+          180
+        ],
+        "R10": [
+          "1k",
+          "Probe:R_0603_1608Metric",
+          "0603WAF1001T5E",
+          "C21190",
+          209.02,
+          77.2,
+          0
+        ],
+        "C16": [
+          "100n",
+          "Probe:C_0603_1608Metric",
+          "CL10B104KB8NNNC",
+          "C1591",
+          196.71,
+          75.72,
+          90
+        ],
+        "R2": [
+          "5k1",
+          "Probe:R_0603_1608Metric",
+          "0603WAF5101T5E",
+          "C23186",
+          215,
+          66.5,
+          90
+        ],
+        "C37": [
+          "330p",
+          "Probe:C_0603_1608Metric",
+          "CL10C331JB8NNNC",
+          "C1664",
+          114.85,
+          81.86,
+          0
+        ],
+        "R17": [
+          "2R2",
+          "Probe:R_2512_6332Metric",
+          "25121WJ022JT4E",
+          "C25480",
+          101,
+          71.9,
+          90
+        ],
+        "J4": [
+          "PLATE 2",
+          "Probe:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+          "B4B-XH-A(LF)(SN)",
+          "C144395",
+          141.25,
+          134,
+          0
+        ],
+        "U4": [
+          "W25Q16JV",
+          "Probe:SOIC-8_5.3x5.3mm_P1.27mm",
+          "W25Q16JVSSIQ",
+          "C131025",
+          188.8,
+          67,
+          0
+        ]
+      },
+      "sch_notices": {},
+      "pcb_notices": {},
+      "placements": 152,
+      "side": "F.Cu"
+    },
+    "gradient": {
+      "pcb": 3,
+      "sch": 3,
+      "power": 0,
+      "records": {
+        "J1": [
+          "XH 4P",
+          "Probe:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+          "B4B-XH-A(LF)(SN)",
+          "C144395",
+          146.25,
+          41,
+          0
+        ],
+        "L2": [
+          "Back winding",
+          "NetTie:NetTie-2_SMD_Pad0.5mm",
+          "PCB-COPPER",
+          "",
+          153.75,
+          48.5,
+          90
+        ],
+        "L1": [
+          "Front winding",
+          "NetTie:NetTie-2_SMD_Pad0.5mm",
+          "PCB-COPPER",
+          "",
+          148.75,
+          48.5,
+          90
+        ]
+      },
+      "sch_notices": {},
+      "pcb_notices": {},
+      "placements": 1,
+      "side": "F.Cu"
+    }
+  }
+}

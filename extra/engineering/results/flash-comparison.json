@@ -1,0 +1,151 @@
+{
+  "source": "Catalogue and live stock check on 2026-12-21. Comparison only. No replacement selected.",
+  "requested_by_board": "W25Q16JVSSIQ",
+  "possible_candidate": "W25Q64JVSSIQ",
+  "stock_at_check": 31958,
+  "assembly_at_check": "economic",
+  "side": "top",
+  "pitch_mm": 1.27,
+  "package": "SOIC-8-208mil",
+  "common_pad_geometry": [
+    {
+      "number": "1",
+      "x": -1.905,
+      "y": 3.53,
+      "shape": "oval",
+      "size": [
+        0.63,
+        2.25
+      ],
+      "layer": "top"
+    },
+    {
+      "number": "2",
+      "x": -0.635,
+      "y": 3.53,
+      "shape": "oval",
+      "size": [
+        0.63,
+        2.25
+      ],
+      "layer": "top"
+    },
+    {
+      "number": "3",
+      "x": 0.635,
+      "y": 3.53,
+      "shape": "oval",
+      "size": [
+        0.63,
+        2.25
+      ],
+      "layer": "top"
+    },
+    {
+      "number": "4",
+      "x": 1.905,
+      "y": 3.53,
+      "shape": "oval",
+      "size": [
+        0.63,
+        2.25
+      ],
+      "layer": "top"
+    },
+    {
+      "number": "5",
+      "x": 1.905,
+      "y": -3.53,
+      "shape": "oval",
+      "size": [
+        0.63,
+        2.25
+      ],
+      "layer": "top"
+    },
+    {
+      "number": "6",
+      "x": 0.635,
+      "y": -3.53,
+      "shape": "oval",
+      "size": [
+        0.63,
+        2.25
+      ],
+      "layer": "top"
+    },
+    {
+      "number": "7",
+      "x": -0.635,
+      "y": -3.53,
+      "shape": "oval",
+      "size": [
+        0.63,
+        2.25
+      ],
+      "layer": "top"
+    },
+    {
+      "number": "8",
+      "x": -1.905,
+      "y": -3.53,
+      "shape": "oval",
+      "size": [
+        0.63,
+        2.25
+      ],
+      "layer": "top"
+    }
+  ],
+  "pin_map": [
+    [
+      "1",
+      "/CS",
+      "CS#"
+    ],
+    [
+      "2",
+      "DO/IO1",
+      "DO(IO1)"
+    ],
+    [
+      "3",
+      "IO2",
+      "WP#(IO2)"
+    ],
+    [
+      "4",
+      "GND",
+      "GND"
+    ],
+    [
+      "5",
+      "DI/IO0",
+      "DI(IO0)"
+    ],
+    [
+      "6",
+      "CLK",
+      "CLK"
+    ],
+    [
+      "7",
+      "IO3",
+      "HOLD#orRESET#(IO3)"
+    ],
+    [
+      "8",
+      "VCC",
+      "VCC"
+    ]
+  ],
+  "part_codes": [
+    "C131025",
+    "C179171"
+  ],
+  "manufacturer_replacement_search": {
+    "mpn": "W25Q16RVCSJQ",
+    "results": 0,
+    "limitation": "No exact match returned by live search. This is not a worldwide availability check."
+  }
+}

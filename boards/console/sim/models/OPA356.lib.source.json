@@ -1,0 +1,63 @@
+{
+  "file": "OPA356.lib",
+  "url": "https://www.ti.com/lit/zip/sbom848",
+  "licence": "Copyright 2011 Texas Instruments Incorporated. All rights reserved. Model for TI customers. See file header.",
+  "fetched_at": 1797811756,
+  "sha256": "64dc00ed1703749f98866a6154cc7569da337d1780942df39a9a0f7dc39789f3",
+  "models": [
+    {
+      "name": "OPA356",
+      "subckt": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ]
+    },
+    {
+      "name": "DD",
+      "model": "D"
+    },
+    {
+      "name": "QN",
+      "model": "NPN"
+    },
+    {
+      "name": "QP",
+      "model": "PNP"
+    },
+    {
+      "name": "DVN",
+      "model": "D"
+    },
+    {
+      "name": "DIN",
+      "model": "D"
+    },
+    {
+      "name": "J",
+      "model": "NJF"
+    },
+    {
+      "name": "POUT",
+      "model": "PMOS"
+    },
+    {
+      "name": "NOUT",
+      "model": "NMOS"
+    },
+    {
+      "name": "PIN",
+      "model": "PMOS"
+    },
+    {
+      "name": "PSW",
+      "model": "PMOS"
+    },
+    {
+      "name": "NSW",
+      "model": "NMOS"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "units": "mm",
+  "timeline_samples": 15001,
+  "frame_checks": 451,
+  "maximum_pose_error": 6.934224796850685e-05,
+  "specimen": {
+    "max_abs_x": 6.687626597792152,
+    "y_top": 3.568127376668346,
+    "y_under": -4.334454306174554,
+    "max_radius": 6.758408535166739
+  },
+  "two_grid_radial_difference": 0.00012197637547739504,
+  "minimum_nominal_surface_gaps": {
+    "vertical_approach_to_upper": 10.581167681925411,
+    "split_separation": 0.2,
+    "specimen_to_split_trough_radial": 1.1415914648332617,
+    "specimen_to_endwall": 43.35,
+    "open_insert_to_barrel_axial": 15.0,
+    "open_insert_to_cap_axial": 16.5,
+    "closed_insert_to_barrel_radial": 0.4499999999999993,
+    "cap_to_barrel_radial_unlined": 0.22499999999999964,
+    "cap_to_front_stand_axial": 0.6999999999999957,
+    "barrel_to_cap_floor": 0.3499999999999943,
+    "insert_to_cap_floor": 0.9499999999999886
+  },
+  "intentional_contact": "Split insert heel seats against the rotating barrel floor at z=-56.",
+  "diametral_error_cases": {
+    "tuned": {
+      "diameter_error_each": 0.1,
+      "insert_free_radial": 0.3499999999999993,
+      "cap_free_radial_unlined": 0.12499999999999964,
+      "cap_effective_with_one_liner": 0.04499999999999964
+    },
+    "tight": {
+      "diameter_error_each": 0.2,
+      "insert_free_radial": 0.24999999999999928,
+      "cap_free_radial_unlined": 0.024999999999999634,
+      "cap_effective_with_one_liner": -0.05500000000000037
+    },
+    "rough": {
+      "diameter_error_each": 0.3,
+      "insert_free_radial": 0.1499999999999993,
+      "cap_free_radial_unlined": -0.07500000000000034,
+      "cap_effective_with_one_liner": -0.15500000000000036
+    }
+  },
+  "interpretation": "Rigid coaxial motion with a centred, restrained specimen. Gap estimates exclude shims, hand offsets and flex. Final cap is a fitted retainer. Negative values in the tolerance table mean interference. Always fit empty, use a thin removable shim and verify independent retention before powered movement."
+}

@@ -1,0 +1,2073 @@
+{
+  "origin": "simulated",
+  "method": "Alternate 3D scan. Keep the transverse frequencies. Use fewer axial\nencodings to measure each one more often. All data are synthetic.\n",
+  "conditions": "Same signed peak rule as the isotropic scan. Noise seeds separate from the preset search. A check on one known row only. Angles, magnet pack and field assumptions unchanged. Full plus interleaved subsets on independent read noise. Phase reference amplitude screen approximate. Depth check separate.",
+  "cases": {
+    "x": {
+      "origin": "simulated",
+      "case": "slices-x",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 11,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 12,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.309090909090909
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072703,
+          1.822728086739995
+        ],
+        "kspace_shape": [
+          18,
+          11,
+          17
+        ],
+        "frames": 90720,
+        "ADC_bytes": 13412044800,
+        "acquisition_min": 453.6,
+        "minimum_with_rests_min": 455.1,
+        "peak_T_and_A_us": [
+          2849,
+          1014
+        ]
+      },
+      "object": "x",
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -2.0,
+            -0.12,
+            1.8800000000000001
+          ],
+          "max_deviation_mm": 0.12,
+          "highest_valley_fraction": 0.13462449040719837,
+          "min_dip_over_noise": 8.69732009431324
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0014266686888827784
+      },
+      "noise_mV": 0.0014266686888827784,
+      "sigma_single_echo_mV": 1.778974841249076,
+      "split": {
+        "repeats": 256,
+        "odd": 254,
+        "even": 254,
+        "full": 256,
+        "all_three": 252,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 252,
+        "seed": 824697
+      },
+      "depth": {
+        "seed": 476911,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            3.7891469267584417,
+            3.719876549505107,
+            3.553253299881258
+          ],
+          [
+            11.125059082197648,
+            10.777256079240033,
+            10.671215817532348
+          ],
+          [
+            4.058059786886035,
+            4.167732686899719,
+            4.002078662501896
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 0,
+        "reversed": 0,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      },
+      "noise_1p5": {
+        "repeats": 256,
+        "odd": 201,
+        "even": 203,
+        "full": 254,
+        "all_three": 160,
+        "good_reference_approx": 255,
+        "all_with_reference_approx": 159,
+        "seed": 506297
+      },
+      "noise_2": {
+        "repeats": 256,
+        "odd": 99,
+        "even": 90,
+        "full": 217,
+        "all_three": 33,
+        "good_reference_approx": 147,
+        "all_with_reference_approx": 21,
+        "seed": 285829
+      }
+    },
+    "y": {
+      "origin": "simulated",
+      "case": "slices-y",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 11,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 12,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.309090909090909
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072703,
+          1.822728086739995
+        ],
+        "kspace_shape": [
+          18,
+          11,
+          17
+        ],
+        "frames": 90720,
+        "ADC_bytes": 13412044800,
+        "acquisition_min": 453.6,
+        "minimum_with_rests_min": 455.1,
+        "peak_T_and_A_us": [
+          2849,
+          1014
+        ]
+      },
+      "object": "y",
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -2.04,
+            0.04,
+            1.96
+          ],
+          "max_deviation_mm": 0.040000000000000036,
+          "highest_valley_fraction": 0.2580947205683529,
+          "min_dip_over_noise": 7.234383560516407
+        },
+        "test_line_xyz": [
+          6.123233995736766e-17,
+          1.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0014266686888827784
+      },
+      "noise_mV": 0.0014266686888827784,
+      "sigma_single_echo_mV": 1.778974841249076,
+      "split": {
+        "repeats": 256,
+        "odd": 255,
+        "even": 254,
+        "full": 255,
+        "all_three": 252,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 252,
+        "seed": 824697
+      },
+      "depth": {
+        "seed": 476911,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            0.2548368891354281,
+            3.7101869931712,
+            0.06774086272138011
+          ],
+          [
+            0.536874155315302,
+            10.721186762337584,
+            0.1992010781103722
+          ],
+          [
+            0.1737353694598047,
+            4.14486110217611,
+            0.11383083798884683
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 0,
+        "reversed": 0,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      },
+      "noise_1p5": {
+        "repeats": 256,
+        "odd": 180,
+        "even": 194,
+        "full": 249,
+        "all_three": 142,
+        "good_reference_approx": 255,
+        "all_with_reference_approx": 141,
+        "seed": 506297
+      },
+      "noise_2": {
+        "repeats": 256,
+        "odd": 86,
+        "even": 83,
+        "full": 208,
+        "all_three": 34,
+        "good_reference_approx": 146,
+        "all_with_reference_approx": 20,
+        "seed": 285829
+      }
+    },
+    "z": {
+      "origin": "simulated",
+      "case": "slices-z",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 11,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 12,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.309090909090909
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072703,
+          1.822728086739995
+        ],
+        "kspace_shape": [
+          18,
+          11,
+          17
+        ],
+        "frames": 90720,
+        "ADC_bytes": 13412044800,
+        "acquisition_min": 453.6,
+        "minimum_with_rests_min": 455.1,
+        "peak_T_and_A_us": [
+          2849,
+          1014
+        ]
+      },
+      "object": "z",
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            1.08
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          0.0,
+          6.123233995736766e-17,
+          1.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0014266686888827784
+      },
+      "noise_mV": 0.0014266686888827784,
+      "sigma_single_echo_mV": 1.778974841249076,
+      "split": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 824697
+      }
+    },
+    "tilted": {
+      "origin": "simulated",
+      "case": "slices-tilted",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 11,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 12,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.309090909090909
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072703,
+          1.822728086739995
+        ],
+        "kspace_shape": [
+          18,
+          11,
+          17
+        ],
+        "frames": 90720,
+        "ADC_bytes": 13412044800,
+        "acquisition_min": 453.6,
+        "minimum_with_rests_min": 455.1,
+        "peak_T_and_A_us": [
+          2849,
+          1014
+        ]
+      },
+      "object": "tilted",
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -2.04,
+            -0.08,
+            1.8800000000000001
+          ],
+          "max_deviation_mm": 0.11999999999999988,
+          "highest_valley_fraction": 0.023565069533372552,
+          "min_dip_over_noise": 10.74957692985426
+        },
+        "test_line_xyz": [
+          0.8571673007021123,
+          0.5150380749100542,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.23,
+          -0.33,
+          0.4
+        ],
+        "std_mV": 0.0014266686888827784
+      },
+      "noise_mV": 0.0014266686888827784,
+      "sigma_single_echo_mV": 1.778974841249076,
+      "split": {
+        "repeats": 256,
+        "odd": 255,
+        "even": 255,
+        "full": 256,
+        "all_three": 254,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 254,
+        "seed": 824697
+      }
+    },
+    "oblique": {
+      "origin": "simulated",
+      "case": "slices-oblique",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 11,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 12,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.309090909090909
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072703,
+          1.822728086739995
+        ],
+        "kspace_shape": [
+          18,
+          11,
+          17
+        ],
+        "frames": 90720,
+        "ADC_bytes": 13412044800,
+        "acquisition_min": 453.6,
+        "minimum_with_rests_min": 455.1,
+        "peak_T_and_A_us": [
+          2849,
+          1014
+        ]
+      },
+      "object": "oblique",
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -2.04,
+            -0.08,
+            1.8800000000000001
+          ],
+          "max_deviation_mm": 0.11999999999999988,
+          "highest_valley_fraction": 0.008633288346874393,
+          "min_dip_over_noise": 11.085419491801096
+        },
+        "test_line_xyz": [
+          0.8571673007021123,
+          0.5150380749100542,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.23,
+          -0.33,
+          0.4
+        ],
+        "std_mV": 0.0014266686888827784
+      },
+      "noise_mV": 0.0014266686888827784,
+      "sigma_single_echo_mV": 1.778974841249076,
+      "split": {
+        "repeats": 256,
+        "odd": 256,
+        "even": 256,
+        "full": 256,
+        "all_three": 256,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 256,
+        "seed": 824697
+      }
+    },
+    "gap": {
+      "origin": "simulated",
+      "case": "slices-gap",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 11,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 12,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.309090909090909
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072703,
+          1.822728086739995
+        ],
+        "kspace_shape": [
+          18,
+          11,
+          17
+        ],
+        "frames": 90720,
+        "ADC_bytes": 13412044800,
+        "acquisition_min": 453.6,
+        "minimum_with_rests_min": 455.1,
+        "peak_T_and_A_us": [
+          2849,
+          1014
+        ]
+      },
+      "object": "gap",
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -2.04,
+            1.8800000000000001
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0014266686888827784
+      },
+      "noise_mV": 0.0014266686888827784,
+      "sigma_single_echo_mV": 1.778974841249076,
+      "split": {
+        "repeats": 256,
+        "odd": 2,
+        "even": 1,
+        "full": 2,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 824697
+      },
+      "depth": {
+        "seed": 476911,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            3.6745202617953425,
+            0.0661626844541497,
+            3.599861981897564
+          ],
+          [
+            10.79147393890301,
+            0.1367451123450569,
+            10.803768106609567
+          ],
+          [
+            3.92945136736288,
+            0.10830627458915668,
+            4.052967062377528
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 0,
+        "reversed": 0,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      },
+      "noise_1p5": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 1,
+        "all_three": 0,
+        "good_reference_approx": 16,
+        "all_with_reference_approx": 0,
+        "seed": 506297
+      },
+      "noise_2": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 0,
+        "all_with_reference_approx": 0,
+        "seed": 285829
+      }
+    },
+    "filled": {
+      "origin": "simulated",
+      "case": "slices-filled",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 11,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 12,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.309090909090909
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072703,
+          1.822728086739995
+        ],
+        "kspace_shape": [
+          18,
+          11,
+          17
+        ],
+        "frames": 90720,
+        "ADC_bytes": 13412044800,
+        "acquisition_min": 453.6,
+        "minimum_with_rests_min": 455.1,
+        "peak_T_and_A_us": [
+          2849,
+          1014
+        ]
+      },
+      "object": "filled",
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -0.36,
+            1.68
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0014266686888827784
+      },
+      "noise_mV": 0.0014266686888827784,
+      "sigma_single_echo_mV": 1.778974841249076,
+      "split": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 824697
+      }
+    },
+    "one": {
+      "origin": "simulated",
+      "case": "slices-one",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 11,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 12,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.309090909090909
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072703,
+          1.822728086739995
+        ],
+        "kspace_shape": [
+          18,
+          11,
+          17
+        ],
+        "frames": 90720,
+        "ADC_bytes": 13412044800,
+        "acquisition_min": 453.6,
+        "minimum_with_rests_min": 455.1,
+        "peak_T_and_A_us": [
+          2849,
+          1014
+        ]
+      },
+      "object": "one",
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": false,
+          "peaks_mm": [
+            -0.12
+          ],
+          "max_deviation_mm": null,
+          "highest_valley_fraction": null,
+          "min_dip_over_noise": null
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0014266686888827784
+      },
+      "noise_mV": 0.0014266686888827784,
+      "sigma_single_echo_mV": 1.778974841249076,
+      "split": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 0,
+        "all_with_reference_approx": 0,
+        "seed": 824697
+      }
+    },
+    "step": {
+      "origin": "simulated",
+      "case": "slices-step",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 11,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 12,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.309090909090909
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072703,
+          1.822728086739995
+        ],
+        "kspace_shape": [
+          18,
+          11,
+          17
+        ],
+        "frames": 90720,
+        "ADC_bytes": 13412044800,
+        "acquisition_min": 453.6,
+        "minimum_with_rests_min": 455.1,
+        "peak_T_and_A_us": [
+          2849,
+          1014
+        ]
+      },
+      "object": "step",
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -2.0,
+            -0.12,
+            1.8800000000000001
+          ],
+          "max_deviation_mm": 0.12,
+          "highest_valley_fraction": 0.1367828549707113,
+          "min_dip_over_noise": 8.229200804270711
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0014266686888827784
+      },
+      "noise_mV": 0.0014266686888827784,
+      "sigma_single_echo_mV": 1.778974841249076,
+      "split": {
+        "repeats": 256,
+        "odd": 253,
+        "even": 254,
+        "full": 256,
+        "all_three": 251,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 251,
+        "seed": 824697
+      },
+      "depth": {
+        "seed": 476911,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            7.780560263951446,
+            0.0508745669117637,
+            7.68407419374122
+          ],
+          [
+            10.613258002935249,
+            10.249735266127642,
+            10.211998066357369
+          ],
+          [
+            0.1944707958343979,
+            8.65711250010325,
+            -0.13751158749067946
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 253,
+        "reversed": 0,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      },
+      "noise_1p5": {
+        "repeats": 256,
+        "odd": 188,
+        "even": 190,
+        "full": 253,
+        "all_three": 139,
+        "good_reference_approx": 255,
+        "all_with_reference_approx": 139,
+        "seed": 506297
+      },
+      "noise_2": {
+        "repeats": 256,
+        "odd": 85,
+        "even": 67,
+        "full": 209,
+        "all_three": 21,
+        "good_reference_approx": 99,
+        "all_with_reference_approx": 10,
+        "seed": 285829
+      }
+    },
+    "step-reversed": {
+      "origin": "simulated",
+      "case": "slices-step-reversed",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 11,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 12,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.309090909090909
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072703,
+          1.822728086739995
+        ],
+        "kspace_shape": [
+          18,
+          11,
+          17
+        ],
+        "frames": 90720,
+        "ADC_bytes": 13412044800,
+        "acquisition_min": 453.6,
+        "minimum_with_rests_min": 455.1,
+        "peak_T_and_A_us": [
+          2849,
+          1014
+        ]
+      },
+      "object": "step-reversed",
+      "conditions": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "example": {
+        "seed": 626,
+        "score": {
+          "pass_line": true,
+          "peaks_mm": [
+            -2.0,
+            -0.12,
+            1.8800000000000001
+          ],
+          "max_deviation_mm": 0.12,
+          "highest_valley_fraction": 0.1393047767353858,
+          "min_dip_over_noise": 8.211938448149807
+        },
+        "test_line_xyz": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "point_xyz_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "std_mV": 0.0014266686888827784
+      },
+      "noise_mV": 0.0014266686888827784,
+      "sigma_single_echo_mV": 1.778974841249076,
+      "split": {
+        "repeats": 256,
+        "odd": 253,
+        "even": 254,
+        "full": 256,
+        "all_three": 251,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 251,
+        "seed": 824697
+      },
+      "depth": {
+        "seed": 476911,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            0.26718659794822863,
+            7.756279958136261,
+            -0.144681011183254
+          ],
+          [
+            10.619677042671697,
+            10.24074917475564,
+            10.19031617143243
+          ],
+          [
+            8.42060321651307,
+            0.13090550620632957,
+            8.588206082811663
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 0,
+        "reversed": 254,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      },
+      "noise_1p5": {
+        "repeats": 256,
+        "odd": 186,
+        "even": 190,
+        "full": 253,
+        "all_three": 137,
+        "good_reference_approx": 255,
+        "all_with_reference_approx": 137,
+        "seed": 506297
+      },
+      "noise_2": {
+        "repeats": 256,
+        "odd": 86,
+        "even": 67,
+        "full": 209,
+        "all_three": 22,
+        "good_reference_approx": 112,
+        "all_with_reference_approx": 12,
+        "seed": 285829
+      }
+    }
+  },
+  "stress": {
+    "slip": {
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 4.0,
+        "motor_error": 3.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "split": {
+        "repeats": 256,
+        "odd": 252,
+        "even": 252,
+        "full": 256,
+        "all_three": 248,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 248,
+        "seed": 824697
+      },
+      "depth": {
+        "seed": 476911,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            6.860123860212993,
+            0.18315001613993442,
+            6.203631916069282
+          ],
+          [
+            10.078786461422338,
+            10.308052626926282,
+            8.940503871596864
+          ],
+          [
+            0.18587177950339,
+            8.645239100883996,
+            -0.14446881910291032
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 226,
+        "reversed": 0,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      }
+    },
+    "tilt of field amplitude": {
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 0.9,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "split": {
+        "repeats": 256,
+        "odd": 251,
+        "even": 252,
+        "full": 256,
+        "all_three": 247,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 247,
+        "seed": 824697
+      },
+      "depth": {
+        "seed": 476911,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            7.190849307450071,
+            0.027377155947817956,
+            7.0636587314627555
+          ],
+          [
+            10.250703558852948,
+            9.92596069238149,
+            9.885019409812704
+          ],
+          [
+            0.16804971802478705,
+            7.953810378630298,
+            -0.1330290849000405
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 241,
+        "reversed": 0,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      }
+    },
+    "weak": {
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.67,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.25,
+      "split": {
+        "repeats": 256,
+        "odd": 138,
+        "even": 121,
+        "full": 232,
+        "all_three": 66,
+        "good_reference_approx": 228,
+        "all_with_reference_approx": 57,
+        "seed": 824697
+      },
+      "depth": {
+        "seed": 476911,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            4.45937900652686,
+            0.04383242922712908,
+            4.3715612695897486
+          ],
+          [
+            6.047596213058984,
+            5.797823426486651,
+            5.809508621283422
+          ],
+          [
+            0.10504410201798149,
+            4.932838242152752,
+            -0.05927307557763628
+          ]
+        ],
+        "stable_references_estimate": 228,
+        "forward": 56,
+        "reversed": 0,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      }
+    },
+    "warm": {
+      "input": {
+        "rough": true,
+        "carrier_error": -1600.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "split": {
+        "repeats": 256,
+        "odd": 184,
+        "even": 167,
+        "full": 248,
+        "all_three": 123,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 123,
+        "seed": 824697
+      },
+      "depth": {
+        "seed": 476911,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            9.646889172025961,
+            0.08805750178222146,
+            9.207294650746487
+          ],
+          [
+            7.071473158798575,
+            6.605274898634377,
+            6.559619003347866
+          ],
+          [
+            0.1234807824874765,
+            2.5946373402090255,
+            0.061395994354251894
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 23,
+        "reversed": 0,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      }
+    },
+    "combined": {
+      "input": {
+        "rough": true,
+        "carrier_error": 900.0,
+        "width": 41,
+        "b1": 0.89,
+        "tscale": 0.96,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 2.0,
+        "y_mm": -0.05,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.8,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.5,
+      "split": {
+        "repeats": 256,
+        "odd": 60,
+        "even": 60,
+        "full": 183,
+        "all_three": 14,
+        "good_reference_approx": 21,
+        "all_with_reference_approx": 0,
+        "seed": 824697
+      },
+      "depth": {
+        "seed": 476911,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            2.323036376905213,
+            0.08831425568132942,
+            2.529615101266941
+          ],
+          [
+            4.10480216116303,
+            4.659292095543483,
+            5.158533621620968
+          ],
+          [
+            -0.2611232435951549,
+            4.770634640029137,
+            0.1618478753596493
+          ]
+        ],
+        "stable_references_estimate": 13,
+        "forward": 0,
+        "reversed": 0,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      }
+    }
+  }
+}

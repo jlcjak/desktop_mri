@@ -1,0 +1,257 @@
+{
+  "origin": "simulated",
+  "model": "Independent read-noise splits on an identical simulated assembly.\nUse exact means of phase pairs from the forward calculation for both halves.\nNoise is independent. Phase history, systematic errors and drift are shared.\n",
+  "limitations": "Known line. Includes mean-variance sampling, independent phase fits, approximate full reference amplitude check. Assumes fixed mean response in both splits. No drift, common-mode, frequency estimate, jitter or transfer errors. See wire results for a separate byte-level check.",
+  "cases": {
+    "scout-z": {
+      "repeats": 256,
+      "odd": 245,
+      "even": 236,
+      "full": 256,
+      "all_three": 226,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 226,
+      "seed": 43172
+    },
+    "detail-z": {
+      "repeats": 256,
+      "odd": 256,
+      "even": 256,
+      "full": 256,
+      "all_three": 256,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 256,
+      "seed": 43172
+    },
+    "detail-transverse": {
+      "repeats": 256,
+      "odd": 256,
+      "even": 256,
+      "full": 256,
+      "all_three": 256,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 256,
+      "seed": 43172
+    },
+    "detail-fixed_gap": {
+      "repeats": 256,
+      "odd": 3,
+      "even": 2,
+      "full": 7,
+      "all_three": 0,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 0,
+      "seed": 43172
+    },
+    "detail-fixed_filled": {
+      "repeats": 256,
+      "odd": 0,
+      "even": 0,
+      "full": 0,
+      "all_three": 0,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 0,
+      "seed": 43172
+    },
+    "detail-fixed_one": {
+      "repeats": 256,
+      "odd": 0,
+      "even": 0,
+      "full": 0,
+      "all_three": 0,
+      "good_reference_approx": 124,
+      "all_with_reference_approx": 0,
+      "seed": 43172
+    },
+    "detail-fixed_shift": {
+      "repeats": 256,
+      "odd": 256,
+      "even": 256,
+      "full": 256,
+      "all_three": 256,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 256,
+      "seed": 43172
+    },
+    "detail-fixed_water": {
+      "repeats": 256,
+      "odd": 0,
+      "even": 1,
+      "full": 9,
+      "all_three": 0,
+      "good_reference_approx": 0,
+      "all_with_reference_approx": 0,
+      "seed": 43172
+    },
+    "water-fixed_water": {
+      "repeats": 256,
+      "odd": 249,
+      "even": 247,
+      "full": 256,
+      "all_three": 240,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 240,
+      "seed": 43172
+    },
+    "water-fixed_water_gap": {
+      "repeats": 256,
+      "odd": 1,
+      "even": 1,
+      "full": 1,
+      "all_three": 0,
+      "good_reference_approx": 197,
+      "all_with_reference_approx": 0,
+      "seed": 43172
+    },
+    "plant-fixed_plant": {
+      "repeats": 256,
+      "odd": 223,
+      "even": 225,
+      "full": 256,
+      "all_three": 195,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 195,
+      "seed": 43172
+    },
+    "end-x": {
+      "repeats": 256,
+      "odd": 256,
+      "even": 256,
+      "full": 256,
+      "all_three": 256,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 256,
+      "seed": 43172
+    },
+    "end-gap": {
+      "repeats": 256,
+      "odd": 1,
+      "even": 1,
+      "full": 1,
+      "all_three": 0,
+      "good_reference_approx": 219,
+      "all_with_reference_approx": 0,
+      "seed": 43172
+    },
+    "volume-x": {
+      "repeats": 256,
+      "odd": 171,
+      "even": 96,
+      "full": 248,
+      "all_three": 57,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 57,
+      "seed": 43172
+    },
+    "volume-y": {
+      "repeats": 256,
+      "odd": 148,
+      "even": 81,
+      "full": 236,
+      "all_three": 41,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 41,
+      "seed": 43172
+    },
+    "volume-z": {
+      "repeats": 256,
+      "odd": 101,
+      "even": 47,
+      "full": 219,
+      "all_three": 10,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 10,
+      "seed": 43172
+    },
+    "volume-gap": {
+      "repeats": 256,
+      "odd": 0,
+      "even": 1,
+      "full": 0,
+      "all_three": 0,
+      "good_reference_approx": 110,
+      "all_with_reference_approx": 0,
+      "seed": 43172
+    },
+    "volume-filled": {
+      "repeats": 256,
+      "odd": 0,
+      "even": 0,
+      "full": 1,
+      "all_three": 0,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 0,
+      "seed": 43172
+    },
+    "volume-one": {
+      "repeats": 256,
+      "odd": 0,
+      "even": 0,
+      "full": 0,
+      "all_three": 0,
+      "good_reference_approx": 0,
+      "all_with_reference_approx": 0,
+      "seed": 43172
+    },
+    "volume-tilted": {
+      "repeats": 256,
+      "odd": 149,
+      "even": 112,
+      "full": 239,
+      "all_three": 68,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 68,
+      "seed": 43172
+    },
+    "deep-x": {
+      "repeats": 256,
+      "odd": 234,
+      "even": 235,
+      "full": 256,
+      "all_three": 214,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 214,
+      "seed": 43172
+    },
+    "deep-y": {
+      "repeats": 256,
+      "odd": 232,
+      "even": 218,
+      "full": 255,
+      "all_three": 198,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 198,
+      "seed": 43172
+    },
+    "deep-z": {
+      "repeats": 256,
+      "odd": 216,
+      "even": 216,
+      "full": 254,
+      "all_three": 185,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 185,
+      "seed": 43172
+    },
+    "deep-gap": {
+      "repeats": 256,
+      "odd": 0,
+      "even": 1,
+      "full": 0,
+      "all_three": 0,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 0,
+      "seed": 43172
+    },
+    "wide-x": {
+      "repeats": 256,
+      "odd": 134,
+      "even": 117,
+      "full": 236,
+      "all_three": 60,
+      "good_reference_approx": 256,
+      "all_with_reference_approx": 60,
+      "seed": 43172
+    }
+  }
+}

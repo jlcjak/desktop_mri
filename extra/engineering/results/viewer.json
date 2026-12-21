@@ -1,0 +1,14 @@
+{
+  "nodes": 154,
+  "installed_refs": 147,
+  "total_triangles": 713365,
+  "max_envelope_rounding_mm": 0.0035714285714334437,
+  "frame_count": 1501,
+  "source_hashes": {
+    "hardware.blend": "842c6786aaa794a2557316c7a27530be2f3822aea9a877281b63a5623ebf2f4e",
+    "placements.json": "5dee81e3084880cee04a2e93e9e960a367eebd80bec34096d48117dd4414e1eb",
+    "movement.npz": "0eeb82edd412cd4b0672ca33935be6cb105fd124c61c1f982e674f0129ca8cd5",
+    "paths-short.json": "441ff570f8938dd9dfbfe190eaabe493284bd5ae2a866b9719349e7aa1b63ae6"
+  },
+  "viewer_sha256": "dfcb6a4d393a4057cd04ca586a016e09d405ea7312d95abeae4977cf9b870710"
+}

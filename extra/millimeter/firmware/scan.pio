@@ -1,0 +1,49 @@
+; Shared start at 132 MHz. GP0 always has a 50% duty cycle at 22 MHz
+; until after the final window. Explicit pulls are prefetched by a DMA.
+; The first capture reads the indicated sample at 6 * sample + 8 ticks.
+.program converter
+.side_set 1
+.wrap_target
+    pull block          side 1 [2]
+    mov x, osr          side 0 [2]
+    jmp !x done         side 1 [2]
+    pull block          side 0 [2]
+    mov y, osr          side 1 [2]
+    nop                 side 0 [2]
+skip_loop:
+    nop                 side 1 [2]
+    jmp x-- skip_loop   side 0 [2]
+read_bus:
+    nop                 side 1 [1]
+    in pins, 8          side 1
+    jmp y-- read_bus    side 0 [2]
+.wrap
+done:
+    jmp done            side 0
+
+; GP9. Two runs/word, autopull at 32 bits. Include the two OUTs
+; and the terminal conditional jump in each run. Tail held low.
+.program carrier
+.wrap_target
+    out pins, 1
+    out x, 15
+hold:
+    jmp x-- hold
+.wrap
+
+; GP10/11/12 = RF enable, T and A as in v1. Divider 12.
+; X is preloaded as zero for the PULL NOBLOCK fallback.
+.program gates
+.wrap_target
+    pull noblock
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [9]
+.wrap

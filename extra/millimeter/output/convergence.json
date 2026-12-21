@@ -1,0 +1,103 @@
+{
+  "method": "Independent propagation by exponentials of the affine Bloch ODE.\nThe field samples, pulse schedule, receiver scale and assumed material parameters\nare shared with the accelerated calculation. No use of its rotation matrices.\n",
+  "origin": "simulated",
+  "propagation": [
+    {
+      "width": 41,
+      "error_Hz": 155.0,
+      "cpu_vs_ode": {
+        "relative_l2": 0.0002163614031698133,
+        "largest_in_peak_units": 0.00023493865715450916
+      },
+      "gpu_vs_cpu": {
+        "relative_l2": 1.0932877131353256e-07,
+        "largest_in_peak_units": 2.7333848521949217e-07
+      }
+    },
+    {
+      "width": 41,
+      "error_Hz": 600,
+      "cpu_vs_ode": {
+        "relative_l2": 0.0001681497762713634,
+        "largest_in_peak_units": 0.000194431941344414
+      },
+      "gpu_vs_cpu": {
+        "relative_l2": 1.1443191491270571e-07,
+        "largest_in_peak_units": 2.29608197350952e-07
+      }
+    },
+    {
+      "width": 53,
+      "error_Hz": -1266,
+      "cpu_vs_ode": {
+        "relative_l2": 0.00023130332070927744,
+        "largest_in_peak_units": 0.0002493824226540065
+      },
+      "gpu_vs_cpu": {
+        "relative_l2": 1.0285623430060383e-07,
+        "largest_in_peak_units": 1.9282307083151723e-07
+      }
+    }
+  ],
+  "spatial_quadrature": {
+    "detail-z": {
+      "sites": [
+        12672,
+        69120
+      ],
+      "raw": {
+        "relative_l2": 0.002034615958109498,
+        "largest_in_peak_units": 0.001511315698735416
+      },
+      "kspace": {
+        "relative_l2": 0.0020551679168254377,
+        "largest_in_peak_units": 0.0016215834713080575
+      },
+      "largest_profile_change_in_noise_units": 0.021802618809389378
+    },
+    "volume-x": {
+      "sites": [
+        12672,
+        69120
+      ],
+      "raw": {
+        "relative_l2": 0.005791320465505123,
+        "largest_in_peak_units": 0.002291521057486534
+      },
+      "kspace": {
+        "relative_l2": 0.0061080856865154695,
+        "largest_in_peak_units": 0.0024668165162824514
+      },
+      "largest_profile_change_in_noise_units": 0.0031670556976304606
+    },
+    "volume-z": {
+      "sites": [
+        12672,
+        69120
+      ],
+      "raw": {
+        "relative_l2": 0.003579913405701518,
+        "largest_in_peak_units": 0.002105968538671732
+      },
+      "kspace": {
+        "relative_l2": 0.003694869370044467,
+        "largest_in_peak_units": 0.002191445918719912
+      },
+      "largest_profile_change_in_noise_units": 0.003544645781511056
+    }
+  },
+  "lattice_max_errors_Hz_HzA_HzA_B1": {
+    "0": [
+      0.45545473881065845,
+      4.296796367852039,
+      7.482116819825933,
+      0.0006101413478444206
+    ],
+    "1": [
+      4.339494901010767,
+      4.296796367852039,
+      7.482116819825933,
+      0.0006101413478444206
+    ]
+  }
+}

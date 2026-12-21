@@ -1,0 +1,32 @@
+[
+  {
+    "relative_pit_signal": 0.16,
+    "med": 0.19325372576713562,
+    "dark": 60,
+    "total": 60
+  },
+  {
+    "relative_pit_signal": 0.35,
+    "med": 0.39426925778388977,
+    "dark": 59,
+    "total": 60
+  },
+  {
+    "relative_pit_signal": 0.55,
+    "med": 0.5965197086334229,
+    "dark": 2,
+    "total": 60
+  },
+  {
+    "relative_pit_signal": 0.75,
+    "med": 0.7932297587394714,
+    "dark": 0,
+    "total": 60
+  },
+  {
+    "relative_pit_signal": 1.0,
+    "med": 1.0274205207824707,
+    "dark": 0,
+    "total": 60
+  }
+]

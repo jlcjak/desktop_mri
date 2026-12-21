@@ -1,0 +1,233 @@
+{
+  "frame": {
+    "base_y": -96,
+    "plate_width": 124,
+    "plate_top": 49,
+    "radial_bearing": 24.5,
+    "plate_thickness": 8,
+    "foot_x": 78,
+    "foot_depth": 21,
+    "foot_width": 170,
+    "foot_thickness": 8,
+    "foot_hole_d": 3.55,
+    "foot_hole_z": 14.25,
+    "socket_depth": 2.2,
+    "socket_d": 30.55,
+    "rod_holes": [
+      [
+        52,
+        35
+      ],
+      [
+        -52,
+        35
+      ],
+      [
+        53.5,
+        -36.5
+      ],
+      [
+        -53.5,
+        -36.5
+      ]
+    ],
+    "hole": 4.65,
+    "rear_z0": -57,
+    "front_z0": 57.2,
+    "lower_spar": {
+      "width": 17,
+      "depth": 26,
+      "height": 49.5,
+      "x": [
+        -63.5,
+        63.5
+      ],
+      "y": -71.25,
+      "z": 13
+    },
+    "power_slot": {
+      "w": 10,
+      "h": 4.6,
+      "y": -18.95
+    }
+  },
+  "rings": {
+    "radii": [
+      48.04,
+      54.45,
+      54.45,
+      48.04
+    ],
+    "centres": [
+      -41.8,
+      -12.8,
+      12.8,
+      41.8
+    ],
+    "outer_d": 140,
+    "inner_d": 78,
+    "cube": 10,
+    "pocket": 10.5,
+    "pocket_depth": 10.4,
+    "tray": 12.6,
+    "floor": 2.2,
+    "lid": 2,
+    "spacers": [
+      14.4,
+      11,
+      14.4
+    ],
+    "cube_per_ring": 16
+  },
+  "rods": {
+    "start": -138.3,
+    "stop": 61.7,
+    "diameter": 4,
+    "washer_d": 9,
+    "washer_thick": 0.5,
+    "nut_af": 7,
+    "nut_h": 3.2,
+    "sleeve_d": 12,
+    "bridge_d": 14,
+    "bridge_length": 68.8
+  },
+  "magnet": {
+    "br_T": 1.24,
+    "material": "sintered NdFeB, grade to measure",
+    "nominal_f_hz": 1536509
+  },
+  "pcb": {
+    "plate_thickness": 1.6,
+    "plate_x": 20,
+    "plate_width": 62,
+    "plate_length": 130,
+    "plate_slot_w": 2.3,
+    "plate_slot_h": 62.8,
+    "plate_header_z": 59,
+    "console_left_x": -57,
+    "console_top_z": 75,
+    "console_face_y": -86.4,
+    "console_w": 150,
+    "console_h": 90,
+    "standoff": 8,
+    "board_thickness": 1.6
+  },
+  "motor": {
+    "front_z": -133.8,
+    "bridge_end": -125.8,
+    "body_d": 28,
+    "body_length": 19,
+    "shaft_d": 5,
+    "shaft_flat": 3,
+    "flat_length": 6,
+    "shaft_length": 10,
+    "axis_y": -8,
+    "mountcentres": 35,
+    "steps": 4075.77
+  },
+  "bearing": {
+    "rotor_d": 23.6,
+    "rotor_i": 20.4,
+    "rotor_end": 65,
+    "flange_d": 32,
+    "flange_front": -57.6,
+    "flange_back": -64,
+    "cup_floor": -56,
+    "dog_hole_d": 5.2,
+    "dog_x": 6.5,
+    "dog_pin_d": 4.4,
+    "driver_d": 14,
+    "driver_start": -130,
+    "driver_face": -64.9,
+    "dog_length": 5.9,
+    "driver_max_d": 23.8,
+    "socket_d": 5.38,
+    "socket_flat": 3.38,
+    "socket_depth": 7.6,
+    "cap_od": 30,
+    "cap_id": 24.05,
+    "cap_stop": 57.9,
+    "liner_mm": 0.08,
+    "cap_length": 10.1,
+    "cap_depth": 7.45,
+    "cap_face": 68,
+    "index_hole": 6.4
+  },
+  "coil": {
+    "bore_d": 26.2,
+    "former_od": 30,
+    "start": -51,
+    "stop": 51.2,
+    "pitch": 1.6,
+    "turns": 16,
+    "wire_d": 0.8
+  },
+  "base": {
+    "length": 360,
+    "width": 210,
+    "thickness": 12,
+    "centre_z": 0,
+    "centre_x": 0,
+    "pilot_d": 2.2,
+    "pilot_depth": 9.5,
+    "pilot_xz": [
+      [
+        -78,
+        -42.75
+      ],
+      [
+        78,
+        -42.75
+      ],
+      [
+        -78,
+        42.95
+      ],
+      [
+        78,
+        42.95
+      ],
+      [
+        -66,
+        80.5
+      ],
+      [
+        -66,
+        113.5
+      ]
+    ],
+    "controller_d": 3.7,
+    "controller_counterbore_d": 10,
+    "controller_counterbore_depth": 5.6,
+    "controller_xz": [
+      [
+        -52,
+        80
+      ],
+      [
+        88,
+        80
+      ],
+      [
+        88,
+        160
+      ],
+      [
+        -52,
+        160
+      ]
+    ]
+  },
+  "caddy": {
+    "bore": 15.8,
+    "od": 19.5,
+    "length": 120.4,
+    "base": 2,
+    "split_gap": 0.2,
+    "half_count": 2,
+    "vial_ml": 1.5,
+    "centre_from_rear": 56,
+    "grip_from_rear": 116
+  },
+  "rotor_units": "All lengths mm. x along B0, y up, z along specimen axis, front +z. Assembly coordinates are (z,x,y)."
+}

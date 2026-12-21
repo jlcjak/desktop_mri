@@ -1,0 +1,658 @@
+{
+  "method": "Unknown contents of sixteen channels at known locations. Entirely synthetic.\nIndependent source bits are supplied only to the signal generator and final comparison.\n",
+  "conditions": "Shared field, exact known rack in nominal case. Bernoulli contents, redraw fewer than three or all 16. No reference, drift or transfer veto. Exact theoretical standard error. Interleaved splits have the same expected magnetization. No readjustment of classifier parameters between scenarios. Physical calibration and absence of leakage or air bubbles unproven.",
+  "data": {
+    "scout-nominal": {
+      "geometry": {},
+      "max_difference_mV": 1.564629748071615e-07,
+      "example": {
+        "origin": "simulated",
+        "source": "Four by four, sequence fixed before reconstruction",
+        "truth": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "decoded": {
+          "cells": [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mV": [
+            [
+              0.06654958029490618,
+              0.04505603458635171,
+              0.04893112913202737,
+              0.05783800001717918
+            ],
+            [
+              0.06404854188632536,
+              0.007345918465595972,
+              0.01224923712108728,
+              0.019584425005229292
+            ],
+            [
+              0.07250128048581478,
+              0.06376873185348589,
+              0.06481839205980673,
+              0.00289421262189452
+            ],
+            [
+              0.05153837836127212,
+              0.011217626838360858,
+              -0.002108782525351674,
+              -0.002016426505166633
+            ]
+          ],
+          "noise_mV": 0.007459053163547252,
+          "margin_in_standard_errors": [
+            [
+              4.640007686994091,
+              1.7584696100710775,
+              2.2779852189171748,
+              3.4720872972721213
+            ],
+            [
+              4.304705289525802,
+              -3.297147409130082,
+              -2.6397826541161264,
+              -1.6563886866365245
+            ],
+            [
+              5.437923998945699,
+              4.26719248103599,
+              4.407915463337629,
+              -3.893966569161968
+            ],
+            [
+              2.6275267990719455,
+              -2.7780857684802864,
+              -4.564694480272197,
+              -4.552312745196707
+            ]
+          ]
+        },
+        "plan": {
+          "angles": 1,
+          "nr": 15,
+          "nz": 15,
+          "fov": 10.4,
+          "fovz": 10.4,
+          "tau": 3300,
+          "pairs": 6,
+          "ref": 96,
+          "tr": 0.3,
+          "echoes": 24,
+          "taper": 0.56
+        },
+        "cal": {
+          "gt": -6.343178449287099,
+          "gx": 0.340724910511242,
+          "ga": 8.045371532510476,
+          "off_t": -0.18659731361499046,
+          "off_a": 1.1716332409030037,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "seed": 626
+      },
+      "1.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 466,
+          "fully_decoded": 466,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 8145,
+          "cells_unresolved": 47,
+          "cells_wrong": 0
+        },
+        "split_consensus": {
+          "entire_correct": 102,
+          "fully_decoded": 102,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 7459,
+          "cells_unresolved": 733,
+          "cells_wrong": 0
+        },
+        "cell_total": 8192
+      },
+      "1.5": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 132,
+          "fully_decoded": 138,
+          "incorrect_with_no_warning": 6,
+          "cells_correct": 7582,
+          "cells_unresolved": 597,
+          "cells_wrong": 13
+        },
+        "split_consensus": {
+          "entire_correct": 0,
+          "fully_decoded": 0,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 4577,
+          "cells_unresolved": 3604,
+          "cells_wrong": 11
+        },
+        "cell_total": 8192
+      },
+      "2.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 2,
+          "fully_decoded": 4,
+          "incorrect_with_no_warning": 2,
+          "cells_correct": 5815,
+          "cells_unresolved": 2174,
+          "cells_wrong": 203
+        },
+        "split_consensus": {
+          "entire_correct": 0,
+          "fully_decoded": 0,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 4108,
+          "cells_unresolved": 3910,
+          "cells_wrong": 174
+        },
+        "cell_total": 8192
+      },
+      "4.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 0,
+          "fully_decoded": 21,
+          "incorrect_with_no_warning": 21,
+          "cells_correct": 4164,
+          "cells_unresolved": 1500,
+          "cells_wrong": 2528
+        },
+        "split_consensus": {
+          "entire_correct": 0,
+          "fully_decoded": 11,
+          "incorrect_with_no_warning": 11,
+          "cells_correct": 4083,
+          "cells_unresolved": 1832,
+          "cells_wrong": 2277
+        },
+        "cell_total": 8192
+      }
+    },
+    "scout-misplaced": {
+      "geometry": {
+        "misalignment": [
+          0.08,
+          0.18,
+          -0.21
+        ],
+        "twist": 3.0,
+        "pitch": 2.03
+      },
+      "max_difference_mV": 1.788302500115071e-07,
+      "1.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 244,
+          "fully_decoded": 253,
+          "incorrect_with_no_warning": 9,
+          "cells_correct": 7833,
+          "cells_unresolved": 350,
+          "cells_wrong": 9
+        },
+        "split_consensus": {
+          "entire_correct": 4,
+          "fully_decoded": 4,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 6068,
+          "cells_unresolved": 2119,
+          "cells_wrong": 5
+        },
+        "cell_total": 8192
+      },
+      "1.5": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 9,
+          "fully_decoded": 15,
+          "incorrect_with_no_warning": 6,
+          "cells_correct": 6468,
+          "cells_unresolved": 1583,
+          "cells_wrong": 141
+        },
+        "split_consensus": {
+          "entire_correct": 0,
+          "fully_decoded": 0,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 4230,
+          "cells_unresolved": 3845,
+          "cells_wrong": 117
+        },
+        "cell_total": 8192
+      },
+      "2.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 0,
+          "fully_decoded": 3,
+          "incorrect_with_no_warning": 3,
+          "cells_correct": 4981,
+          "cells_unresolved": 2531,
+          "cells_wrong": 680
+        },
+        "split_consensus": {
+          "entire_correct": 0,
+          "fully_decoded": 0,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 4090,
+          "cells_unresolved": 3518,
+          "cells_wrong": 584
+        },
+        "cell_total": 8192
+      },
+      "4.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 0,
+          "fully_decoded": 60,
+          "incorrect_with_no_warning": 60,
+          "cells_correct": 4139,
+          "cells_unresolved": 1036,
+          "cells_wrong": 3017
+        },
+        "split_consensus": {
+          "entire_correct": 0,
+          "fully_decoded": 38,
+          "incorrect_with_no_warning": 38,
+          "cells_correct": 4089,
+          "cells_unresolved": 1310,
+          "cells_wrong": 2793
+        },
+        "cell_total": 8192
+      }
+    },
+    "detail-nominal": {
+      "geometry": {},
+      "max_difference_mV": 1.5069323764649498e-07,
+      "example": {
+        "origin": "simulated",
+        "source": "Four by four, sequence fixed before reconstruction",
+        "truth": [
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "decoded": {
+          "cells": [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "mV": [
+            [
+              0.06205800690900881,
+              0.052127939356718736,
+              0.0536355509171802,
+              0.05682389797408492
+            ],
+            [
+              0.06687741783668773,
+              0.005704026486443094,
+              0.006883540152953114,
+              0.010020250254441684
+            ],
+            [
+              0.07070966491338017,
+              0.0659435613383177,
+              0.06538609832241112,
+              0.0011200369653249504
+            ],
+            [
+              0.05499819348000179,
+              0.006389139028770232,
+              -0.00027431059182681287,
+              0.00033231988807829415
+            ]
+          ],
+          "noise_mV": 0.003231579128868795,
+          "margin_in_standard_errors": [
+            [
+              9.336469302462415,
+              6.263647268311554,
+              6.730171992089305,
+              7.716793990115638
+            ],
+            [
+              10.827817877103673,
+              -8.102057861900187,
+              -7.737061796672193,
+              -6.766418660173609
+            ],
+            [
+              12.013692313059046,
+              10.53883949807295,
+              10.36633466570583,
+              -9.520556168244541
+            ],
+            [
+              7.151836605110427,
+              -7.890052363966749,
+              -9.952031772445466,
+              -9.76431225337633
+            ]
+          ]
+        },
+        "plan": {
+          "angles": 1,
+          "nr": 15,
+          "nz": 15,
+          "fov": 10.4,
+          "fovz": 10.4,
+          "tau": 3300,
+          "pairs": 32,
+          "ref": 144,
+          "tr": 0.3,
+          "echoes": 24,
+          "taper": 0.56
+        },
+        "cal": {
+          "gt": -6.343178449287099,
+          "gx": 0.340724910511242,
+          "ga": 8.045371532510476,
+          "off_t": -0.18659731361499046,
+          "off_a": 1.1716332409030037,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "seed": 626
+      },
+      "1.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 512,
+          "fully_decoded": 512,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 8192,
+          "cells_unresolved": 0,
+          "cells_wrong": 0
+        },
+        "split_consensus": {
+          "entire_correct": 512,
+          "fully_decoded": 512,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 8192,
+          "cells_unresolved": 0,
+          "cells_wrong": 0
+        },
+        "cell_total": 8192
+      },
+      "1.5": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 512,
+          "fully_decoded": 512,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 8192,
+          "cells_unresolved": 0,
+          "cells_wrong": 0
+        },
+        "split_consensus": {
+          "entire_correct": 484,
+          "fully_decoded": 484,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 8162,
+          "cells_unresolved": 30,
+          "cells_wrong": 0
+        },
+        "cell_total": 8192
+      },
+      "2.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 501,
+          "fully_decoded": 501,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 8181,
+          "cells_unresolved": 11,
+          "cells_wrong": 0
+        },
+        "split_consensus": {
+          "entire_correct": 295,
+          "fully_decoded": 295,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 7908,
+          "cells_unresolved": 284,
+          "cells_wrong": 0
+        },
+        "cell_total": 8192
+      },
+      "4.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 21,
+          "fully_decoded": 26,
+          "incorrect_with_no_warning": 5,
+          "cells_correct": 6759,
+          "cells_unresolved": 1374,
+          "cells_wrong": 59
+        },
+        "split_consensus": {
+          "entire_correct": 0,
+          "fully_decoded": 0,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 4206,
+          "cells_unresolved": 3930,
+          "cells_wrong": 56
+        },
+        "cell_total": 8192
+      }
+    },
+    "detail-misplaced": {
+      "geometry": {
+        "misalignment": [
+          0.08,
+          0.18,
+          -0.21
+        ],
+        "twist": 3.0,
+        "pitch": 2.03
+      },
+      "max_difference_mV": 1.2669603077520234e-07,
+      "1.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 503,
+          "fully_decoded": 503,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 8183,
+          "cells_unresolved": 9,
+          "cells_wrong": 0
+        },
+        "split_consensus": {
+          "entire_correct": 404,
+          "fully_decoded": 404,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 8074,
+          "cells_unresolved": 118,
+          "cells_wrong": 0
+        },
+        "cell_total": 8192
+      },
+      "1.5": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 436,
+          "fully_decoded": 437,
+          "incorrect_with_no_warning": 1,
+          "cells_correct": 8113,
+          "cells_unresolved": 78,
+          "cells_wrong": 1
+        },
+        "split_consensus": {
+          "entire_correct": 208,
+          "fully_decoded": 208,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 7733,
+          "cells_unresolved": 459,
+          "cells_wrong": 0
+        },
+        "cell_total": 8192
+      },
+      "2.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 329,
+          "fully_decoded": 334,
+          "incorrect_with_no_warning": 5,
+          "cells_correct": 7974,
+          "cells_unresolved": 213,
+          "cells_wrong": 5
+        },
+        "split_consensus": {
+          "entire_correct": 36,
+          "fully_decoded": 36,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 6986,
+          "cells_unresolved": 1206,
+          "cells_wrong": 0
+        },
+        "cell_total": 8192
+      },
+      "4.0": {
+        "total": 512,
+        "seed": 79523,
+        "distinct": 511,
+        "unrestricted": {
+          "entire_correct": 0,
+          "fully_decoded": 1,
+          "incorrect_with_no_warning": 1,
+          "cells_correct": 5640,
+          "cells_unresolved": 2201,
+          "cells_wrong": 351
+        },
+        "split_consensus": {
+          "entire_correct": 0,
+          "fully_decoded": 0,
+          "incorrect_with_no_warning": 0,
+          "cells_correct": 4119,
+          "cells_unresolved": 3769,
+          "cells_wrong": 304
+        },
+        "cell_total": 8192
+      }
+    }
+  }
+}

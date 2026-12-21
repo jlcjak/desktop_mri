@@ -1,0 +1,407 @@
+{
+  "description": "Field strength and tuning sensitivity for the baseline graded supply study.\nNo component change. Reference geometry and clearance still require measurement.\n",
+  "method": "Same fixed field-error pattern scaled by the ideal central frequency ratio. The dimension contribution is approximated by a global scaling. Nearest nominal capacitor bank and rounded pulse widths. No RF interference or mechanical changes included. Calibration refitted before each case. Conditional on the original analog model.",
+  "hardware_study": "extra/engineering/results/grade.json",
+  "scenarios": [
+    {
+      "edge_mm": 10.0,
+      "remanence_T": 1.24,
+      "nominal_field_mT": 36.08735850559048,
+      "perturbed_frequency_Hz": 1539558.9901804992,
+      "predicted_first_width_us": 41,
+      "resonant_Vpk": 34.33642373030479,
+      "snr_per_mL_50us": 6.830807437941394,
+      "restrained_interface_N": 12.858554751857783,
+      "detail": {
+        "repeats": 192,
+        "odd": 192,
+        "even": 192,
+        "full": 192,
+        "all_three": 192,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 192,
+        "seed": 940745
+      },
+      "volume": {
+        "repeats": 192,
+        "odd": 128,
+        "even": 71,
+        "full": 176,
+        "all_three": 47,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 47,
+        "seed": 940745
+      },
+      "deep": {
+        "repeats": 192,
+        "odd": 175,
+        "even": 179,
+        "full": 191,
+        "all_three": 163,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 163,
+        "seed": 940745
+      }
+    },
+    {
+      "edge_mm": 9.9,
+      "remanence_T": 1.29,
+      "nominal_field_mT": 36.427444025878174,
+      "perturbed_frequency_Hz": 1554067.7196046277,
+      "predicted_first_width_us": 41,
+      "resonant_Vpk": 33.43643286243797,
+      "snr_per_mL_50us": 6.597899860238073,
+      "restrained_interface_N": 13.110618560961418,
+      "detail": {
+        "repeats": 192,
+        "odd": 192,
+        "even": 192,
+        "full": 192,
+        "all_three": 192,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 192,
+        "seed": 940745
+      },
+      "volume": {
+        "repeats": 192,
+        "odd": 119,
+        "even": 67,
+        "full": 171,
+        "all_three": 43,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 43,
+        "seed": 940745
+      },
+      "deep": {
+        "repeats": 192,
+        "odd": 173,
+        "even": 177,
+        "full": 191,
+        "all_three": 160,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 160,
+        "seed": 940745
+      }
+    },
+    {
+      "edge_mm": 9.9,
+      "remanence_T": 1.305,
+      "nominal_field_mT": 36.851018956411636,
+      "perturbed_frequency_Hz": 1572138.2744837508,
+      "predicted_first_width_us": 41,
+      "resonant_Vpk": 34.58457265420476,
+      "snr_per_mL_50us": 7.225808704585381,
+      "restrained_interface_N": 13.41728933043767,
+      "detail": {
+        "repeats": 192,
+        "odd": 192,
+        "even": 192,
+        "full": 192,
+        "all_three": 192,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 192,
+        "seed": 940745
+      },
+      "volume": {
+        "repeats": 192,
+        "odd": 141,
+        "even": 90,
+        "full": 181,
+        "all_three": 66,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 66,
+        "seed": 940745
+      },
+      "deep": {
+        "repeats": 192,
+        "odd": 180,
+        "even": 184,
+        "full": 192,
+        "all_three": 174,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 174,
+        "seed": 940745
+      }
+    },
+    {
+      "edge_mm": 9.9,
+      "remanence_T": 1.32,
+      "nominal_field_mT": 37.27459388694511,
+      "perturbed_frequency_Hz": 1590208.8293628749,
+      "predicted_first_width_us": 42,
+      "resonant_Vpk": 34.702023714772864,
+      "snr_per_mL_50us": 7.437502993475105,
+      "restrained_interface_N": 13.727505426728673,
+      "detail": {
+        "repeats": 192,
+        "odd": 192,
+        "even": 192,
+        "full": 192,
+        "all_three": 192,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 192,
+        "seed": 940745
+      },
+      "volume": {
+        "repeats": 192,
+        "odd": 143,
+        "even": 100,
+        "full": 182,
+        "all_three": 72,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 72,
+        "seed": 940745
+      },
+      "deep": {
+        "repeats": 192,
+        "odd": 182,
+        "even": 185,
+        "full": 192,
+        "all_three": 176,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 176,
+        "seed": 940745
+      }
+    },
+    {
+      "edge_mm": 10.0,
+      "remanence_T": 1.29,
+      "nominal_field_mT": 37.542493929203,
+      "perturbed_frequency_Hz": 1601637.9817200354,
+      "predicted_first_width_us": 42,
+      "resonant_Vpk": 34.535187244251276,
+      "snr_per_mL_50us": 7.481298227552112,
+      "restrained_interface_N": 13.91644183309478,
+      "detail": {
+        "repeats": 192,
+        "odd": 192,
+        "even": 192,
+        "full": 192,
+        "all_three": 192,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 192,
+        "seed": 940745
+      },
+      "volume": {
+        "repeats": 192,
+        "odd": 145,
+        "even": 104,
+        "full": 181,
+        "all_three": 75,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 75,
+        "seed": 940745
+      },
+      "deep": {
+        "repeats": 192,
+        "odd": 182,
+        "even": 187,
+        "full": 192,
+        "all_three": 177,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 177,
+        "seed": 940745
+      }
+    },
+    {
+      "edge_mm": 10.0,
+      "remanence_T": 1.305,
+      "nominal_field_mT": 37.979034556286756,
+      "perturbed_frequency_Hz": 1620261.6791818962,
+      "predicted_first_width_us": 42,
+      "resonant_Vpk": 34.90817597351683,
+      "snr_per_mL_50us": 7.825650177512673,
+      "restrained_interface_N": 14.241961632597949,
+      "detail": {
+        "repeats": 192,
+        "odd": 192,
+        "even": 192,
+        "full": 192,
+        "all_three": 192,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 192,
+        "seed": 940745
+      },
+      "volume": {
+        "repeats": 192,
+        "odd": 152,
+        "even": 116,
+        "full": 186,
+        "all_three": 89,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 89,
+        "seed": 940745
+      },
+      "deep": {
+        "repeats": 192,
+        "odd": 185,
+        "even": 190,
+        "full": 192,
+        "all_three": 183,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 183,
+        "seed": 940745
+      }
+    },
+    {
+      "edge_mm": 10.0,
+      "remanence_T": 1.32,
+      "nominal_field_mT": 38.4155751833705,
+      "perturbed_frequency_Hz": 1638885.3766437566,
+      "predicted_first_width_us": 43,
+      "resonant_Vpk": 34.91344997234179,
+      "snr_per_mL_50us": 7.99869108366217,
+      "restrained_interface_N": 14.57124466677745,
+      "detail": {
+        "repeats": 192,
+        "odd": 192,
+        "even": 192,
+        "full": 192,
+        "all_three": 192,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 192,
+        "seed": 940745
+      },
+      "volume": {
+        "repeats": 192,
+        "odd": 158,
+        "even": 122,
+        "full": 188,
+        "all_three": 98,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 98,
+        "seed": 940745
+      },
+      "deep": {
+        "repeats": 192,
+        "odd": 187,
+        "even": 190,
+        "full": 192,
+        "all_three": 185,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 185,
+        "seed": 940745
+      }
+    },
+    {
+      "edge_mm": 10.1,
+      "remanence_T": 1.29,
+      "nominal_field_mT": 38.680069355728904,
+      "perturbed_frequency_Hz": 1650169.2277696752,
+      "predicted_first_width_us": 43,
+      "resonant_Vpk": 34.991270086373035,
+      "snr_per_mL_50us": 8.167602282846362,
+      "restrained_interface_N": 14.762688249277337,
+      "detail": {
+        "repeats": 192,
+        "odd": 192,
+        "even": 192,
+        "full": 192,
+        "all_three": 192,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 192,
+        "seed": 940745
+      },
+      "volume": {
+        "repeats": 192,
+        "odd": 162,
+        "even": 126,
+        "full": 188,
+        "all_three": 104,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 104,
+        "seed": 940745
+      },
+      "deep": {
+        "repeats": 192,
+        "odd": 189,
+        "even": 190,
+        "full": 192,
+        "all_three": 187,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 187,
+        "seed": 940745
+      }
+    },
+    {
+      "edge_mm": 10.1,
+      "remanence_T": 1.305,
+      "nominal_field_mT": 39.12983760405131,
+      "perturbed_frequency_Hz": 1669357.2420460656,
+      "predicted_first_width_us": 44,
+      "resonant_Vpk": 33.39825314198878,
+      "snr_per_mL_50us": 7.587098017725847,
+      "restrained_interface_N": 15.108002617466225,
+      "detail": {
+        "repeats": 192,
+        "odd": 192,
+        "even": 192,
+        "full": 192,
+        "all_three": 192,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 192,
+        "seed": 940745
+      },
+      "volume": {
+        "repeats": 192,
+        "odd": 147,
+        "even": 107,
+        "full": 181,
+        "all_three": 78,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 78,
+        "seed": 940745
+      },
+      "deep": {
+        "repeats": 192,
+        "odd": 183,
+        "even": 187,
+        "full": 192,
+        "all_three": 178,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 178,
+        "seed": 940745
+      }
+    },
+    {
+      "edge_mm": 10.1,
+      "remanence_T": 1.32,
+      "nominal_field_mT": 39.57960585237373,
+      "perturbed_frequency_Hz": 1688545.2563224572,
+      "predicted_first_width_us": 45,
+      "resonant_Vpk": 34.60051417246295,
+      "snr_per_mL_50us": 8.314890313396093,
+      "restrained_interface_N": 15.45730905927579,
+      "detail": {
+        "repeats": 192,
+        "odd": 192,
+        "even": 192,
+        "full": 192,
+        "all_three": 192,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 192,
+        "seed": 940745
+      },
+      "volume": {
+        "repeats": 192,
+        "odd": 169,
+        "even": 125,
+        "full": 188,
+        "all_three": 106,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 106,
+        "seed": 940745
+      },
+      "deep": {
+        "repeats": 192,
+        "odd": 191,
+        "even": 190,
+        "full": 192,
+        "all_three": 189,
+        "good_reference_approx": 192,
+        "all_with_reference_approx": 189,
+        "seed": 940745
+      }
+    }
+  ]
+}

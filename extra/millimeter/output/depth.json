@@ -1,0 +1,717 @@
+{
+  "method": "Shape and feature controls for signed volume recovery. Simulated only.",
+  "cases": {
+    "volume-step": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "seed": 626,
+      "kind": "step",
+      "test": {
+        "seed": 75910,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            4.137068774480583,
+            0.11509029506641287,
+            4.240324666620955
+          ],
+          [
+            6.1252660546568585,
+            5.903406232403409,
+            5.771190657726939
+          ],
+          [
+            0.24246012228464556,
+            4.6589312679915675,
+            0.02152976672974173
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 33,
+        "reversed": 0,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      },
+      "noise_mV": 0.0013558336355509843,
+      "single_echo_mV": 1.778974841249076
+    },
+    "volume-step-reversed": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "seed": 626,
+      "kind": "step-reversed",
+      "test": {
+        "seed": 75910,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            0.14118909881311956,
+            4.233317303468979,
+            0.06899710935651207
+          ],
+          [
+            6.136893772265654,
+            5.902413364939762,
+            5.748251353510369
+          ],
+          [
+            4.616943783485914,
+            0.14330208184928897,
+            4.674023578838434
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 0,
+        "reversed": 42,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      },
+      "noise_mV": 0.0013558336355509843,
+      "single_echo_mV": 1.778974841249076
+    },
+    "volume-spheres": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "seed": 626,
+      "kind": "spheres",
+      "test": {
+        "trials": 256,
+        "separated": 14,
+        "three_peaks": 24,
+        "any_low_reference_estimate": 256,
+        "pass_and_reference": 0,
+        "estimated_linear_noise_mV": 0.0013558336355509843,
+        "mc_noise_mV": 0.0014273717574698266,
+        "central_peak_mV": 0.0034496356983356796,
+        "central_peak_over_noise": 2.5442912816761734,
+        "seed": 855164
+      },
+      "noise_mV": 0.0013558336355509843,
+      "single_echo_mV": 1.778974841249076
+    },
+    "volume-large-spheres": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "seed": 626,
+      "kind": "large-spheres",
+      "test": {
+        "trials": 256,
+        "separated": 242,
+        "three_peaks": 255,
+        "any_low_reference_estimate": 256,
+        "pass_and_reference": 0,
+        "estimated_linear_noise_mV": 0.0013558336355509843,
+        "mc_noise_mV": 0.0013419094289001063,
+        "central_peak_mV": 0.01038022774310304,
+        "central_peak_over_noise": 7.655974502273443,
+        "seed": 855164
+      },
+      "noise_mV": 0.0013558336355509843,
+      "single_echo_mV": 1.778974841249076
+    },
+    "volume-flat": {
+      "seed": 75910,
+      "n": 256,
+      "locations_mm": [
+        [
+          -2.0,
+          0.0,
+          -4.0
+        ],
+        [
+          0.0,
+          0.0,
+          -4.0
+        ],
+        [
+          2.0,
+          0.0,
+          -4.0
+        ],
+        [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ],
+        [
+          -2.0,
+          0.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0
+        ],
+        [
+          2.0,
+          0.0,
+          4.0
+        ]
+      ],
+      "avg_over_noise": [
+        [
+          1.8530448603060767,
+          1.9459275575374317,
+          1.8733662534444984
+        ],
+        [
+          6.122812819703491,
+          5.89854075390867,
+          5.750772226438487
+        ],
+        [
+          2.1304145402828896,
+          2.1445799332696236,
+          2.0792616104217303
+        ]
+      ],
+      "stable_references_estimate": 256,
+      "forward": 0,
+      "reversed": 0,
+      "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+    },
+    "deep-step": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "seed": 626,
+      "kind": "step",
+      "test": {
+        "seed": 75910,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            5.868017604684921,
+            0.13567600625645948,
+            5.965730937263578
+          ],
+          [
+            8.643879893080818,
+            8.354127751997355,
+            8.199188002420753
+          ],
+          [
+            0.3237930788451105,
+            6.598022143615387,
+            0.013044547028404196
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 170,
+        "reversed": 0,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      },
+      "noise_mV": 0.0009587192441960554,
+      "single_echo_mV": 1.778974841249076
+    },
+    "deep-step-reversed": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "seed": 626,
+      "kind": "step-reversed",
+      "test": {
+        "seed": 75910,
+        "n": 256,
+        "locations_mm": [
+          [
+            -2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            0.0,
+            0.0,
+            -4.0
+          ],
+          [
+            2.0,
+            0.0,
+            -4.0
+          ],
+          [
+            -2.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            0.0
+          ],
+          [
+            -2.0,
+            0.0,
+            4.0
+          ],
+          [
+            0.0,
+            0.0,
+            4.0
+          ],
+          [
+            2.0,
+            0.0,
+            4.0
+          ]
+        ],
+        "avg_over_noise": [
+          [
+            0.20974014593286272,
+            5.966375872180716,
+            0.058752169171455045
+          ],
+          [
+            8.660079842910225,
+            8.351452362913792,
+            8.166387912531796
+          ],
+          [
+            6.518396073090956,
+            0.20251613211799818,
+            6.601792475495825
+          ]
+        ],
+        "stable_references_estimate": 256,
+        "forward": 0,
+        "reversed": 188,
+        "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+      },
+      "noise_mV": 0.0009587192441960554,
+      "single_echo_mV": 1.778974841249076
+    },
+    "deep-spheres": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "seed": 626,
+      "kind": "spheres",
+      "test": {
+        "trials": 256,
+        "separated": 145,
+        "three_peaks": 187,
+        "any_low_reference_estimate": 256,
+        "pass_and_reference": 0,
+        "estimated_linear_noise_mV": 0.0009587192441960554,
+        "mc_noise_mV": 0.0010128438372118014,
+        "central_peak_mV": 0.004118388108242622,
+        "central_peak_over_noise": 4.295718619579961,
+        "seed": 855164
+      },
+      "noise_mV": 0.0009587192441960554,
+      "single_echo_mV": 1.778974841249076
+    },
+    "deep-large-spheres": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "seed": 626,
+      "kind": "large-spheres",
+      "test": {
+        "trials": 256,
+        "separated": 256,
+        "three_peaks": 256,
+        "any_low_reference_estimate": 256,
+        "pass_and_reference": 0,
+        "estimated_linear_noise_mV": 0.0009587192441960554,
+        "mc_noise_mV": 0.0009444466552357621,
+        "central_peak_mV": 0.010538185562915778,
+        "central_peak_over_noise": 10.991941203550878,
+        "seed": 855164
+      },
+      "noise_mV": 0.0009587192441960554,
+      "single_echo_mV": 1.778974841249076
+    },
+    "deep-flat": {
+      "seed": 75910,
+      "n": 256,
+      "locations_mm": [
+        [
+          -2.0,
+          0.0,
+          -4.0
+        ],
+        [
+          0.0,
+          0.0,
+          -4.0
+        ],
+        [
+          2.0,
+          0.0,
+          -4.0
+        ],
+        [
+          -2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          0.0,
+          0.0
+        ],
+        [
+          -2.0,
+          0.0,
+          4.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.0
+        ],
+        [
+          2.0,
+          0.0,
+          4.0
+        ]
+      ],
+      "avg_over_noise": [
+        [
+          2.633512603636842,
+          2.7287290255594674,
+          2.61349617693102
+        ],
+        [
+          8.639609514337408,
+          8.345432835590566,
+          8.16948722676324
+        ],
+        [
+          2.996883588019195,
+          3.0369440092596687,
+          2.92701766771046
+        ]
+      ],
+      "stable_references_estimate": 256,
+      "forward": 0,
+      "reversed": 0,
+      "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+    }
+  }
+}

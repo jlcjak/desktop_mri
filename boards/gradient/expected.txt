@@ -1,0 +1,4 @@
+T_IN: J1.1 L1.1
+T_OUT: J1.2 L1.2
+A_IN: J1.3 L2.1
+A_OUT: J1.4 L2.2

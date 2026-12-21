@@ -1,0 +1,43 @@
+{
+  "board": "boards/gradient/gradient.kicad_pcb",
+  "missing_required_refs": [],
+  "models": [
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.step",
+      "ref": "J1",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Connector_JST.3dshapes/JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.step",
+      "status": "included",
+      "uuid": "26703796-72c2-4a30-b6f0-62fd5005d51d"
+    },
+    {
+      "model_index": -1,
+      "model_path": "",
+      "ref": "L2",
+      "resolved_path": "",
+      "status": "no_model",
+      "uuid": "dd8d33f3-e691-4887-b71f-830f5e1938e4"
+    },
+    {
+      "model_index": -1,
+      "model_path": "",
+      "ref": "L1",
+      "resolved_path": "",
+      "status": "no_model",
+      "uuid": "e3887ad6-0dcf-429b-a422-a1da3c3b35c4"
+    }
+  ],
+  "output": "mfg/gradient/gradient.step",
+  "required_refs": [],
+  "schema_version": 1,
+  "summary": {
+    "filtered_dnp": 0,
+    "hidden": 0,
+    "included": 1,
+    "load_failed": 0,
+    "no_model": 2,
+    "substituted": 0,
+    "total_footprints": 3,
+    "unresolved_path": 0
+  }
+}

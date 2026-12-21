@@ -1,0 +1,281 @@
+{
+  "gaps": {
+    "outer": {
+      "pocket_to_opening": 1.6154,
+      "pocket_to_edge": 14.5353,
+      "pocket_to_rod": 9.6122,
+      "pocket_to_pocket": 5.7095
+    },
+    "inner": {
+      "pocket_to_opening": 8.0254,
+      "pocket_to_edge": 8.1253,
+      "pocket_to_rod": 4.6231,
+      "pocket_to_pocket": 8.1625
+    },
+    "rotation": {
+      "ray_samples": 1441,
+      "former_radial": 0.9149999999999989,
+      "plate_to_flange": 3.0899999999999994,
+      "left_to_plate_header": 0.689999999999999,
+      "cap_to_RF_pair": 1.949999999999998,
+      "plate_corner_to_bore": 1.1412823777666787,
+      "rib_to_magnet": 2.0225659081929734,
+      "collar_to_rotor": 0.9,
+      "shaft_end_to_socket_floor": 1.4,
+      "pin_to_hole_floor": 1.4,
+      "engaged_pin": 5.0,
+      "motor_boss_to_coupler": 2.3,
+      "bearing_diametral_with_liner": 0.7399999999999985,
+      "carrier_caddy_clearance": 0.6999999999999986,
+      "coil_axial_float": 0.4000000000000057,
+      "spinning_axial_float": 1.2999999999999972,
+      "centre_plate_wire_gap": 3.3999999999999986
+    }
+  },
+  "raw": {
+    "journal_effective_radius": {
+      "min_p01_p50_p99_max_mm": [
+        -0.53475,
+        -0.2792,
+        0.05432,
+        0.33895,
+        0.54637
+      ],
+      "boundary_mm": 0.06,
+      "fail": 25887,
+      "total": 50000
+    },
+    "former_end_clearance": {
+      "min_p01_p50_p99_max_mm": [
+        -0.50877,
+        -0.11084,
+        0.39961,
+        0.90223,
+        1.30069
+      ],
+      "boundary_mm": 0.02,
+      "fail": 2021,
+      "total": 50000
+    },
+    "rotor_end_clearance": {
+      "min_p01_p50_p99_max_mm": [
+        0.38602,
+        0.76473,
+        1.30002,
+        1.84242,
+        2.29141
+      ],
+      "boundary_mm": 0.35,
+      "fail": 0,
+      "total": 50000
+    },
+    "dog_total_min": {
+      "min_p01_p50_p99_max_mm": [
+        -0.80705,
+        -0.22067,
+        0.34084,
+        0.83369,
+        1.31284
+      ],
+      "boundary_mm": 0.14,
+      "fail": 9614,
+      "total": 50000
+    },
+    "cap_total": {
+      "min_p01_p50_p99_max_mm": [
+        -0.69167,
+        -0.21881,
+        0.24981,
+        0.7253,
+        1.0681
+      ],
+      "boundary_mm": 0.05,
+      "fail": 8107,
+      "total": 50000
+    },
+    "drive_flat_total": {
+      "min_p01_p50_p99_max_mm": [
+        -0.30976,
+        -0.0422,
+        0.28003,
+        0.6085,
+        0.91277
+      ],
+      "boundary_mm": 0.025,
+      "fail": 1691,
+      "total": 50000
+    },
+    "magnet_min_total": {
+      "min_p01_p50_p99_max_mm": [
+        -0.40026,
+        -0.15973,
+        0.1248,
+        0.39753,
+        0.60892
+      ],
+      "boundary_mm": 0.06,
+      "fail": 14710,
+      "total": 50000
+    },
+    "plate_slot_total": {
+      "min_p01_p50_p99_max_mm": [
+        -0.06565,
+        0.14011,
+        0.47988,
+        0.80979,
+        1.00774
+      ],
+      "boundary_mm": 0.12,
+      "fail": 353,
+      "total": 50000
+    },
+    "insert_total": {
+      "min_p01_p50_p99_max_mm": [
+        -0.25033,
+        0.02887,
+        0.49887,
+        0.96697,
+        1.34968
+      ],
+      "boundary_mm": 0.12,
+      "fail": 1562,
+      "total": 50000
+    },
+    "running_bore_radius": {
+      "min_p01_p50_p99_max_mm": [
+        -0.24339,
+        0.17234,
+        0.6025,
+        0.90692,
+        1.10123
+      ],
+      "boundary_mm": 0.15,
+      "fail": 392,
+      "total": 50000
+    },
+    "all_screened": 18770
+  },
+  "calibrated": {
+    "journal_effective_radius": {
+      "min_p01_p50_p99_max_mm": [
+        -0.00154,
+        0.11036,
+        0.25393,
+        0.38277,
+        0.4725
+      ],
+      "boundary_mm": 0.06,
+      "fail": 42,
+      "total": 50000
+    },
+    "former_end_clearance": {
+      "min_p01_p50_p99_max_mm": [
+        -0.02306,
+        0.16219,
+        0.39983,
+        0.63384,
+        0.81927
+      ],
+      "boundary_mm": 0.02,
+      "fail": 2,
+      "total": 50000
+    },
+    "rotor_end_clearance": {
+      "min_p01_p50_p99_max_mm": [
+        0.87462,
+        1.05085,
+        1.3,
+        1.55258,
+        1.76141
+      ],
+      "boundary_mm": 0.35,
+      "fail": 0,
+      "total": 50000
+    },
+    "dog_total_min": {
+      "min_p01_p50_p99_max_mm": [
+        0.11775,
+        0.37527,
+        0.63169,
+        0.86128,
+        1.0818
+      ],
+      "boundary_mm": 0.14,
+      "fail": 2,
+      "total": 50000
+    },
+    "cap_total": {
+      "min_p01_p50_p99_max_mm": [
+        -0.05473,
+        0.16879,
+        0.39629,
+        0.62796,
+        0.78821
+      ],
+      "boundary_mm": 0.05,
+      "fail": 11,
+      "total": 50000
+    },
+    "drive_flat_total": {
+      "min_p01_p50_p99_max_mm": [
+        0.08507,
+        0.21408,
+        0.38147,
+        0.55186,
+        0.70291
+      ],
+      "boundary_mm": 0.025,
+      "fail": 0,
+      "total": 50000
+    },
+    "magnet_min_total": {
+      "min_p01_p50_p99_max_mm": [
+        0.05078,
+        0.17141,
+        0.30562,
+        0.43469,
+        0.5318
+      ],
+      "boundary_mm": 0.06,
+      "fail": 1,
+      "total": 50000
+    },
+    "plate_slot_total": {
+      "min_p01_p50_p99_max_mm": [
+        0.29826,
+        0.40784,
+        0.61892,
+        0.82483,
+        0.92787
+      ],
+      "boundary_mm": 0.12,
+      "fail": 0,
+      "total": 50000
+    },
+    "insert_total": {
+      "min_p01_p50_p99_max_mm": [
+        0.27234,
+        0.4178,
+        0.64664,
+        0.87407,
+        1.06663
+      ],
+      "boundary_mm": 0.12,
+      "fail": 0,
+      "total": 50000
+    },
+    "running_bore_radius": {
+      "min_p01_p50_p99_max_mm": [
+        0.36797,
+        0.5594,
+        0.75692,
+        0.90204,
+        0.9971
+      ],
+      "boundary_mm": 0.15,
+      "fail": 0,
+      "total": 50000
+    },
+    "all_screened": 49943
+  }
+}

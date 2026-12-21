@@ -1,0 +1,1161 @@
+{
+  "origin": "simulated",
+  "cases": {
+    "7": {
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 7,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 20,
+        "ref": 110,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          2.0571428571428574
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957814,
+          0.9435805743072703,
+          2.8457103254137635
+        ],
+        "kspace_shape": [
+          18,
+          7,
+          17
+        ],
+        "frames": 92880,
+        "ADC_bytes": 13731379200,
+        "acquisition_min": 464.4,
+        "minimum_with_rests_min": 465.9,
+        "peak_T_and_A_us": [
+          2849,
+          609
+        ]
+      },
+      "cases": {
+        "x": {
+          "repeats": 128,
+          "odd": 128,
+          "even": 128,
+          "full": 128,
+          "all_three": 128,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 128,
+          "seed": 72674
+        },
+        "gap": {
+          "repeats": 128,
+          "odd": 2,
+          "even": 0,
+          "full": 0,
+          "all_three": 0,
+          "good_reference_approx": 123,
+          "all_with_reference_approx": 0,
+          "seed": 72674
+        },
+        "y": {
+          "repeats": 128,
+          "odd": 128,
+          "even": 128,
+          "full": 128,
+          "all_three": 128,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 128,
+          "seed": 72674
+        },
+        "step": {
+          "repeats": 128,
+          "odd": 128,
+          "even": 128,
+          "full": 128,
+          "all_three": 128,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 128,
+          "seed": 72674,
+          "depth": {
+            "seed": 8366,
+            "n": 128,
+            "locations_mm": [
+              [
+                -2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                0.0,
+                0.0,
+                -4.0
+              ],
+              [
+                2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                -2.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0,
+                0.0
+              ],
+              [
+                -2.0,
+                0.0,
+                4.0
+              ],
+              [
+                0.0,
+                0.0,
+                4.0
+              ],
+              [
+                2.0,
+                0.0,
+                4.0
+              ]
+            ],
+            "avg_over_noise": [
+              [
+                11.691326575466084,
+                0.9770987978977385,
+                11.731393489483773
+              ],
+              [
+                17.40225913409915,
+                16.91634575129815,
+                16.752949859014837
+              ],
+              [
+                1.0957141964793187,
+                12.898915159011509,
+                0.5987859190915216
+              ]
+            ],
+            "stable_references_estimate": 128,
+            "forward": 128,
+            "reversed": 0,
+            "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+          }
+        },
+        "tilted": {
+          "repeats": 128,
+          "odd": 128,
+          "even": 127,
+          "full": 128,
+          "all_three": 127,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 127,
+          "seed": 72674
+        }
+      }
+    },
+    "9": {
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 9,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 16,
+        "ref": 110,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.6
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957817,
+          0.9435805743072705,
+          2.2217276996269724
+        ],
+        "kspace_shape": [
+          18,
+          9,
+          17
+        ],
+        "frames": 95472,
+        "ADC_bytes": 14114580480,
+        "acquisition_min": 477.35999999999996,
+        "minimum_with_rests_min": 478.85999999999996,
+        "peak_T_and_A_us": [
+          2849,
+          812
+        ]
+      },
+      "cases": {
+        "x": {
+          "repeats": 128,
+          "odd": 127,
+          "even": 127,
+          "full": 126,
+          "all_three": 125,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 125,
+          "seed": 72674
+        },
+        "gap": {
+          "repeats": 128,
+          "odd": 2,
+          "even": 0,
+          "full": 2,
+          "all_three": 0,
+          "good_reference_approx": 123,
+          "all_with_reference_approx": 0,
+          "seed": 72674
+        },
+        "y": {
+          "repeats": 128,
+          "odd": 128,
+          "even": 128,
+          "full": 128,
+          "all_three": 128,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 128,
+          "seed": 72674
+        },
+        "step": {
+          "repeats": 128,
+          "odd": 127,
+          "even": 127,
+          "full": 126,
+          "all_three": 125,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 125,
+          "seed": 72674,
+          "depth": {
+            "seed": 8366,
+            "n": 128,
+            "locations_mm": [
+              [
+                -2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                0.0,
+                0.0,
+                -4.0
+              ],
+              [
+                2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                -2.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0,
+                0.0
+              ],
+              [
+                -2.0,
+                0.0,
+                4.0
+              ],
+              [
+                0.0,
+                0.0,
+                4.0
+              ],
+              [
+                2.0,
+                0.0,
+                4.0
+              ]
+            ],
+            "avg_over_noise": [
+              [
+                9.143879881883528,
+                0.07653951492145511,
+                9.325376496971815
+              ],
+              [
+                13.713321894126953,
+                13.175167206449826,
+                13.221602163910326
+              ],
+              [
+                0.1574653539904018,
+                10.481809330441761,
+                -0.36494705404742794
+              ]
+            ],
+            "stable_references_estimate": 128,
+            "forward": 128,
+            "reversed": 0,
+            "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+          }
+        },
+        "tilted": {
+          "repeats": 128,
+          "odd": 128,
+          "even": 128,
+          "full": 128,
+          "all_three": 128,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 128,
+          "seed": 72674
+        }
+      }
+    },
+    "11": {
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 11,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 12,
+        "ref": 110,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.309090909090909
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072703,
+          1.822728086739995
+        ],
+        "kspace_shape": [
+          18,
+          11,
+          17
+        ],
+        "frames": 88272,
+        "ADC_bytes": 13050132480,
+        "acquisition_min": 441.35999999999996,
+        "minimum_with_rests_min": 442.85999999999996,
+        "peak_T_and_A_us": [
+          2849,
+          1014
+        ]
+      },
+      "cases": {
+        "x": {
+          "repeats": 128,
+          "odd": 126,
+          "even": 128,
+          "full": 127,
+          "all_three": 126,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 126,
+          "seed": 72674
+        },
+        "gap": {
+          "repeats": 128,
+          "odd": 0,
+          "even": 0,
+          "full": 1,
+          "all_three": 0,
+          "good_reference_approx": 125,
+          "all_with_reference_approx": 0,
+          "seed": 72674
+        },
+        "y": {
+          "repeats": 128,
+          "odd": 127,
+          "even": 128,
+          "full": 128,
+          "all_three": 127,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 127,
+          "seed": 72674
+        },
+        "step": {
+          "repeats": 128,
+          "odd": 126,
+          "even": 128,
+          "full": 127,
+          "all_three": 126,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 126,
+          "seed": 72674,
+          "depth": {
+            "seed": 8366,
+            "n": 128,
+            "locations_mm": [
+              [
+                -2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                0.0,
+                0.0,
+                -4.0
+              ],
+              [
+                2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                -2.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0,
+                0.0
+              ],
+              [
+                -2.0,
+                0.0,
+                4.0
+              ],
+              [
+                0.0,
+                0.0,
+                4.0
+              ],
+              [
+                2.0,
+                0.0,
+                4.0
+              ]
+            ],
+            "avg_over_noise": [
+              [
+                7.751803776136108,
+                0.10402158203178127,
+                7.569100452092727
+              ],
+              [
+                10.5623817217216,
+                10.436290215335099,
+                10.06238199116136
+              ],
+              [
+                0.3610430229264113,
+                8.572558827498778,
+                -0.22027047834760877
+              ]
+            ],
+            "stable_references_estimate": 128,
+            "forward": 126,
+            "reversed": 0,
+            "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+          }
+        },
+        "tilted": {
+          "repeats": 128,
+          "odd": 127,
+          "even": 128,
+          "full": 128,
+          "all_three": 127,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 127,
+          "seed": 72674
+        }
+      }
+    },
+    "13": {
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 13,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 10,
+        "ref": 110,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          1.1076923076923078
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957817,
+          0.9435805743072706,
+          1.545198553587225
+        ],
+        "kspace_shape": [
+          18,
+          13,
+          17
+        ],
+        "frames": 87120,
+        "ADC_bytes": 12879820800,
+        "acquisition_min": 435.6,
+        "minimum_with_rests_min": 437.1,
+        "peak_T_and_A_us": [
+          2849,
+          1217
+        ]
+      },
+      "cases": {
+        "x": {
+          "repeats": 128,
+          "odd": 123,
+          "even": 120,
+          "full": 128,
+          "all_three": 115,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 115,
+          "seed": 72674
+        },
+        "gap": {
+          "repeats": 128,
+          "odd": 0,
+          "even": 1,
+          "full": 0,
+          "all_three": 0,
+          "good_reference_approx": 122,
+          "all_with_reference_approx": 0,
+          "seed": 72674
+        },
+        "y": {
+          "repeats": 128,
+          "odd": 118,
+          "even": 118,
+          "full": 128,
+          "all_three": 110,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 110,
+          "seed": 72674
+        },
+        "step": {
+          "repeats": 128,
+          "odd": 123,
+          "even": 118,
+          "full": 128,
+          "all_three": 113,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 113,
+          "seed": 72674,
+          "depth": {
+            "seed": 8366,
+            "n": 128,
+            "locations_mm": [
+              [
+                -2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                0.0,
+                0.0,
+                -4.0
+              ],
+              [
+                2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                -2.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0,
+                0.0
+              ],
+              [
+                -2.0,
+                0.0,
+                4.0
+              ],
+              [
+                0.0,
+                0.0,
+                4.0
+              ],
+              [
+                2.0,
+                0.0,
+                4.0
+              ]
+            ],
+            "avg_over_noise": [
+              [
+                6.415250652604843,
+                -0.05622857013768508,
+                6.292654499346252
+              ],
+              [
+                9.03944565072084,
+                8.70708015631813,
+                8.822916030055643
+              ],
+              [
+                0.2398269170403724,
+                7.245933426388969,
+                -0.18739944580693657
+              ]
+            ],
+            "stable_references_estimate": 128,
+            "forward": 107,
+            "reversed": 0,
+            "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+          }
+        },
+        "tilted": {
+          "repeats": 128,
+          "odd": 125,
+          "even": 118,
+          "full": 128,
+          "all_three": 115,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 115,
+          "seed": 72674
+        }
+      }
+    },
+    "15": {
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 10,
+        "ref": 110,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.9600000000000001
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957819,
+          0.9435805743072703,
+          1.340981045884744
+        ],
+        "kspace_shape": [
+          18,
+          15,
+          17
+        ],
+        "frames": 99360,
+        "ADC_bytes": 14689382400,
+        "acquisition_min": 496.8,
+        "minimum_with_rests_min": 498.3,
+        "peak_T_and_A_us": [
+          2849,
+          1420
+        ]
+      },
+      "cases": {
+        "x": {
+          "repeats": 128,
+          "odd": 121,
+          "even": 114,
+          "full": 128,
+          "all_three": 109,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 109,
+          "seed": 72674
+        },
+        "gap": {
+          "repeats": 128,
+          "odd": 0,
+          "even": 0,
+          "full": 0,
+          "all_three": 0,
+          "good_reference_approx": 122,
+          "all_with_reference_approx": 0,
+          "seed": 72674
+        },
+        "y": {
+          "repeats": 128,
+          "odd": 119,
+          "even": 114,
+          "full": 128,
+          "all_three": 106,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 106,
+          "seed": 72674
+        },
+        "step": {
+          "repeats": 128,
+          "odd": 121,
+          "even": 117,
+          "full": 128,
+          "all_three": 111,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 111,
+          "seed": 72674,
+          "depth": {
+            "seed": 8366,
+            "n": 128,
+            "locations_mm": [
+              [
+                -2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                0.0,
+                0.0,
+                -4.0
+              ],
+              [
+                2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                -2.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0,
+                0.0
+              ],
+              [
+                -2.0,
+                0.0,
+                4.0
+              ],
+              [
+                0.0,
+                0.0,
+                4.0
+              ],
+              [
+                2.0,
+                0.0,
+                4.0
+              ]
+            ],
+            "avg_over_noise": [
+              [
+                6.043280300435925,
+                -0.06435527331735373,
+                5.914227899400394
+              ],
+              [
+                8.498934449010244,
+                8.29595476335463,
+                8.16032946080937
+              ],
+              [
+                0.33762558207007276,
+                6.598817648674039,
+                -0.016903253940419697
+              ]
+            ],
+            "stable_references_estimate": 128,
+            "forward": 90,
+            "reversed": 0,
+            "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+          }
+        },
+        "tilted": {
+          "repeats": 128,
+          "odd": 120,
+          "even": 118,
+          "full": 128,
+          "all_three": 112,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 112,
+          "seed": 72674
+        }
+      }
+    },
+    "17": {
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 17,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 8,
+        "ref": 110,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.8470588235294118
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957815,
+          0.9435805743072705,
+          1.1844155344974712
+        ],
+        "kspace_shape": [
+          18,
+          17,
+          17
+        ],
+        "frames": 90864,
+        "ADC_bytes": 13433333760,
+        "acquisition_min": 454.32,
+        "minimum_with_rests_min": 455.82,
+        "peak_T_and_A_us": [
+          2849,
+          1623
+        ]
+      },
+      "cases": {
+        "x": {
+          "repeats": 128,
+          "odd": 98,
+          "even": 95,
+          "full": 124,
+          "all_three": 70,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 70,
+          "seed": 72674
+        },
+        "gap": {
+          "repeats": 128,
+          "odd": 0,
+          "even": 0,
+          "full": 1,
+          "all_three": 0,
+          "good_reference_approx": 122,
+          "all_with_reference_approx": 0,
+          "seed": 72674
+        },
+        "y": {
+          "repeats": 128,
+          "odd": 88,
+          "even": 95,
+          "full": 126,
+          "all_three": 63,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 63,
+          "seed": 72674
+        },
+        "step": {
+          "repeats": 128,
+          "odd": 99,
+          "even": 96,
+          "full": 124,
+          "all_three": 72,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 72,
+          "seed": 72674,
+          "depth": {
+            "seed": 8366,
+            "n": 128,
+            "locations_mm": [
+              [
+                -2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                0.0,
+                0.0,
+                -4.0
+              ],
+              [
+                2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                -2.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0,
+                0.0
+              ],
+              [
+                -2.0,
+                0.0,
+                4.0
+              ],
+              [
+                0.0,
+                0.0,
+                4.0
+              ],
+              [
+                2.0,
+                0.0,
+                4.0
+              ]
+            ],
+            "avg_over_noise": [
+              [
+                4.971764123155984,
+                0.09251069949854472,
+                5.018532638751924
+              ],
+              [
+                7.326390403573764,
+                7.077306033950326,
+                6.981164915073218
+              ],
+              [
+                0.15237377004415822,
+                5.397082849217115,
+                0.20315210268503814
+              ]
+            ],
+            "stable_references_estimate": 128,
+            "forward": 41,
+            "reversed": 0,
+            "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+          }
+        },
+        "tilted": {
+          "repeats": 128,
+          "odd": 101,
+          "even": 94,
+          "full": 126,
+          "all_three": 73,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 73,
+          "seed": 72674
+        }
+      }
+    },
+    "19": {
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 19,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 8,
+        "ref": 110,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "metrics": {
+        "fov_mm": 10.4,
+        "fov_z_mm": 14.4,
+        "grid_mm": [
+          0.611764705882353,
+          0.7578947368421053
+        ],
+        "ideal_linear_FWHM_mm": [
+          0.9435021754957817,
+          0.9435805743072705,
+          1.0606566474712227
+        ],
+        "kspace_shape": [
+          18,
+          19,
+          17
+        ],
+        "frames": 100656,
+        "ADC_bytes": 14880983040,
+        "acquisition_min": 503.28,
+        "minimum_with_rests_min": 504.78,
+        "peak_T_and_A_us": [
+          2849,
+          1825
+        ]
+      },
+      "cases": {
+        "x": {
+          "repeats": 128,
+          "odd": 89,
+          "even": 88,
+          "full": 124,
+          "all_three": 61,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 61,
+          "seed": 72674
+        },
+        "gap": {
+          "repeats": 128,
+          "odd": 1,
+          "even": 1,
+          "full": 2,
+          "all_three": 0,
+          "good_reference_approx": 123,
+          "all_with_reference_approx": 0,
+          "seed": 72674
+        },
+        "y": {
+          "repeats": 128,
+          "odd": 86,
+          "even": 74,
+          "full": 121,
+          "all_three": 48,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 48,
+          "seed": 72674
+        },
+        "step": {
+          "repeats": 128,
+          "odd": 89,
+          "even": 88,
+          "full": 124,
+          "all_three": 61,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 61,
+          "seed": 72674,
+          "depth": {
+            "seed": 8366,
+            "n": 128,
+            "locations_mm": [
+              [
+                -2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                0.0,
+                0.0,
+                -4.0
+              ],
+              [
+                2.0,
+                0.0,
+                -4.0
+              ],
+              [
+                -2.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0,
+                0.0
+              ],
+              [
+                -2.0,
+                0.0,
+                4.0
+              ],
+              [
+                0.0,
+                0.0,
+                4.0
+              ],
+              [
+                2.0,
+                0.0,
+                4.0
+              ]
+            ],
+            "avg_over_noise": [
+              [
+                4.642221554779854,
+                0.10513219173069262,
+                4.700971735874007
+              ],
+              [
+                6.929097349681479,
+                6.869533704448966,
+                6.630826364806728
+              ],
+              [
+                0.42336822595719026,
+                5.1897258077511434,
+                -0.006643565890898129
+              ]
+            ],
+            "stable_references_estimate": 128,
+            "forward": 29,
+            "reversed": 0,
+            "difference_test": "At each known x compare z = -4 with +4 mm. All three differences must exceed three times sqrt(2) times the linear standard error with the corresponding signs. Approximate, no correction for correlated image noise. No search."
+          }
+        },
+        "tilted": {
+          "repeats": 128,
+          "odd": 95,
+          "even": 86,
+          "full": 126,
+          "all_three": 64,
+          "good_reference_approx": 128,
+          "all_with_reference_approx": 64,
+          "seed": 72674
+        }
+      }
+    }
+  },
+  "decision": "11 encodings keep the modelled axial response below 2 mm with strong channel and depth contrast. Retain the 18 existing angles and increase reference pairs to 144 for a margin. Final evaluation uses different random numbers."
+}

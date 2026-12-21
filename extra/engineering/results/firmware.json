@@ -1,0 +1,34 @@
+{
+  "check": "Clean build in a new directory. Exact UF2 contents matched. No flash or hardware connection.",
+  "date_utc": "2026-12-21",
+  "SOURCE_DATE_EPOCH": 1797724800,
+  "pico_sdk": "2.2.0",
+  "sdk_commit": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779",
+  "tinyusb_commit": "86ad6e56c1700e85f1c5678607a762cfe3aa2f47",
+  "compiler": "arm-none-eabi-gcc (Arch Repository) 16.2.0",
+  "target": "pico, RP2040, Release",
+  "bytes": 83968,
+  "size": {
+    "text": 46060,
+    "data": 0,
+    "bss": 200176
+  },
+  "tests": [
+    "1008 sequence cases and 19 invalid cases passed. Phase cycling, motor order and CRC passed.",
+    "ADC reads at tick 8. Four-tick external budget is 30.30 ns before guard bands.",
+    "22 MS/s converter, 132 MHz carrier, 1 us enables. Control FIFO starvation clears all outputs within one 10 us word.",
+    "164 UF2 blocks, RP2040 family, startup CRC, vector table and readback passed"
+  ],
+  "sha256": {
+    "extra/console/leaf.uf2": "9140b480042d794e3c54678a2dcef38190b9207501a322ddc032ffd7fd8ade91",
+    "extra/firmware/CMakeLists.txt": "afe1f648c92db3d5a2c07fdc63a5a708143377d92d380f3b6953674c5199fa33",
+    "extra/firmware/build.sh": "d7b41903af14c62a5195fb81432d8f8022085ea81c64402418dbbe1f57174df7",
+    "extra/firmware/main.c": "53885aa894f7fe3ece4e0a8b77ec9bcdfa0825068918432b98b9f4a9d291b1f7",
+    "extra/firmware/scan.pio": "4c5376b110c110c49918dd61477713a0f1c57137c79e65e8b1b8575eca7871d3",
+    "extra/firmware/sequence.c": "275d83a137e36d0ae8e73932cdb8043c287ea91fa46e0f4ee33309d7510ce583",
+    "extra/firmware/sequence.h": "3352409f9eef12ac95105dc8c6fc45306044ffe90496691fca634701f0779c15",
+    "extra/firmware/test_sequence.c": "771ceb2f76f0e44082c7ee4420ae8aee283188f0cb92189439dbe91b97234215",
+    "extra/firmware/uf2.py": "3dea5eadbfd7b3668fa067d410d414e94e802c779da242b116ee8c36603bbacd",
+    "extra/firmware/verify_pio.py": "cd2bde593c86b89e2f33be936e925f7311298f55abcd839e788de142af18bd09"
+  }
+}

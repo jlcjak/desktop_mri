@@ -1,0 +1,36 @@
+{
+  "verdict": "certified",
+  "set": "mfg/gradient/gerbers",
+  "netlist_source": "file",
+  "summary": "Certified: 0 shorts, 0 opens, 0 undecided, 0 missing pads \u00b7 237 atoms, 9 barrels, 8 pads on 2 nets (2 in copper) \u00b7 306 pairs: 295 touch, 11 apart, 0 marginal \u00b7 exact \u00b7 audited\n  TIE   A_IN = A_OUT (L2): joined by the part's own copper, taken as one net\n  TIE   T_IN = T_OUT (L1): joined by the part's own copper, taken as one net",
+  "exact": true,
+  "forest_ok": true,
+  "audited": true,
+  "stats": {
+    "atoms": 237,
+    "barrels": 9,
+    "pads": 8,
+    "pad_atoms": 28,
+    "nets_schematic": 2,
+    "nets_copper": 2,
+    "pairs": 306,
+    "touch": 295,
+    "apart": 11,
+    "marginal": 0,
+    "off_grid": 0
+  },
+  "ties": [
+    "A_IN = A_OUT (L2)",
+    "T_IN = T_OUT (L1)"
+  ],
+  "shorts": [],
+  "opens": [],
+  "missing_pads": [],
+  "unlisted_pads": [],
+  "undecided": [],
+  "notes": [],
+  "checked_file": "gradient-Gerbers.zip",
+  "sha256": "cc5880d659cd1df6565ed45fd348c86599aea1902b9e0251f2e0113ba693e02d",
+  "netlist": "boards/gradient/expected.txt",
+  "netlist_sha256": "630e311a005ab9943d0c363c2b760313c689c308bdccafaa557726c32aaf3da1"
+}

@@ -1,0 +1,109 @@
+{
+  "C4410": {
+    "mpn": "1206W4F1001T5E",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "specs": {
+      "Resistance": "1kΩ",
+      "Operating Temperature": "-55℃~+155℃",
+      "Power(Watts)": "250mW",
+      "Type": "Thick Film Resistor",
+      "Voltage-Supply(Max)": "200V",
+      "Tolerance": "±1%",
+      "Temperature Coefficient": "±100ppm/℃"
+    },
+    "link": "https://pcbparts.dev/mcp/datasheet/C4410",
+    "as_of": "2026-12-20T12:02:37Z",
+    "source": "fab parts catalogue"
+  },
+  "C25480": {
+    "mpn": "25121WJ022JT4E",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "specs": {
+      "Resistance": "2.2Ω",
+      "Operating Temperature": "-55℃~+155℃",
+      "Power(Watts)": "1W",
+      "Type": "Thick Film Resistor",
+      "Voltage-Supply(Max)": "200V",
+      "Tolerance": "±5%",
+      "Temperature Coefficient": "±400ppm/℃"
+    },
+    "link": "https://pcbparts.dev/mcp/datasheet/C25480",
+    "as_of": "2026-12-20T12:02:37Z",
+    "source": "fab parts catalogue"
+  },
+  "C7468316": {
+    "mpn": "FRP2512F3R30TS",
+    "maker": "FOJAN",
+    "specs": {
+      "Resistance": "3.3Ω",
+      "Power(Watts)": "2W",
+      "Operating Temperature": "-55℃~+155℃",
+      "Type": "Thick Film Resistor",
+      "Voltage-Supply(Max)": "200V",
+      "Tolerance": "±1%",
+      "Temperature Coefficient": "±400ppm/℃"
+    },
+    "link": "https://pcbparts.dev/mcp/datasheet/C7468316",
+    "as_of": "2026-12-20T12:02:37Z",
+    "source": "fab parts catalogue"
+  },
+  "C5218775": {
+    "mpn": "UCC27614DR",
+    "maker": "Texas Instruments",
+    "specs": {
+      "Operating Temperature": "-40℃~+150℃",
+      "Propagation Delay tpHL": "27ns",
+      "Driven Configuration": "Low Side",
+      "Current - Output High(IOH)": "10A",
+      "Number of Drivers": "1",
+      "Load Type": "IGBT、MOSFET",
+      "Input Logic Level - Low": "800mV~1.2V",
+      "Quiescent Current(Iq)": "500uA",
+      "Fall Time": "4ns",
+      "Rise Time": "4.5ns",
+      "Input Logic Level - High": "1.8V~2.3V",
+      "Voltage - Supply": "4.5V~26V",
+      "Features": "Enable shutdown",
+      "Propagation Delay tpLH": "27ns",
+      "Current - Output Low(IOL)": "10A"
+    },
+    "link": "https://pcbparts.dev/mcp/datasheet/C5218775",
+    "as_of": "2026-12-20T12:02:37Z",
+    "source": "fab parts catalogue"
+  },
+  "C326940": {
+    "mpn": "CC0805JRNPO0BN102",
+    "maker": "YAGEO",
+    "specs": {
+      "Voltage Rating": "100V",
+      "Tolerance": "±5%",
+      "Capacitance": "1nF",
+      "Temperature Coefficient": "NP0"
+    },
+    "link": "https://pcbparts.dev/mcp/datasheet/C326940",
+    "as_of": "2026-12-20T12:02:37Z",
+    "source": "fab parts catalogue"
+  },
+  "C960026": {
+    "mpn": "BSMD1812-200-30V",
+    "maker": "BHFUSE",
+    "specs": {
+      "Power Dissipation": "1W",
+      "Operating Temperature": "-40℃~+85℃",
+      "Voltage - Max": "30V",
+      "Time to Trip(Max)": "2s",
+      "Length": "4.73mm",
+      "Resistance - Initial (Ri) (Min)": "20mΩ",
+      "Trip Current": "4A",
+      "Pitch": "-",
+      "Hold Current": "2A",
+      "Height": "1.5mm",
+      "Current - Max": "40A",
+      "Width": "3.41mm",
+      "Resistance - Post Trip (R1) (Max)": "100mΩ"
+    },
+    "link": "https://pcbparts.dev/mcp/datasheet/C960026",
+    "as_of": "2026-12-20T12:02:37Z",
+    "source": "fab parts catalogue"
+  }
+}

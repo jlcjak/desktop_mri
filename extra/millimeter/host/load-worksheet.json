@@ -1,0 +1,13 @@
+{
+  "V5_upper": null,
+  "driver_V5_lower": null,
+  "T_path_ohm_lower": null,
+  "A_path_ohm_lower": null,
+  "T_A_upper": null,
+  "A_A_upper": null,
+  "RF_A_rms_during_upper": null,
+  "tank_V_rms_during_upper": null,
+  "tank_abs_V_peak_upper": null,
+  "DC_A_upper": null,
+  "board_max_C": null
+}

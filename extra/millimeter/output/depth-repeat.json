@@ -1,0 +1,204 @@
+{
+  "origin": "simulated",
+  "method": "Independent simulation of a known depth-step comparison on whole and split data.\nDifferent random seed from the original full-scan-only depth test. Approximate\nreference strength veto. Identical assembly. No position errors in the survey.\n",
+  "tests": {
+    "slices-step": {
+      "middle toward cap": {
+        "repeats": 256,
+        "odd": 143,
+        "even": 156,
+        "full": 249,
+        "all_three": 91,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 91,
+        "seed": 950127
+      },
+      "outer pair toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      }
+    },
+    "slices-step-reversed": {
+      "middle toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      },
+      "outer pair toward cap": {
+        "repeats": 256,
+        "odd": 158,
+        "even": 156,
+        "full": 254,
+        "all_three": 94,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 94,
+        "seed": 950127
+      }
+    },
+    "slices-x": {
+      "middle toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      },
+      "outer pair toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      }
+    },
+    "volume-step": {
+      "middle toward cap": {
+        "repeats": 256,
+        "odd": 3,
+        "even": 2,
+        "full": 34,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      },
+      "outer pair toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      }
+    },
+    "volume-step-reversed": {
+      "middle toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      },
+      "outer pair toward cap": {
+        "repeats": 256,
+        "odd": 3,
+        "even": 2,
+        "full": 33,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      }
+    },
+    "volume-x": {
+      "middle toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      },
+      "outer pair toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      }
+    },
+    "deep-step": {
+      "middle toward cap": {
+        "repeats": 256,
+        "odd": 24,
+        "even": 36,
+        "full": 180,
+        "all_three": 6,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 6,
+        "seed": 950127
+      },
+      "outer pair toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      }
+    },
+    "deep-step-reversed": {
+      "middle toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      },
+      "outer pair toward cap": {
+        "repeats": 256,
+        "odd": 45,
+        "even": 30,
+        "full": 194,
+        "all_three": 8,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 8,
+        "seed": 950127
+      }
+    },
+    "deep-x": {
+      "middle toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      },
+      "outer pair toward cap": {
+        "repeats": 256,
+        "odd": 0,
+        "even": 0,
+        "full": 0,
+        "all_three": 0,
+        "good_reference_approx": 256,
+        "all_with_reference_approx": 0,
+        "seed": 950127
+      }
+    }
+  }
+}

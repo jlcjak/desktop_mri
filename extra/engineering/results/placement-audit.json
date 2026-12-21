@@ -1,0 +1,70 @@
+{
+  "console": {
+    "board": "console",
+    "inputs": {
+      "console.kicad_pcb": "fdd54c592fb707882b2e89cbeace0b805ad7895475019e6992398b07d4ba9633",
+      "console-BOM.csv": "8a3a4245f5c8b906358d9fefffa99f887eb22969da82db4e1f1efede8a40f61b",
+      "console-CPL.csv": "cf673db0fa4c89106762a38761790c502e24c877e0b33e3dc406a2333798baca",
+      "console-pads.json": "98db8cd0eb6137372a672e00bbfbb459a35e92ea55b345abb488cbbf95f29507",
+      "placement-parts.json": "7f6b854409eb12020d066609e1275f0f2ecc9a4e0f8db722598b8e596bf6d0a9"
+    },
+    "components": 152,
+    "unique_features": 470,
+    "matched_board_entries": 474,
+    "explicit_net_checks": 203,
+    "min_rect_overlap": 0.833333,
+    "largest_center_offset_mm": 0.2845,
+    "note": "Forward check against catalog lands only. The factory overlay and final assembly approval are pending.",
+    "deliberate_180deg_errors_detected": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5",
+      "D6",
+      "D7",
+      "J1",
+      "J2",
+      "J3",
+      "J4",
+      "J5",
+      "J6",
+      "J7",
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "U1",
+      "U2",
+      "U3",
+      "U4",
+      "U5",
+      "U6",
+      "U7",
+      "U8",
+      "U9",
+      "U10",
+      "Y1"
+    ]
+  },
+  "gradient": {
+    "board": "gradient",
+    "inputs": {
+      "gradient.kicad_pcb": "1ebab7410c763c58f9f1e6d5feb153df5be9651d24de78c7f0a3cac94a149687",
+      "gradient-BOM.csv": "692c8899425b3306f9d5e61b1b7d6ebefa18542cfb2a362c9563f9663757b427",
+      "gradient-CPL.csv": "221338bfeb41ddfc25d7a8daaeac286cc2ac10be75e50f21d21f18e8430c8b1b",
+      "gradient-pads.json": "9ce05da57b6f92df891d8d9d762091450d056de762773300976b5ca74be24608",
+      "placement-parts.json": "7f6b854409eb12020d066609e1275f0f2ecc9a4e0f8db722598b8e596bf6d0a9"
+    },
+    "components": 1,
+    "unique_features": 4,
+    "matched_board_entries": 4,
+    "explicit_net_checks": 4,
+    "min_rect_overlap": 1.0,
+    "largest_center_offset_mm": 0.0,
+    "note": "Forward check against catalog lands only. The factory overlay and final assembly approval are pending.",
+    "deliberate_180deg_errors_detected": [
+      "J1"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+# Analysis, host tests, report generation. Tested with Python 3.13.15 on Linux.
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+pyserial==3.5
+pillow==13.0.0
+networkx==3.7
+shapely==2.2.0
+magpylib==6.3.0
+gmsh==5.0.0
+pyamg==5.4.1
+scikit-fem==12.0.2
+reportlab==5.1.3
+playwright==1.66.1
+# Optional GPU extraction in electric.py used cupy-cuda13x==14.3.0
+# Documentation artwork uses Chromium and Noto Sans, installed separately.

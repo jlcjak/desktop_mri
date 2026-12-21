@@ -1,0 +1,14 @@
+{
+  "maximum_absolute_matrix_errors": {
+    "SHAFT": 4.172325134277344e-07,
+    "DRIVE": 4.172325134277344e-07,
+    "TUBE": 4.172325134277344e-07,
+    "CAP": 4.172325134277344e-07,
+    "INSERT1": 4.172325134277344e-07,
+    "INSERT2": 4.172325134277344e-07
+  },
+  "checked_every_nth_frame": 7,
+  "frames": 450,
+  "fps": 30,
+  "source": "movement.npz"
+}

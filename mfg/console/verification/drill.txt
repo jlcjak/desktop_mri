@@ -1,0 +1,30 @@
+Drill report for console.kicad_pcb
+Created on 2026-12-21T02:54:08
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'console-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (226 holes))
+    T2  0.400mm  0.0157"  (4 holes))
+    T3  0.600mm  0.0236"  (4 holes)  (with 4 slots)
+    T4  0.950mm  0.0374"  (13 holes))
+    T5  1.000mm  0.0394"  (12 holes))
+    T6  1.300mm  0.0512"  (2 holes))
+    T7  1.600mm  0.0630"  (3 holes))
+    T8  3.200mm  0.1260"  (4 holes))
+
+    Total plated holes count 268
+
+
+Drill file 'console-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  0.650mm  0.0256"  (2 holes))
+
+    Total unplated holes count 2

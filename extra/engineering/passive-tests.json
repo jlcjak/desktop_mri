@@ -1,0 +1,316 @@
+{
+  "scope": "Passive bench only, KiCad simulator. Internal ADC ladder represented by specified external test load of 150, 220 or 300 ohms. Test excitation and boundary conditions in directives. Open nodes outside the paths have 100 Gohm DC return. Active devices omitted. No prediction of closed-loop stability or limiting.",
+  "excluded": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "F1",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "SW1",
+    "SW2",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP5",
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U6",
+    "U7",
+    "U8",
+    "U9",
+    "U10",
+    "Y1"
+  ],
+  "ops": [
+    {
+      "run": ".op",
+      "directives": [
+        ".options rshunt=1e11",
+        "Vanalogue +3V3A 0 3.3",
+        "Vmain +5V 0 5",
+        "Vdigital +3V3 0 3.3",
+        "Vbus VBUS 0 5",
+        "Vcore +1V1 0 1.1",
+        "Rrefload VRT VRB 150",
+        "Vlim TANK 0 30",
+        "Vtest OUT3 0 DC 1.32 AC 1",
+        "Vcoil CLIP 0 DC 0 AC 1"
+      ],
+      "signals": [
+        "V(BIAS)",
+        "V(VRB)",
+        "V(VRT)",
+        "V(/DIV)"
+      ],
+      "options": {
+        "save_all_currents": false
+      },
+      "show": false
+    },
+    {
+      "run": ".op",
+      "directives": [
+        ".options rshunt=1e11",
+        "Vanalogue +3V3A 0 3.3",
+        "Vmain +5V 0 5",
+        "Vdigital +3V3 0 3.3",
+        "Vbus VBUS 0 5",
+        "Vcore +1V1 0 1.1",
+        "Rrefload VRT VRB 220",
+        "Vlim TANK 0 30",
+        "Vtest OUT3 0 DC 1.32 AC 1",
+        "Vcoil CLIP 0 DC 0 AC 1"
+      ],
+      "signals": [
+        "V(BIAS)",
+        "V(VRB)",
+        "V(VRT)",
+        "V(/DIV)"
+      ],
+      "options": {
+        "save_all_currents": false
+      },
+      "show": false
+    },
+    {
+      "run": ".op",
+      "directives": [
+        ".options rshunt=1e11",
+        "Vanalogue +3V3A 0 3.3",
+        "Vmain +5V 0 5",
+        "Vdigital +3V3 0 3.3",
+        "Vbus VBUS 0 5",
+        "Vcore +1V1 0 1.1",
+        "Rrefload VRT VRB 300",
+        "Vlim TANK 0 30",
+        "Vtest OUT3 0 DC 1.32 AC 1",
+        "Vcoil CLIP 0 DC 0 AC 1"
+      ],
+      "signals": [
+        "V(BIAS)",
+        "V(VRB)",
+        "V(VRT)",
+        "V(/DIV)"
+      ],
+      "options": {
+        "save_all_currents": false
+      },
+      "show": false
+    },
+    {
+      "run": ".ac dec 200 1k 100meg",
+      "directives": [
+        ".options rshunt=1e11",
+        "Vanalogue +3V3A 0 3.3",
+        "Vmain +5V 0 5",
+        "Vdigital +3V3 0 3.3",
+        "Vbus VBUS 0 5",
+        "Vcore +1V1 0 1.1",
+        "Rrefload VRT VRB 220",
+        "Vlim TANK 0 30",
+        "Vtest OUT3 0 DC 1.32 AC 1",
+        "Vcoil CLIP 0 DC 0 AC 1"
+      ],
+      "signals": [
+        "V(/VIN)",
+        "V(/IN1)",
+        "V(/FB3)"
+      ],
+      "measures": {
+        "filter": {
+          "at": "V(/VIN)",
+          "x": 1536509
+        },
+        "highpass": {
+          "at": "V(/IN1)",
+          "x": 1536509
+        },
+        "corner": {
+          "corner": "V(/VIN)"
+        },
+        "feedback": {
+          "at": "V(/FB3)",
+          "x": 1536509
+        }
+      },
+      "options": {
+        "save_all_currents": false
+      },
+      "show": false
+    },
+    {
+      "run": ".ac lin 2001 1.3meg 1.8meg",
+      "directives": [
+        ".options rshunt=1e11",
+        "Vanalogue +3V3A 0 3.3",
+        "Vmain +5V 0 5",
+        "Vdigital +3V3 0 3.3",
+        "Vbus VBUS 0 5",
+        "Vcore +1V1 0 1.1",
+        "Rrefload VRT VRB 220",
+        "Vtest /DRIVE 0 AC 1",
+        "Lcoil /SEND COILB 6.18056u",
+        "Rwire COILB TANK 1.48",
+        "Rjump1 /CSEL2 0 0.02",
+        "Rjump2 /CSEL3 0 0.02",
+        "Cstray TANK 0 40p",
+        "Vlim CLIP 0 0"
+      ],
+      "signals": [
+        "V(TANK)"
+      ],
+      "measures": {
+        "carrier": {
+          "at": "V(TANK)",
+          "x": 1536509
+        },
+        "peak": {
+          "peak": "V(TANK)"
+        }
+      },
+      "options": {
+        "save_all_currents": false
+      },
+      "show": false
+    }
+  ],
+  "results": [
+    {
+      "analysis": "OP",
+      "points": 1,
+      "values": {
+        "V(/div)": 1.34146,
+        "V(bias)": 1.32,
+        "V(vrb)": 0.609783,
+        "V(vrt)": 1.95489
+      },
+      "warnings_count": 5
+    },
+    {
+      "analysis": "OP",
+      "points": 1,
+      "values": {
+        "V(/div)": 1.34146,
+        "V(bias)": 1.32,
+        "V(vrb)": 0.512329,
+        "V(vrt)": 2.16986
+      },
+      "warnings_count": 5
+    },
+    {
+      "analysis": "OP",
+      "points": 1,
+      "values": {
+        "V(/div)": 1.34146,
+        "V(bias)": 1.32,
+        "V(vrb)": 0.433205,
+        "V(vrt)": 2.3444
+      },
+      "warnings_count": 5
+    },
+    {
+      "analysis": "AC",
+      "points": 1001,
+      "signals": {
+        "V(/VIN)": {
+          "n": 1001,
+          "from": 1000,
+          "to": 100000000,
+          "first_db": 0,
+          "last_db": -22.87,
+          "peak_db": 0,
+          "peak_at": 1000
+        },
+        "V(/IN1)": {
+          "n": 1001,
+          "from": 1000,
+          "to": 100000000,
+          "first_db": -33.67,
+          "last_db": 0,
+          "peak_db": 0,
+          "peak_at": 100000000
+        },
+        "V(/FB3)": {
+          "n": 1001,
+          "from": 1000,
+          "to": 100000000,
+          "first_db": -0.01,
+          "last_db": -2.03,
+          "peak_db": -0.01,
+          "peak_at": 1000
+        }
+      },
+      "measures": {
+        "filter": {
+          "db": -0.193168,
+          "deg": -12.0387
+        },
+        "highpass": {
+          "db": -0.00427726,
+          "deg": 1.79787
+        },
+        "corner": 7204720,
+        "feedback": {
+          "db": -23.4947,
+          "deg": 4.89256
+        }
+      },
+      "warnings_count": 5
+    },
+    {
+      "analysis": "AC",
+      "points": 2001,
+      "signals": {
+        "V(TANK)": {
+          "n": 2001,
+          "from": 1300000,
+          "to": 1800000,
+          "first_db": 10.49,
+          "last_db": 8.37,
+          "peak_db": 20.66,
+          "peak_at": 1537000
+        }
+      },
+      "measures": {
+        "carrier": {
+          "db": 20.659,
+          "deg": -86.6877
+        },
+        "peak": {
+          "db": 20.6595,
+          "at": 1537250
+        }
+      },
+      "warnings_count": 5
+    }
+  ],
+  "diagnostics": [
+    "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+    "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+    "node /AC1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+    "node /AC2 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+    "node /AC3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+  ]
+}

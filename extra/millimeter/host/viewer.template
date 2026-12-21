@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Desktop MRI · Scan explorer</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172a2c;--paper:#f6f6f2;--muted:#4b6061;--rule:#c5d0ca;--accent:#006f62;--wash:#e0eae4;--panel:#fff;--warn:#98450d;--screen:#071215}
+@media(prefers-color-scheme:dark){:root{--ink:#e6eeea;--paper:#112022;--muted:#b3c7c6;--rule:#344d4f;--accent:#70d9bf;--wash:#24383a;--panel:#1b3032;--warn:#ffb27b}}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 "Inter","Helvetica Neue",Arial,sans-serif}
+header,main,footer{margin:0 auto;width:min(1140px,93%)}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:21px 0 19px;border-bottom:1px solid var(--rule)}
+.identity{display:flex;gap:13px;align-items:center;font-size:19px;font-weight:650;letter-spacing:-.4px}
+.identity .mini{text-transform:none;letter-spacing:.6px} .mini{font-size:12px;text-transform:uppercase;letter-spacing:1.55px;font-weight:650;color:var(--accent)}
+.mono,output,.time{font-variant-numeric:tabular-nums}
+.subtle,.micro,footer{color:var(--muted);font-size:14px}.micro{font-size:13px}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,3vw,40px);font-weight:620;letter-spacing:-1.25px;line-height:1.1;margin:16px 0 14px}h2{font-size:16px;letter-spacing:-.15px;font-weight:600}
+select,button,input{font:inherit;color:inherit;accent-color:var(--accent)}
+button,select{cursor:pointer;background:var(--panel);border:1px solid var(--rule);padding:8px 13px;border-radius:7px;line-height:1.3}
+select{max-width:100%;font-size:16px;font-weight:600}button{font-size:14px}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+button:hover{border-color:var(--accent)}
+button[aria-pressed=true]{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+.wrap{display:flex;flex-wrap:wrap;gap:6px;max-width:100%}
+main{padding:27px 0 23px;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,4.2vw,64px);align-items:start}
+section{min-width:0}
+#picture{display:flex;position:relative;align-items:center;justify-content:center;aspect-ratio:1/1;border-radius:10px;background:var(--screen);overflow:hidden}
+#screen{position:absolute;width:100%;height:100%;left:0;top:0;touch-action:pan-y;cursor:crosshair}
+#axtype,#range{position:absolute;top:15px;left:18px;pointer-events:none;color:#eef6f1;font-weight:500;letter-spacing:.03em;font-size:14px}
+#range{top:auto;bottom:15px;right:17px;left:auto;display:flex;align-items:center;gap:8px}
+#bar{display:inline-block;border-top:3px solid #eef6f1}
+#type{font-size:13px;font-weight:500;font-variant-numeric:tabular-nums;color:var(--muted);margin:10px 0 2px}
+#curve{width:100%;height:165px;display:block;margin:10px 0 6px}
+fieldset{border:0;margin:0;padding:0}
+#profile{margin:21px 0 0;border-top:1px solid var(--rule);padding-top:17px}
+#rowv,#depthv{font-size:14px;color:var(--accent);font-weight:600}
+input[type=range]{width:100%;margin:1px 0;height:32px;cursor:ew-resize}
+#reading{font-size:15px;line-height:1.5;margin:16px 0 0;color:var(--ink);border-left:3px solid var(--accent);padding-left:13px}
+#intro{max-width:60ch;margin-bottom:16px;color:var(--muted)}
+#depthbox{margin:14px 0 0;border-top:1px solid var(--rule);padding-top:14px}
+#depthbox .row+.row{margin-top:10px}
+#modelStatus{color:var(--warn);font-weight:600;font-size:14px}
+footer{padding:17px 0 24px;border-top:1px solid var(--rule);align-items:baseline}
+details{flex-grow:1;max-width:73ch}details p{padding:7px 0}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+#top{display:flex;align-items:center;gap:12px;font-size:14px}
+#mark{width:33px;height:33px;color:var(--accent)}
+[hidden]{display:none!important}
+a{color:var(--accent)}
+@media(max-width:820px){main{grid-template-columns:1fr;gap:14px;max-width:620px;padding:17px 0}
+#analysis{display:contents}#choice{grid-row:1}#plot{grid-row:2}#profile{grid-row:3;margin-top:3px}
+#reading{margin-top:12px}#intro{margin-bottom:13px}header{padding:13px 0;gap:6px}
+h1{margin-top:13px}.identity{font-size:17px}.mini{font-size:11px}footer{margin-top:10px}}
+@media(max-width:440px){header,main,footer{width:91%}#modelStatus{font-size:12px}#top{gap:7px}#top label{display:none}#family{width:100%}#intro{font-size:15px}.row{gap:7px}#type{font-size:12px}#mark{width:27px;height:27px}}
+@media(pointer:coarse){button,select,input[type=range]{min-height:44px}}
+</style></head>
+<body>
+<header><div class="identity"><svg viewBox="0 0 36 36" id="mark" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="18" cy="18" r="15"/><path d="M5 18h6l3-7 5 15 3-10 2 2h7" stroke-linejoin="round"/></g></svg>Desktop MRI <span class="mini">36 mT</span></div><div id="modelStatus">Simulation only · No measured images</div></header>
+<main>
+<section id="plot" aria-label="Reconstructed image">
+<div id="picture"><canvas id="screen" aria-label="Signed Fourier image with negative intensities shown in black"></canvas><div id="axtype"></div><div id="range"><span id="bar"></span>1 mm</div></div>
+<div class="row" id="type"><span id="grid"></span><span id="time"></span></div>
+<div id="depthbox" hidden>
+<div class="row"><div id="planes" class="wrap" aria-label="Plane"></div><button id="sweep" type="button">Sweep slices</button></div>
+<div class="row"><label for="depth" id="depthlabel">Depth</label><output id="depthv" for="depth"></output></div>
+<input type="range" min="-50" max="50" value="0" step="1" id="depth">
+</div>
+</section>
+<section id="analysis" aria-label="Sample and line profile">
+<div id="choice">
+<div id="top"><label for="family" class="mini">Experiment</label><select id="family" aria-label="Choose experiment"></select></div>
+<h1 id="title"></h1><p id="intro"></p>
+<div id="tabs" class="wrap" aria-label="Choose scan"></div>
+<p id="reading" aria-live="polite"></p>
+</div>
+<div id="profile">
+<div class="row"><h2>Signed signal along the line</h2><span class="micro">Signal ÷ noise</span></div>
+<canvas id="curve" role="img" aria-label="Signed signal profile"></canvas>
+<div class="row"><label id="rowlabel" for="row">Line height</label><output id="rowv" for="row"></output></div>
+<input type="range" min="-50" max="50" value="0" step="1" id="row">
+<div class="row"><label class="subtle"><input type="checkbox" id="show" checked> Show line</label><button id="centre">Centre view</button></div>
+</div>
+</section>
+</main>
+<footer><details><summary>How to read the images</summary>
+<p id="archiveNote">The data come from a numerical spin model with read noise. This page evaluates the signed Fourier sum using the saved complex samples. Each display point is interpolated from the finite measurements. Display pixels are much smaller than the features this scanner could resolve.</p>
+<p>The graph shows signed amplitude divided by the estimated standard deviation of read noise. The image clips negative values to black. The 1 mm bar follows the displayed field. The line and slice controls have no effect on the recorded test scores.</p>
+<p>T is the transverse projection direction. Z runs toward the cap. A fixed T–Z image integrates through the sample. An end view sums along Z. Only the volume scans resolve slices. Times include settling and exclude setup, motion and transfer delays.</p>
+<p id="splitNote">Split tests compare alternating pairs from one simulated run, so they share the same assembly and any slow drift. The 512-pattern test knows the positions of the tubes. The three-channel test uses a preselected line. Neither is a measured success rate.</p>
+</details><span>mm-2 &nbsp; / &nbsp; Prototype under review</span></footer>
+<noscript>Enable JavaScript to inspect the saved simulation.</noscript>
+<script type="application/json" id="archive">___ACQUISITIONS___</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {families,data,initial,run}=JSON.parse($('archive').textContent);
+const tau=2*Math.PI;
+let selected=initial||0,member=1,plane=0,acq,stepper=0,stepSign=1;
+if (!run && location.hash.length>1) {
+ const key=location.hash.slice(1);
+ const group=families.findIndex(f=>f.items.some(it=>it.key===key));
+ if (group>=0) {
+  selected=group;
+  families[group].choice=families[group].items.findIndex(it=>it.key===key);
+ }
+}
+let pixels,width,height,labels,slice,positionX,positionY,white,ctx;
+const cache=new Map();
+const unpack=t=>new Float32Array(Uint8Array.from(atob(t),v=>v.charCodeAt(0)).buffer);
+function model(key){
+ if(cache.has(key)) return cache.get(key);
+ const d={...data[key]};for(const k of ['xy','z','v'])d[k]=unpack(d[k]);
+ d.nxy=d.xy.length/2;cache.set(key,d);return d;
+}
+function bins(size){return 2*Math.round(6*size)+1}
+function addPhase(out,size,f,range){
+ for(let i=0;i<size;i++){let arg=tau*f*(i-(size-1)/2)*range/size;out[2*i]=Math.cos(arg);out[2*i+1]=Math.sin(arg)}
+}
+function project(){
+ // The horizontal kernel uses either kX, kY or kZ, the vertical kernel the other in-plane frequency.
+ const p=acq;const fixed=p.mode==='fixed',end=p.mode==='end';
+ const w=p.w,z=p.h;
+ labels=fixed?(p.rotate?['Z','T','']:['T','Z','']):[['X','Y','Z'],['X','Z','Y'],['Y','Z','X']][plane];
+ let W=labels[0]==='Z'?z:w,H=labels[1]==='Z'?z:w;
+ width=bins(W);height=bins(H);pixels=new Float64Array(width*height);
+ slice=p.mode==='volume'?Number($('depth').value)/10:0;
+ const a=new Float64Array(width*2),b=new Float64Array(height*2);
+ function wave(fx,fy,re,im){
+  addPhase(a,width,fx,W);addPhase(b,height,fy,H);
+  for(let j=0,k=0;j<height;j++){
+   const r=re*b[2*j]-im*b[2*j+1],u=im*b[2*j]+re*b[2*j+1];
+   for(let i=0;i<width;i++)pixels[k++]+=r*a[2*i]-u*a[2*i+1]
+  }
+ }
+ if(!fixed && plane===0){
+  const q=new Float64Array(2*p.nz);
+  for(let t=0;t<p.nz;t++){let d=tau*p.z[t]*slice;q[t*2]=Math.cos(d);q[2*t+1]=Math.sin(d)}
+  for(let m=0;m<p.nxy;m++){
+   let re=0,im=0;
+   for(let t=0;t<p.nz;t++){
+    const i=2*(m*p.nz+t);
+    re+=p.v[i]*q[t*2]-p.v[i+1]*q[t*2+1];
+    im+=p.v[i+1]*q[t*2]+p.v[i]*q[t*2+1]
+   }
+   wave(p.xy[2*m],p.xy[2*m+1],re,im)
+  }
+ }else{
+  // Accumulate in x and kZ first, avoiding one raster operation per 3D sample.
+  let temp=new Float64Array(2*p.nz*width);
+  for(let m=0;m<p.nxy;m++){
+   let h=p.xy[2*m+(plane===2?1:0)],d=tau*p.xy[2*m+(plane===2?0:1)]*slice;
+   const C=Math.cos(d),S=Math.sin(d);
+   addPhase(a,width,h,w);
+   for(let t=0;t<p.nz;t++){
+    let i=2*(m*p.nz+t),r=p.v[i]*C-p.v[i+1]*S,u=p.v[i+1]*C+p.v[i]*S;
+    for(let x=0;x<width;x++){
+     let k=2*(t*width+x);
+     temp[k]+=r*a[2*x]-u*a[2*x+1];
+     temp[k+1]+=r*a[2*x+1]+u*a[2*x]
+    }
+   }
+  }
+  for(let t=0;t<p.nz;t++){
+   addPhase(b,height,p.z[t],z);
+   for(let y=0;y<height;y++)for(let x=0;x<width;x++){
+    let k=2*(t*width+x);
+    pixels[p.rotate?x*height+y:y*width+x]+=temp[k]*b[2*y]-temp[k+1]*b[2*y+1];
+   }
+  }
+ }
+ const max=Math.max(W,H);
+ positionX={range:W,portion:W/max};positionY={range:H,portion:H/max};
+ $('depthlabel').textContent=labels[2]+' position';
+ $('depthv').textContent=(slice>0?'+':'')+slice.toFixed(1)+' mm';
+ $('bar').style.width=($('picture').clientWidth/max)+'px';
+ $('axtype').textContent=labels[0]+' × '+labels[1]+'   /   '+(fixed||end?'projection':'slice');
+ $('grid').textContent=p.mode==='volume'?p.angles+' views · '+p.nt+' × '+p.nz+' samples per view':fixed?p.nt+' × '+p.nz+' samples · fixed':p.angles+' views · '+p.nt+' samples per view';
+ $('time').textContent=p.minutes+' min · '+p.time.toFixed(2)+' s per shot';
+ $('rowlabel').textContent=labels[1]+' line position';
+ if(p.mode==='volume')$('screen').setAttribute('aria-label',labels.join(' ')+' slice at '+slice.toFixed(1)+' mm');
+ draw();
+}
+const bitmap=document.createElement('canvas'),bctx=bitmap.getContext('2d');
+const gradient=['050a0d','233035','566669','889997','bccac5','ededde','fffdf6'].map(h=>[0,2,4].map(k=>parseInt(h.slice(k,k+2),16)));
+const lookup=Array.from({length:256},(_,i)=>{
+ const s=i*(gradient.length-1)/255,l=Math.min(gradient.length-2,Math.floor(s)),r=s-l;
+ return gradient[l].map((v,c)=>Math.round(v*(1-r)+gradient[l+1][c]*r))
+});
+function makeCanvas(el){
+ const dpr=Math.min(window.devicePixelRatio||1,2),w=el.clientWidth,h=el.clientHeight;
+ el.width=Math.round(w*dpr);el.height=Math.round(h*dpr);
+ const g=el.getContext('2d');g.scale(dpr,dpr);return [g,w,h];
+}
+function draw(){
+ const [g,w,h]=makeCanvas($('screen'));
+ $('bar').style.width=w/Math.max(positionY.range,positionX.range)+'px';
+ const sx=w*positionX.portion,sy=h*positionY.portion,dx=(w-sx)/2,dy=(h-sy)/2;
+ const iy=Math.min(height-1,Math.max(0,Math.round((height-1)/2+Number($('row').value)*height/(10*positionY.range))));
+ const mm=(iy-(height-1)/2)*positionY.range/height;
+ $('rowv').textContent=(mm>0?'+':'')+mm.toFixed(2)+' mm';
+ bitmap.width=width;bitmap.height=height;
+ let img=bctx.createImageData(width,height);
+ for(let y=0;y<height;y++)for(let x=0;x<width;x++){
+  const k=4*((height-1-y)*width+x);
+  const c=lookup[Math.max(0,Math.min(255,Math.round(255*pixels[y*width+x]/white)))];
+  img.data[k]=c[0];img.data[k+1]=c[1];img.data[k+2]=c[2];img.data[k+3]=255;
+ }
+ bctx.putImageData(img,0,0);g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';
+ g.drawImage(bitmap,dx,dy,sx,sy);
+ if($('show').checked){
+  const y=dy+sy*(1-(iy+.5)/height);
+  g.lineWidth=1.2;g.strokeStyle='#4fe4c6';g.setLineDash([5,6]);
+  g.beginPath();g.moveTo(dx+5,y);g.lineTo(dx+sx-5,y);g.stroke();g.setLineDash([]);
+  for(const x of [dx+6,dx+sx-6]){
+   g.beginPath();g.arc(x,y,3,0,tau);g.fillStyle='#4fe4c6';g.fill()
+  }
+ }
+ const trace=Array.from(pixels.slice(iy*width,(iy+1)*width),v=>v/acq.sd);
+ const [c,W,H]=makeCanvas($('curve'));
+ const ink=getComputedStyle(document.body),muted=ink.getPropertyValue('--muted'),fg=ink.getPropertyValue('--accent');
+ const x0=33,x1=W-16,y0=11,y1=H-24;
+ const max=Math.max(6,Math.ceil(1.05*Math.max(...trace))),min=Math.min(-3,Math.floor(1.1*Math.min(...trace)));
+ const X=d=>x0+(d/positionX.range+.5)*(x1-x0),Y=v=>y1-(v-min)/(max-min)*(y1-y0);
+ c.font='12px Arial,sans-serif';c.fillStyle=muted;c.textBaseline='middle';
+ c.textAlign='right';
+ for(const i of [max,Math.round(max/2),0,min]){
+  c.beginPath();c.moveTo(x0,Y(i));c.lineTo(x1,Y(i));c.lineWidth=i===0?1.2:1;
+  c.strokeStyle=i===0?muted:ink.getPropertyValue('--rule');c.stroke();
+  if(i===min&&Y(min)-Y(0)<13)continue;
+  c.fillText(String(i).replace('-','−'),x0-7,Y(i))
+ }
+ c.textAlign='center';for(let j=-4;j<=4;j+=2)c.fillText(j===4?'4 mm':String(j).replace('-','−'),X(j),H-8);
+ c.beginPath();trace.forEach((v,i)=>c.lineTo(X(((i+.5)/width-.5)*positionX.range),Y(v)));
+ c.strokeStyle=fg;c.lineWidth=2.15;c.lineJoin='round';c.stroke();
+ $('curve').setAttribute('aria-label','Profile at '+mm.toFixed(2)+' millimetres. Peak '+Math.max(...trace).toFixed(1)+' times nominal noise.');
+}
+function buttons(el,list,index,fn){
+ el.replaceChildren();
+ list.forEach((n,i)=>{
+  const b=document.createElement('button');b.textContent=n;
+  b.setAttribute('aria-pressed',String(i===index));
+  b.addEventListener('click',()=>{fn(i);for(let j=0;j<el.children.length;j++)el.children[j].setAttribute('aria-pressed',String(j===i))});
+  el.appendChild(b)
+ })
+}
+function stop(){if(stepper)clearInterval(stepper);stepper=0;$('sweep').textContent='Sweep slices'}
+function changePlane(i,z=0,row=0){
+ stop();plane=i;
+ const dep=plane?50:69;
+ $('depth').min=-dep;$('depth').max=dep;$('depth').value=Math.round(10*z);
+ const r=plane?69:50;
+ $('row').min=-r;$('row').max=r;$('row').value=Math.round(10*row);
+ project()
+}
+function choose(i,preserve=false){
+ stop();const family=families[selected],item=family.items[i];
+ member=i;const old=acq;acq=model(item.key);
+ const volume=acq.mode==='volume';
+ white=family.white || (volume ? .011 : acq.mode === "fixed" ? .087 : .081);
+ $('depthbox').hidden=!volume;
+ $('reading').textContent=item.note;
+ const keep=preserve && old && old.mode===acq.mode;
+ const now=keep?plane:0;
+ buttons($('planes'),['XY','XZ','YZ'],now,j=>changePlane(j));
+ changePlane(now,keep?Number($('depth').value)/10:family.depth||0,keep?Number($('row').value)/10:family.row||0);
+}
+function experiment(){
+ const f=families[selected];
+ $('title').textContent=f.title;$('intro').textContent=f.body;
+ member=f.choice||0;
+ buttons($('tabs'),f.items.map(i=>i.label),member,i=>choose(i,true));
+ choose(member);
+}
+families.forEach((f,i)=>$('family').add(new Option(f.label,i)));
+$('family').addEventListener('change',()=>{selected=Number($('family').value);experiment()});
+$('depth').addEventListener('input',()=>{stop();project()});
+$('row').addEventListener('input',()=>{$('show').checked=true;draw()});
+$('show').addEventListener('change',draw);
+$('centre').addEventListener('click',()=>changePlane(plane));
+$('screen').addEventListener('click',e=>{
+ const bounds=$('screen').getBoundingClientRect();
+ const t=.5-(e.clientY-bounds.top)/bounds.height;
+ $('row').value=Math.round(10*positionY.range*t/positionY.portion);
+ $('show').checked=true;draw();
+});
+$('sweep').addEventListener('click',()=>{
+ if(stepper){stop();return}
+ $('sweep').textContent='Pause sweep';
+ stepper=setInterval(()=>{
+  const el=$('depth'),n=+el.value;
+  if(n>=+el.max)stepSign=-1;
+  if(n<=+el.min)stepSign=1;
+  el.value=n+stepSign*2;project()
+ },80)
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+new ResizeObserver(()=>{if(pixels)draw()}).observe($('picture'));
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>draw());
+$('family').value=String(selected);
+if(run){
+ $('modelStatus').textContent=run.label;
+ $('top').hidden=true;$('tabs').hidden=true;
+ $('archiveNote').textContent='The capture was replayed from its recorded samples. The image here uses the saved complex values. Independent measurement of the field and the physical sample is required. No test score can establish an arbitrary feature size.';
+ $('splitNote').hidden=true;
+}
+experiment();
+</script>
+</body></html>

@@ -1,0 +1,494 @@
+{
+  "tool": "Backplane kicad_sim (KiCad Simulator) with TI OPA356",
+  "source": "https://www.ti.com/lit/zip/sbom848",
+  "hashes": {
+    "boards/console/console.kicad_sch": "cc530e5fefb311e77f9e5e90d7ab69932a2b97a06a003504a62b8e71807860ed",
+    "boards/console/console.kicad_pcb": "fdd54c592fb707882b2e89cbeace0b805ad7895475019e6992398b07d4ba9633",
+    "boards/console/sim/models/OPA356.lib": "64dc00ed1703749f98866a6154cc7569da337d1780942df39a9a0f7dc39789f3",
+    "extra/engineering/results/electric.json": "929fdd7e89fa82f34ec6a8892824aad9b821be1652c32b02d5fe015fe6d5ac9e",
+    "extra/engineering/results/grade.json": "debf3f50bb7062929701312fd9e8d78aba9147af4f6e37fe6ca93383155120c4",
+    "extra/engineering/results/receiver-layout.json": "766fd96a81e942c5ed66053adc6fb7e03c8a1a2bcc54795767ff7c57c4b13ade"
+  },
+  "excluded": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "F1",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "J1",
+    "J2",
+    "J3",
+    "J4",
+    "J5",
+    "J6",
+    "J7",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "SW1",
+    "SW2",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4",
+    "TP5",
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "U5",
+    "U9",
+    "U10",
+    "Y1"
+  ],
+  "scope": "Only small-signal reception with ideal supplies, estimated coil loss and layout effects. No transmission, compression, switch transients, environmental fields, driver or assembled unit. Electrical-rule heuristics report some open nodes. The testbench provides the rails, opens unused jumpers, omits digital circuitry and uses 1e11 ohm shunts. These assumptions carry over from receiver-layout.json.",
+  "reference": {
+    "edge_mm": 10,
+    "br_T": 1.24,
+    "target_Hz": 1536509,
+    "method": "Replace every Rjump directive in ops.extracted of receiver-layout.json with the listed directives. Set all measurement x values to target_Hz. No board edits.",
+    "directives": [
+      "Rjump3 /CSEL2 0 0.02",
+      "Rjump4 /CSEL3 0 0.02"
+    ],
+    "measures": {
+      "at_coil": {
+        "db": 24.6515,
+        "deg": -93.3748
+      },
+      "at_junction": {
+        "db": 23.0092,
+        "deg": -101.266
+      },
+      "at_first_input": {
+        "db": 22.9513,
+        "deg": -99.48
+      },
+      "at_adc": {
+        "db": 92.7102,
+        "deg": -126.376
+      },
+      "peak": {
+        "db": 92.7516,
+        "at": 1532000
+      },
+      "passband": {
+        "low": 1486300,
+        "high": 1575850
+      }
+    },
+    "loss_dB": 0.0414,
+    "warnings": [
+      "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+      "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+      "node /BOOT floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+      "node /CSEL0 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+      "node /CSEL1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+    ]
+  },
+  "cases": [
+    {
+      "edge_mm": 9.9,
+      "br_T": 1.29,
+      "target_Hz": 1550989,
+      "method": "Replace every Rjump directive in ops.extracted of receiver-layout.json with the listed directives. Set all measurement x values to target_Hz. No board edits.",
+      "directives": [
+        "Rjump3 /CSEL2 0 0.02",
+        "Rjump4 /CSEL3 0 0.02"
+      ],
+      "measures": {
+        "at_coil": {
+          "db": 23.9965,
+          "deg": -110.836
+        },
+        "at_junction": {
+          "db": 22.3529,
+          "deg": -118.794
+        },
+        "at_first_input": {
+          "db": 22.2951,
+          "deg": -117.025
+        },
+        "at_adc": {
+          "db": 92.029,
+          "deg": -145.07
+        },
+        "peak": {
+          "db": 92.7516,
+          "at": 1532000
+        },
+        "passband": {
+          "low": 1486300,
+          "high": 1575850
+        }
+      },
+      "loss_dB": 0.7226,
+      "warnings": [
+        "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /BOOT floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL0 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+      ]
+    },
+    {
+      "edge_mm": 9.9,
+      "br_T": 1.305,
+      "target_Hz": 1569023,
+      "method": "Replace every Rjump directive in ops.extracted of receiver-layout.json with the listed directives. Set all measurement x values to target_Hz. No board edits.",
+      "directives": [
+        "Rjump1 /CSEL0 0 0.02",
+        "Rjump2 /CSEL1 0 0.02",
+        "Rjump4 /CSEL3 0 0.02"
+      ],
+      "measures": {
+        "at_coil": {
+          "db": 24.8075,
+          "deg": -92.1752
+        },
+        "at_junction": {
+          "db": 23.1622,
+          "deg": -100.219
+        },
+        "at_first_input": {
+          "db": 23.1044,
+          "deg": -98.4703
+        },
+        "at_adc": {
+          "db": 92.8064,
+          "deg": -127.931
+        },
+        "peak": {
+          "db": 92.8321,
+          "at": 1565580
+        },
+        "passband": {
+          "low": 1519460,
+          "high": 1609500
+        }
+      },
+      "loss_dB": 0.0257,
+      "warnings": [
+        "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /BOOT floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL0 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+      ]
+    },
+    {
+      "edge_mm": 9.9,
+      "br_T": 1.32,
+      "target_Hz": 1587058,
+      "method": "Replace every Rjump directive in ops.extracted of receiver-layout.json with the listed directives. Set all measurement x values to target_Hz. No board edits.",
+      "directives": [
+        "Rjump2 /CSEL1 0 0.02",
+        "Rjump4 /CSEL3 0 0.02"
+      ],
+      "measures": {
+        "at_coil": {
+          "db": 24.9151,
+          "deg": -86.797
+        },
+        "at_junction": {
+          "db": 23.2681,
+          "deg": -94.9255
+        },
+        "at_first_input": {
+          "db": 23.2104,
+          "deg": -93.1969
+        },
+        "at_adc": {
+          "db": 92.8793,
+          "deg": -124.059
+        },
+        "peak": {
+          "db": 92.8805,
+          "at": 1587730
+        },
+        "passband": {
+          "low": 1541540,
+          "high": 1631900
+        }
+      },
+      "loss_dB": 0.0012,
+      "warnings": [
+        "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /BOOT floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL0 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+      ]
+    },
+    {
+      "edge_mm": 10,
+      "br_T": 1.29,
+      "target_Hz": 1598465,
+      "method": "Replace every Rjump directive in ops.extracted of receiver-layout.json with the listed directives. Set all measurement x values to target_Hz. No board edits.",
+      "directives": [
+        "Rjump2 /CSEL1 0 0.02",
+        "Rjump4 /CSEL3 0 0.02"
+      ],
+      "measures": {
+        "at_coil": {
+          "db": 24.7014,
+          "deg": -101.106
+        },
+        "at_junction": {
+          "db": 23.0532,
+          "deg": -109.288
+        },
+        "at_first_input": {
+          "db": 22.9956,
+          "deg": -107.572
+        },
+        "at_adc": {
+          "db": 92.6431,
+          "deg": -139.312
+        },
+        "peak": {
+          "db": 92.8805,
+          "at": 1587730
+        },
+        "passband": {
+          "low": 1541540,
+          "high": 1631900
+        }
+      },
+      "loss_dB": 0.2374,
+      "warnings": [
+        "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /BOOT floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL0 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+      ]
+    },
+    {
+      "edge_mm": 10,
+      "br_T": 1.305,
+      "target_Hz": 1617052,
+      "method": "Replace every Rjump directive in ops.extracted of receiver-layout.json with the listed directives. Set all measurement x values to target_Hz. No board edits.",
+      "directives": [
+        "Rjump1 /CSEL0 0 0.02",
+        "Rjump4 /CSEL3 0 0.02"
+      ],
+      "measures": {
+        "at_coil": {
+          "db": 25.0152,
+          "deg": -91.0387
+        },
+        "at_junction": {
+          "db": 23.3653,
+          "deg": -99.3086
+        },
+        "at_first_input": {
+          "db": 23.3078,
+          "deg": -97.6121
+        },
+        "at_adc": {
+          "db": 92.9195,
+          "deg": -130.772
+        },
+        "peak": {
+          "db": 92.9338,
+          "at": 1614380
+        },
+        "passband": {
+          "low": 1567950,
+          "high": 1658720
+        }
+      },
+      "loss_dB": 0.0143,
+      "warnings": [
+        "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /BOOT floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL0 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+      ]
+    },
+    {
+      "edge_mm": 10,
+      "br_T": 1.32,
+      "target_Hz": 1635638,
+      "method": "Replace every Rjump directive in ops.extracted of receiver-layout.json with the listed directives. Set all measurement x values to target_Hz. No board edits.",
+      "directives": [
+        "Rjump4 /CSEL3 0 0.02"
+      ],
+      "measures": {
+        "at_coil": {
+          "db": 25.0901,
+          "deg": -83.6553
+        },
+        "at_junction": {
+          "db": 23.4383,
+          "deg": -92.0128
+        },
+        "at_first_input": {
+          "db": 23.381,
+          "deg": -90.3355
+        },
+        "at_adc": {
+          "db": 92.9559,
+          "deg": -124.899
+        },
+        "peak": {
+          "db": 92.9782,
+          "at": 1638960
+        },
+        "passband": {
+          "low": 1592200,
+          "high": 1683340
+        }
+      },
+      "loss_dB": 0.0223,
+      "warnings": [
+        "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /BOOT floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL0 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+      ]
+    },
+    {
+      "edge_mm": 10.1,
+      "br_T": 1.29,
+      "target_Hz": 1646900,
+      "method": "Replace every Rjump directive in ops.extracted of receiver-layout.json with the listed directives. Set all measurement x values to target_Hz. No board edits.",
+      "directives": [
+        "Rjump4 /CSEL3 0 0.02"
+      ],
+      "measures": {
+        "at_coil": {
+          "db": 25.0031,
+          "deg": -97.7549
+        },
+        "at_junction": {
+          "db": 23.3502,
+          "deg": -106.166
+        },
+        "at_first_input": {
+          "db": 23.2929,
+          "deg": -104.5
+        },
+        "at_adc": {
+          "db": 92.8451,
+          "deg": -139.908
+        },
+        "peak": {
+          "db": 92.9782,
+          "at": 1638960
+        },
+        "passband": {
+          "low": 1592200,
+          "high": 1683340
+        }
+      },
+      "loss_dB": 0.1331,
+      "warnings": [
+        "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /BOOT floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL0 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+      ]
+    },
+    {
+      "edge_mm": 10.1,
+      "br_T": 1.305,
+      "target_Hz": 1666050,
+      "method": "Replace every Rjump directive in ops.extracted of receiver-layout.json with the listed directives. Set all measurement x values to target_Hz. No board edits.",
+      "directives": [
+        "Rjump4 /CSEL3 0 0.02"
+      ],
+      "measures": {
+        "at_coil": {
+          "db": 23.8225,
+          "deg": -118.936
+        },
+        "at_junction": {
+          "db": 22.1677,
+          "deg": -127.437
+        },
+        "at_first_input": {
+          "db": 22.1104,
+          "deg": -125.79
+        },
+        "at_adc": {
+          "db": 91.6232,
+          "deg": -162.62
+        },
+        "peak": {
+          "db": 92.9782,
+          "at": 1638960
+        },
+        "passband": {
+          "low": 1592200,
+          "high": 1683340
+        }
+      },
+      "loss_dB": 1.355,
+      "warnings": [
+        "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /BOOT floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL0 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+      ]
+    },
+    {
+      "edge_mm": 10.1,
+      "br_T": 1.32,
+      "target_Hz": 1685200,
+      "method": "Replace every Rjump directive in ops.extracted of receiver-layout.json with the listed directives. Set all measurement x values to target_Hz. No board edits.",
+      "directives": [
+        "Rjump1 /CSEL0 0 0.02",
+        "Rjump2 /CSEL1 0 0.02",
+        "Rjump3 /CSEL2 0 0.02"
+      ],
+      "measures": {
+        "at_coil": {
+          "db": 24.9936,
+          "deg": -72.2769
+        },
+        "at_junction": {
+          "db": 23.3369,
+          "deg": -80.8683
+        },
+        "at_first_input": {
+          "db": 23.2797,
+          "deg": -79.2404
+        },
+        "at_adc": {
+          "db": 92.752,
+          "deg": -117.479
+        },
+        "peak": {
+          "db": 93.0718,
+          "at": 1698150
+        },
+        "passband": {
+          "low": 1650800,
+          "high": 1742850
+        }
+      },
+      "loss_dB": 0.3198,
+      "warnings": [
+        "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /BOOT floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL0 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+        "node /CSEL1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+      ]
+    }
+  ]
+}

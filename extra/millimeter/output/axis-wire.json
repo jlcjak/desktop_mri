@@ -1,0 +1,167 @@
+{
+  "origin": "simulation",
+  "method": "Independent check from the routed copper and laboratory-frame spins to signed positions.\nPhysical directions and step counts must still be measured on each build.\n",
+  "scope": "Ideal isolated spins, rectangular ideal rotations, actual plotted windings, no load or field imperfections. Synthetic carrier, 8-bit conversion, command parser, capture and replay. No unknown shape, physical PIO timing or real hardware.",
+  "results": [
+    {
+      "orientation": 1,
+      "frames": 2912,
+      "echoes": 24,
+      "ADC_bytes": 430510080,
+      "point_xyz_mm": [
+        1.37,
+        1.63,
+        -1.47
+      ],
+      "axes": "XYZ",
+      "ideal_position_mm": [
+        1.37,
+        1.63,
+        -1.47
+      ],
+      "measured_in_simulation_mm": [
+        1.3141790276749916,
+        1.619446136298658,
+        -1.4553234489069458
+      ],
+      "worst_axis_mm": 0.05582097232500849,
+      "inverted_motor_model_mm": [
+        -1.480094365257049,
+        1.4693513275563947,
+        -1.4553234136918514
+      ]
+    },
+    {
+      "orientation": -1,
+      "frames": 2912,
+      "echoes": 24,
+      "ADC_bytes": 430510080,
+      "point_xyz_mm": [
+        -1.26,
+        0.91,
+        1.65
+      ],
+      "axes": "XYZ",
+      "ideal_position_mm": [
+        -1.26,
+        0.91,
+        1.65
+      ],
+      "measured_in_simulation_mm": [
+        -1.213785969747057,
+        0.9164844534809814,
+        1.646091558911982
+      ],
+      "worst_axis_mm": 0.04621403025294302,
+      "inverted_motor_model_mm": [
+        1.108627311872236,
+        1.0412336532993922,
+        1.6460912237859726
+      ]
+    },
+    {
+      "orientation": -1,
+      "frames": 2912,
+      "echoes": 24,
+      "ADC_bytes": 430510080,
+      "point_xyz_mm": [
+        0.98,
+        -1.8,
+        -1.06
+      ],
+      "axes": "XYZ",
+      "ideal_position_mm": [
+        0.98,
+        -1.8,
+        -1.06
+      ],
+      "measured_in_simulation_mm": [
+        0.9811773498351705,
+        -1.7509514693271198,
+        -1.0469785784088184
+      ],
+      "worst_axis_mm": 0.049048530672880286,
+      "inverted_motor_model_mm": [
+        -0.7879672942606312,
+        -1.8459809046180597,
+        -1.0469787952925573
+      ]
+    },
+    {
+      "orientation": 1,
+      "frames": 2912,
+      "echoes": 24,
+      "ADC_bytes": 430510080,
+      "point_xyz_mm": [
+        -1.3,
+        -1.35,
+        1.61
+      ],
+      "axes": "XYZ",
+      "ideal_position_mm": [
+        -1.3,
+        -1.35,
+        1.61
+      ],
+      "measured_in_simulation_mm": [
+        -1.29919111782233,
+        -1.294506443993708,
+        1.6040722015029696
+      ],
+      "worst_axis_mm": 0.05549355600629213,
+      "inverted_motor_model_mm": [
+        1.4303846814330208,
+        -1.1478868256924157,
+        1.604072197284227
+      ]
+    },
+    {
+      "orientation": 0,
+      "frames": 416,
+      "echoes": 24,
+      "ADC_bytes": 61501440,
+      "point_xyz_mm": [
+        0.86,
+        1.41,
+        -1.77
+      ],
+      "axes": "T, unused, Z",
+      "ideal_position_mm": [
+        1.361841694486949,
+        0.0,
+        -1.77
+      ],
+      "measured_in_simulation_mm": [
+        1.3532301945723526,
+        0.0,
+        -1.750876422440895
+      ],
+      "worst_axis_mm": 0.019123577559104987,
+      "inverted_motor_model_mm": null
+    },
+    {
+      "orientation": 0,
+      "frames": 416,
+      "echoes": 24,
+      "ADC_bytes": 61501440,
+      "point_xyz_mm": [
+        -1.3,
+        -1.7,
+        1.2
+      ],
+      "axes": "T, unused, Z",
+      "ideal_position_mm": [
+        -1.6278235746003613,
+        0.0,
+        1.2
+      ],
+      "measured_in_simulation_mm": [
+        -1.573127992921427,
+        0.0,
+        1.2180479862364735
+      ],
+      "worst_axis_mm": 0.05469558167893429,
+      "inverted_motor_model_mm": null
+    }
+  ]
+}

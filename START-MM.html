@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desktop MRI · The 1 mm experiment</title>
+<style>
+:root{color-scheme:light;--bg:#f4f4ef;--ink:#172a2c;--soft:#445c5b;--green:#00695e;--line:#bdcac5;--rust:#8b3912}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 clamp(20px,4vw,70px);max-width:1450px;background:var(--bg);color:var(--ink);font:16px/1.53 system-ui,sans-serif}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:24px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:650}
+.brand{display:flex;align-items:center;gap:13px;font-size:18px}
+.brand svg{height:30px;width:30px}
+.status{color:var(--rust)}
+a{color:var(--green);font-weight:600;text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #d62;outline-offset:4px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(34px,4.35vw,64px);line-height:1.04;letter-spacing:-.05em;font-weight:610;max-width:14ch;margin:17px 0 22px}
+p{color:var(--soft);max-width:65ch}
+.hero{display:grid;grid-template-columns: minmax(0, .85fr) minmax(0,1.22fr);gap:clamp(25px,4vw,65px);align-items:center;margin:43px 0}
+.eyebrow{font-size:12px;letter-spacing:.14em;color:var(--green);font-weight:700;text-transform:uppercase}
+.links{display:flex;gap:22px;align-items:center;flex-wrap:wrap;margin:26px 0 0}
+.main{color:white;background:var(--green);display:inline-block;padding:12px 19px;border-radius:4px;text-decoration:none}
+.main:hover{background:#005146}
+figure{margin:0}img{display:block;width:100%;height:auto}
+figcaption{margin-top:7px;color:var(--soft);font-size:13px;line-height:1.4}
+hr{margin:0;border:0;border-top:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px;margin:29px 0 35px}
+.cols section{display:flex;flex-direction:column;align-items:flex-start}
+h2{font-size:22px;line-height:1.25;letter-spacing:-.024em;font-weight:630;margin:10px 0}
+.cols p{font-size:15px;flex-grow:1;margin:0 0 13px}
+aside{background:#f5e7db;border-left:3px solid #b65b2b;padding:15px 20px;line-height:1.55;font-size:15px;color:#693311}
+aside a{color:#693311}
+footer{padding:22px 0 35px;font-size:14px}footer nav{display:flex;flex-wrap:wrap;gap:10px 25px}
+@media (max-width:850px){.hero,.cols{grid-template-columns:1fr;gap:27px}.hero{margin:30px 0}h1{max-width:22ch}p{max-width:none}.cols{margin:24px 0}.cols p{margin-bottom:7px}footer nav{gap:9px 16px}.links{gap:17px}.brand{font-size:16px}}
+</style></head>
+<body>
+<header><span class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><g fill="none" stroke="#00695e" stroke-width="2.4"><circle cx="18" cy="18" r="15"/><path d="M5 18h6l3-7 5 15 3-10 2 2h7" stroke-linejoin="round"/></g></svg>Desktop MRI &nbsp; / &nbsp; mm-2</span><span class="status">Simulation only &nbsp; · &nbsp; Order on hold</span></header>
+<main>
+<section class="hero">
+<div><div class="eyebrow">36 mT &nbsp; / &nbsp; Design study</div>
+<h1>Can we see a<br>1&nbsp;mm channel?</h1>
+<p>Three oil columns sit 2 mm apart. A new pulse sequence makes the gaps visible in the model. The first experiment takes about 75 minutes with the motor disconnected.</p>
+<div class="links"><a class="main" href="extra/millimeter/VIEW.html#detail-z">Explore the scans →</a><a href="extra/millimeter/media/guide.pdf">Illustrated guide</a></div>
+</div>
+<figure><a href="extra/assembly-viewer.html"><img src="extra/media/machine.png" alt="The instrument on a plywood base with four magnet trays, copper solenoid and motorized specimen carrier"></a>
+<figcaption>Saved assembly render. Both two-layer board designs, the 16-turn solenoid and the motor carry over.</figcaption></figure>
+</section>
+<hr>
+<div class="cols">
+<section><div class="eyebrow">01 &nbsp; / &nbsp; 1 h 15 min</div><h2>Hide a pattern</h2><p>Sixteen tubes sit in a square. Read the filled sites from the simulated projection, then compare with the answer.</p><a href="extra/millimeter/VIEW.html#pattern-detail">Try the hidden array →</a></section>
+<section><div class="eyebrow">02 &nbsp; / &nbsp; 7 h 35 min</div><h2>See the depth change</h2><p>One tube sits 3 mm closer to the cap. The model gives 0.94 mm across the bore and 1.82 mm through the slice.</p><div class="row"><a href="extra/millimeter/media/slices.mp4">Watch 15 seconds</a><a href="extra/millimeter/VIEW.html#slices-step">Move the slice →</a></div></section>
+<section><div class="eyebrow">03 &nbsp; / &nbsp; 15 h 50 min</div><h2>Find the limit</h2><p>Compare a 1 mm sphere with a longer channel. The sphere contains much less liquid, so noise matters more.</p><a href="extra/millimeter/VIEW.html#deep-local-three">Inspect the fine volume →</a></section>
+</div>
+<aside><strong>Do not order yet.</strong> The machine has no measured images. Verify the <a href=".backplane/review.md">manufacturing holds</a>, restraint, electrical loads and RF protection. Only secured inanimate samples under qualified supervision. Never leave a running prototype unattended.</aside>
+</main>
+<footer><nav><a href="extra/millimeter/README.md">New version</a><a href="extra/millimeter/BENCH.md">Bench protocol</a><a href="extra/millimeter/media/alignment.pdf">1:1 template</a><a href="extra/millimeter/VALIDATION.md">Validation</a><a href="START-HERE.html">Shared hardware</a></nav><span>21 December 2026</span></footer>
+</body></html>

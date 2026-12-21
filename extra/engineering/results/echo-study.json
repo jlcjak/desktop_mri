@@ -1,0 +1,1127 @@
+{
+  "variations": {
+    "index": 97,
+    "count": 300,
+    "seed": 4450,
+    "span_Hz": 6371.591264786748,
+    "q_Hz": [
+      3733.0640414452614,
+      6362.761429324106,
+      9808.062212306235
+    ]
+  },
+  "frequency_Hz": [
+    1536508.7128498915,
+    1539558.9901804992
+  ],
+  "interpolation": {
+    "0": [
+      0.45545473881065845,
+      4.296796367852039,
+      7.482116819825933,
+      0.0006101413478444206
+    ],
+    "1": [
+      4.339494901010767,
+      4.296796367852039,
+      7.482116819825933,
+      0.0006101413478444206
+    ]
+  },
+  "cases": {
+    "profile": {
+      "nominal": {
+        "name": "water",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 24467,
+        "equiv_ml": 1.0047037128749996,
+        "envelope_ml": 1.0047037128749998,
+        "g": {
+          "angles": 1,
+          "radial": 7,
+          "axial": 1,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1250,
+        "pairs": 6,
+        "tr": 1.2,
+        "width": 41,
+        "span": 160,
+        "rough": false,
+        "noise_seed": 626,
+        "centre_Hz": 1536508.7128498915,
+        "linewidth_span_Hz": [
+          23.623892523813993,
+          23.623892523813993
+        ],
+        "B1": [
+          0.8857022270933267,
+          1.0237198799797416
+        ],
+        "adc_mV_ml": 26.525901712972047,
+        "sigma_mV_one_axis": 0.6289442219293883,
+        "peak_mV": 9.689167651848985,
+        "central_SNR_median": 15.405448232159433,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 1.68
+      },
+      "median_pack": {
+        "name": "water",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 24467,
+        "equiv_ml": 1.0047037128749996,
+        "envelope_ml": 1.0047037128749998,
+        "g": {
+          "angles": 1,
+          "radial": 7,
+          "axial": 1,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1250,
+        "pairs": 6,
+        "tr": 1.2,
+        "width": 41,
+        "span": 160,
+        "rough": true,
+        "noise_seed": 626,
+        "centre_Hz": 1539558.9901804992,
+        "linewidth_span_Hz": [
+          4545.326000772649,
+          4545.326000772649
+        ],
+        "B1": [
+          0.8810594938168811,
+          1.0256916880883058
+        ],
+        "adc_mV_ml": 26.623335652704466,
+        "sigma_mV_one_axis": 0.6289625869037418,
+        "peak_mV": 8.611006432424704,
+        "central_SNR_median": 13.690808661314788,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 1.68
+      },
+      "correlation_to_linear": {
+        "linear": 1.0,
+        "nominal": 0.9998275793623649,
+        "pack": 0.9975576169423596,
+        "sampled": 0.9969109377327874
+      }
+    },
+    "tube": {
+      "nominal": {
+        "name": "tube",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 36141,
+        "equiv_ml": 1.4840804711249995,
+        "envelope_ml": 1.4840804711249997,
+        "g": {
+          "angles": 1,
+          "radial": 9,
+          "axial": 9,
+          "fov": 20,
+          "fovz": 40,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 4,
+        "tr": 1.2,
+        "width": 41,
+        "span": 170,
+        "rough": false,
+        "noise_seed": 626,
+        "centre_Hz": 1536508.7128498915,
+        "linewidth_span_Hz": [
+          311.98824400804006,
+          311.98824400804006
+        ],
+        "B1": [
+          0.5598796476743794,
+          1.0237198799797416
+        ],
+        "adc_mV_ml": 26.525901712972047,
+        "sigma_mV_one_axis": 0.7472970912153116,
+        "peak_mV": 11.59411759616593,
+        "central_SNR_median": 15.514736685660973,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 12.96
+      },
+      "median_pack": {
+        "name": "tube",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 36141,
+        "equiv_ml": 1.4840804711249995,
+        "envelope_ml": 1.4840804711249997,
+        "g": {
+          "angles": 1,
+          "radial": 9,
+          "axial": 9,
+          "fov": 20,
+          "fovz": 40,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 4,
+        "tr": 1.2,
+        "width": 41,
+        "span": 170,
+        "rough": true,
+        "noise_seed": 626,
+        "centre_Hz": 1539558.9901804992,
+        "linewidth_span_Hz": [
+          7483.467839233577,
+          7483.467839233577
+        ],
+        "B1": [
+          0.552917539078978,
+          1.02569168820618
+        ],
+        "adc_mV_ml": 26.623335652704466,
+        "sigma_mV_one_axis": 0.7473189120563914,
+        "peak_mV": 9.813749880673006,
+        "central_SNR_median": 13.131943702145298,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 12.96
+      },
+      "correlation_to_linear": {
+        "linear": 1.0,
+        "nominal": 0.9387618353978435,
+        "pack": 0.8909211637353048,
+        "sampled": 0.8523795153142681
+      }
+    },
+    "quick_water": {
+      "nominal": {
+        "name": "water",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 24467,
+        "equiv_ml": 1.0047037128749996,
+        "envelope_ml": 1.0047037128749998,
+        "g": {
+          "angles": 12,
+          "radial": 13,
+          "axial": 1,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1900,
+        "pairs": 2,
+        "tr": 0.6,
+        "width": 41,
+        "span": 50,
+        "rough": false,
+        "noise_seed": 626,
+        "centre_Hz": 1536508.7128498915,
+        "linewidth_span_Hz": [
+          23.61419696197845,
+          23.731677814153954
+        ],
+        "B1": [
+          0.8857022270933267,
+          1.02372256939132
+        ],
+        "adc_mV_ml": 26.525901712972047,
+        "sigma_mV_one_axis": 1.9487123977807215,
+        "peak_mV": 9.578749270691118,
+        "central_SNR_median": 2.775881835050872,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 6.239999999999999
+      },
+      "median_pack": {
+        "name": "water",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 24467,
+        "equiv_ml": 1.0047037128749996,
+        "envelope_ml": 1.0047037128749998,
+        "g": {
+          "angles": 12,
+          "radial": 13,
+          "axial": 1,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1900,
+        "pairs": 2,
+        "tr": 0.6,
+        "width": 41,
+        "span": 50,
+        "rough": true,
+        "noise_seed": 626,
+        "centre_Hz": 1539558.9901804992,
+        "linewidth_span_Hz": [
+          4513.407966597471,
+          4574.3141608822625
+        ],
+        "B1": [
+          0.8810460785767671,
+          1.0268611286418452
+        ],
+        "adc_mV_ml": 26.623335652704466,
+        "sigma_mV_one_axis": 1.9487692995725816,
+        "peak_mV": 8.925722680888528,
+        "central_SNR_median": 2.585639566596605,
+        "angular_error_deg_max": 0.5156659397144749,
+        "min_minutes": 6.239999999999999
+      },
+      "correlation_to_linear": {
+        "linear": 1.0,
+        "nominal": 0.9987319658506135,
+        "pack": 0.9926642500721908,
+        "sampled": 0.518376830496908
+      }
+    },
+    "quick_leaf": {
+      "nominal": {
+        "name": "leaf",
+        "T1_range_s": [
+          0.41504350286036795,
+          0.6249999999926055
+        ],
+        "T2_range_s": [
+          0.03100000000281698,
+          0.11098342748176458
+        ],
+        "pitch_mm": 0.345,
+        "spins": 16031,
+        "equiv_ml": 0.31813405779093545,
+        "envelope_ml": 0.6582909723749999,
+        "g": {
+          "angles": 12,
+          "radial": 13,
+          "axial": 1,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1900,
+        "pairs": 2,
+        "tr": 0.6,
+        "width": 41,
+        "span": 50,
+        "rough": false,
+        "noise_seed": 626,
+        "centre_Hz": 1536508.7128498915,
+        "linewidth_span_Hz": [
+          60.09783044876531,
+          66.68273263378069
+        ],
+        "B1": [
+          0.7737492040768604,
+          1.0484874936907738
+        ],
+        "adc_mV_ml": 26.525901712972047,
+        "sigma_mV_one_axis": 1.9487123977807215,
+        "peak_mV": 5.366560505785214,
+        "central_SNR_median": 2.6270700077618248,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 6.239999999999999
+      },
+      "median_pack": {
+        "name": "leaf",
+        "T1_range_s": [
+          0.41504350286036795,
+          0.6249999999926055
+        ],
+        "T2_range_s": [
+          0.03100000000281698,
+          0.11098342748176458
+        ],
+        "pitch_mm": 0.345,
+        "spins": 16031,
+        "equiv_ml": 0.31813405779093545,
+        "envelope_ml": 0.6582909723749999,
+        "g": {
+          "angles": 12,
+          "radial": 13,
+          "axial": 1,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1900,
+        "pairs": 2,
+        "tr": 0.6,
+        "width": 41,
+        "span": 50,
+        "rough": true,
+        "noise_seed": 626,
+        "centre_Hz": 1539558.9901804992,
+        "linewidth_span_Hz": [
+          5245.572745377896,
+          5279.041553835152
+        ],
+        "B1": [
+          0.7798885304864177,
+          1.0481597339608324
+        ],
+        "adc_mV_ml": 26.623335652704466,
+        "sigma_mV_one_axis": 1.9487692995725816,
+        "peak_mV": 5.1750337432574955,
+        "central_SNR_median": 2.5294420378482885,
+        "angular_error_deg_max": 0.5156659397144749,
+        "min_minutes": 6.239999999999999
+      },
+      "correlation_to_linear": {
+        "linear": 0.9999999999999998,
+        "nominal": 0.9992990885033863,
+        "pack": 0.9932073018902379,
+        "sampled": 0.615646909789333
+      }
+    },
+    "disk": {
+      "nominal": {
+        "name": "water",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 24467,
+        "equiv_ml": 1.0047037128749996,
+        "envelope_ml": 1.0047037128749998,
+        "g": {
+          "angles": 12,
+          "radial": 9,
+          "axial": 1,
+          "fov": 20,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 4,
+        "tr": 1.2,
+        "width": 41,
+        "span": 170,
+        "rough": false,
+        "noise_seed": 626,
+        "centre_Hz": 1536508.7128498915,
+        "linewidth_span_Hz": [
+          23.61419696197845,
+          23.731677814153954
+        ],
+        "B1": [
+          0.8857022270933267,
+          1.02372256939132
+        ],
+        "adc_mV_ml": 26.525901712972047,
+        "sigma_mV_one_axis": 0.7472970912153116,
+        "peak_mV": 10.367912991730718,
+        "central_SNR_median": 11.557944373512862,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 17.279999999999998
+      },
+      "median_pack": {
+        "name": "water",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 24467,
+        "equiv_ml": 1.0047037128749996,
+        "envelope_ml": 1.0047037128749998,
+        "g": {
+          "angles": 12,
+          "radial": 9,
+          "axial": 1,
+          "fov": 20,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 4,
+        "tr": 1.2,
+        "width": 41,
+        "span": 170,
+        "rough": true,
+        "noise_seed": 626,
+        "centre_Hz": 1539558.9901804992,
+        "linewidth_span_Hz": [
+          4513.407966597471,
+          4574.3141608822625
+        ],
+        "B1": [
+          0.8810460785767671,
+          1.0268611286418452
+        ],
+        "adc_mV_ml": 26.623335652704466,
+        "sigma_mV_one_axis": 0.7473189120563914,
+        "peak_mV": 9.233027575789983,
+        "central_SNR_median": 10.264121487600466,
+        "angular_error_deg_max": 0.5156659397144749,
+        "min_minutes": 17.279999999999998
+      },
+      "correlation_to_linear": {
+        "linear": 1.0,
+        "nominal": 0.998685897732454,
+        "pack": 0.9931462934663525,
+        "sampled": 0.9811137340273605
+      }
+    },
+    "cross": {
+      "nominal": {
+        "name": "leaf",
+        "T1_range_s": [
+          0.41504350286036795,
+          0.6249999999926055
+        ],
+        "T2_range_s": [
+          0.03100000000281698,
+          0.11098342748176458
+        ],
+        "pitch_mm": 0.345,
+        "spins": 16031,
+        "equiv_ml": 0.31813405779093545,
+        "envelope_ml": 0.6582909723749999,
+        "g": {
+          "angles": 12,
+          "radial": 9,
+          "axial": 1,
+          "fov": 20,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 5,
+        "tr": 0.75,
+        "width": 41,
+        "span": 170,
+        "rough": false,
+        "noise_seed": 626,
+        "centre_Hz": 1536508.7128498915,
+        "linewidth_span_Hz": [
+          60.09783044876531,
+          66.68273263378069
+        ],
+        "B1": [
+          0.7737492040768604,
+          1.0484874936907738
+        ],
+        "adc_mV_ml": 26.525901712972047,
+        "sigma_mV_one_axis": 0.6684028381381192,
+        "peak_mV": 5.619588016803217,
+        "central_SNR_median": 8.290246539834628,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 13.5
+      },
+      "median_pack": {
+        "name": "leaf",
+        "T1_range_s": [
+          0.41504350286036795,
+          0.6249999999926055
+        ],
+        "T2_range_s": [
+          0.03100000000281698,
+          0.11098342748176458
+        ],
+        "pitch_mm": 0.345,
+        "spins": 16031,
+        "equiv_ml": 0.31813405779093545,
+        "envelope_ml": 0.6582909723749999,
+        "g": {
+          "angles": 12,
+          "radial": 9,
+          "axial": 1,
+          "fov": 20,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 5,
+        "tr": 0.75,
+        "width": 41,
+        "span": 170,
+        "rough": true,
+        "noise_seed": 626,
+        "centre_Hz": 1539558.9901804992,
+        "linewidth_span_Hz": [
+          5245.572745377896,
+          5279.041553835152
+        ],
+        "B1": [
+          0.7798885304864177,
+          1.0481597339608324
+        ],
+        "adc_mV_ml": 26.623335652704466,
+        "sigma_mV_one_axis": 0.6684223552917113,
+        "peak_mV": 5.18023517245256,
+        "central_SNR_median": 7.6234595164356795,
+        "angular_error_deg_max": 0.5156659397144749,
+        "min_minutes": 13.5
+      },
+      "correlation_to_linear": {
+        "linear": 1.0,
+        "nominal": 0.9994326208802506,
+        "pack": 0.9935168198471932,
+        "sampled": 0.9751495842458241
+      }
+    },
+    "twin": {
+      "nominal": {
+        "name": "double",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 10860,
+        "equiv_ml": 0.4459509674999998,
+        "envelope_ml": 0.4459509674999999,
+        "g": {
+          "angles": 12,
+          "radial": 9,
+          "axial": 1,
+          "fov": 20,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 6,
+        "tr": 1.15,
+        "width": 41,
+        "span": 170,
+        "rough": false,
+        "noise_seed": 626,
+        "centre_Hz": 1536508.7128498915,
+        "linewidth_span_Hz": [
+          30.809491112595424,
+          33.80286661302671
+        ],
+        "B1": [
+          0.8528522806869778,
+          1.0349390668895155
+        ],
+        "adc_mV_ml": 26.525901712972047,
+        "sigma_mV_one_axis": 0.610165519914537,
+        "peak_mV": 4.2239852114560525,
+        "central_SNR_median": 6.062072457738036,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 24.839999999999996
+      },
+      "median_pack": {
+        "name": "double",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 10860,
+        "equiv_ml": 0.4459509674999998,
+        "envelope_ml": 0.4459509674999999,
+        "g": {
+          "angles": 12,
+          "radial": 9,
+          "axial": 1,
+          "fov": 20,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 6,
+        "tr": 1.15,
+        "width": 41,
+        "span": 170,
+        "rough": true,
+        "noise_seed": 626,
+        "centre_Hz": 1539558.9901804992,
+        "linewidth_span_Hz": [
+          4578.665865511866,
+          4834.414631436113
+        ],
+        "B1": [
+          0.8473064172359401,
+          1.0383052296902895
+        ],
+        "adc_mV_ml": 26.623335652704466,
+        "sigma_mV_one_axis": 0.6101833365566717,
+        "peak_mV": 3.817740016116598,
+        "central_SNR_median": 5.435641003985818,
+        "angular_error_deg_max": 0.5156659397144749,
+        "min_minutes": 24.839999999999996
+      },
+      "correlation_to_linear": {
+        "linear": 1.0,
+        "nominal": 0.9982703227266138,
+        "pack": 0.9858015656046046,
+        "sampled": 0.9457106319899589
+      }
+    },
+    "side": {
+      "nominal": {
+        "name": "leaf",
+        "T1_range_s": [
+          0.41504350286036795,
+          0.6249999999926055
+        ],
+        "T2_range_s": [
+          0.03100000000281698,
+          0.11098342748176458
+        ],
+        "pitch_mm": 0.345,
+        "spins": 16031,
+        "equiv_ml": 0.31813405779093545,
+        "envelope_ml": 0.6582909723749999,
+        "g": {
+          "angles": 1,
+          "radial": 11,
+          "axial": 11,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 6,
+        "tr": 0.75,
+        "width": 41,
+        "span": 170,
+        "rough": false,
+        "noise_seed": 626,
+        "centre_Hz": 1536508.7128498915,
+        "linewidth_span_Hz": [
+          63.25615622987971,
+          63.25615622987971
+        ],
+        "B1": [
+          0.7737492040768604,
+          1.048398128223497
+        ],
+        "adc_mV_ml": 26.525901712972047,
+        "sigma_mV_one_axis": 0.610165519914537,
+        "peak_mV": 5.583936907716802,
+        "central_SNR_median": 9.15151172176841,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 18.15
+      },
+      "median_pack": {
+        "name": "leaf",
+        "T1_range_s": [
+          0.41504350286036795,
+          0.6249999999926055
+        ],
+        "T2_range_s": [
+          0.03100000000281698,
+          0.11098342748176458
+        ],
+        "pitch_mm": 0.345,
+        "spins": 16031,
+        "equiv_ml": 0.31813405779093545,
+        "envelope_ml": 0.6582909723749999,
+        "g": {
+          "angles": 1,
+          "radial": 11,
+          "axial": 11,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 6,
+        "tr": 0.75,
+        "width": 41,
+        "span": 170,
+        "rough": true,
+        "noise_seed": 626,
+        "centre_Hz": 1539558.9901804992,
+        "linewidth_span_Hz": [
+          5249.86440692516,
+          5249.86440692516
+        ],
+        "B1": [
+          0.7798890570642246,
+          1.0476844847550528
+        ],
+        "adc_mV_ml": 26.623335652704466,
+        "sigma_mV_one_axis": 0.6101833365566717,
+        "peak_mV": 5.1464782245459455,
+        "central_SNR_median": 8.434314600572444,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 18.15
+      },
+      "correlation_to_linear": {
+        "linear": 1.0,
+        "nominal": 0.9983451779933924,
+        "pack": 0.9879258371363732,
+        "sampled": 0.9499002951020133
+      }
+    },
+    "volume": {
+      "nominal": {
+        "name": "leaf",
+        "T1_range_s": [
+          0.41504350286036795,
+          0.6249999999926055
+        ],
+        "T2_range_s": [
+          0.03100000000281698,
+          0.11098342748176458
+        ],
+        "pitch_mm": 0.345,
+        "spins": 16031,
+        "equiv_ml": 0.31813405779093545,
+        "envelope_ml": 0.6582909723749999,
+        "g": {
+          "angles": 10,
+          "radial": 7,
+          "axial": 7,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 6,
+        "tr": 0.75,
+        "width": 41,
+        "span": 170,
+        "rough": false,
+        "noise_seed": 626,
+        "centre_Hz": 1536508.7128498915,
+        "linewidth_span_Hz": [
+          60.09783044876531,
+          66.48659505671822
+        ],
+        "B1": [
+          0.7737492040768604,
+          1.0484835864441997
+        ],
+        "adc_mV_ml": 26.525901712972047,
+        "sigma_mV_one_axis": 0.610165519914537,
+        "peak_mV": 5.583936907716802,
+        "central_SNR_median": 9.045508155971232,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 73.5
+      },
+      "median_pack": {
+        "name": "leaf",
+        "T1_range_s": [
+          0.41504350286036795,
+          0.6249999999926055
+        ],
+        "T2_range_s": [
+          0.03100000000281698,
+          0.11098342748176458
+        ],
+        "pitch_mm": 0.345,
+        "spins": 16031,
+        "equiv_ml": 0.31813405779093545,
+        "envelope_ml": 0.6582909723749999,
+        "g": {
+          "angles": 10,
+          "radial": 7,
+          "axial": 7,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 6,
+        "tr": 0.75,
+        "width": 41,
+        "span": 170,
+        "rough": true,
+        "noise_seed": 626,
+        "centre_Hz": 1539558.9901804992,
+        "linewidth_span_Hz": [
+          5248.123329080176,
+          5277.73192164069
+        ],
+        "B1": [
+          0.7798884146139001,
+          1.0479975465906823
+        ],
+        "adc_mV_ml": 26.623335652704466,
+        "sigma_mV_one_axis": 0.6101833365566717,
+        "peak_mV": 5.1464782245459455,
+        "central_SNR_median": 8.31540116498133,
+        "angular_error_deg_max": 0.5156659397144749,
+        "min_minutes": 73.5
+      },
+      "correlation_to_linear": {
+        "linear": 1.0,
+        "nominal": 0.9988037801933517,
+        "pack": 0.9901582051785471,
+        "sampled": 0.9627953800372137
+      }
+    },
+    "control": {
+      "nominal": {
+        "name": "water",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 24467,
+        "equiv_ml": 1.0047037128749996,
+        "envelope_ml": 1.0047037128749998,
+        "g": {
+          "angles": 10,
+          "radial": 7,
+          "axial": 7,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 5,
+        "tr": 1.2,
+        "width": 41,
+        "span": 170,
+        "rough": false,
+        "noise_seed": 626,
+        "centre_Hz": 1536508.7128498915,
+        "linewidth_span_Hz": [
+          23.623892523813993,
+          23.665042837616056
+        ],
+        "B1": [
+          0.8857022270933267,
+          1.0237226782182927
+        ],
+        "adc_mV_ml": 26.525901712972047,
+        "sigma_mV_one_axis": 0.6684028381381192,
+        "peak_mV": 9.946988121345887,
+        "central_SNR_median": 12.811173367879599,
+        "angular_error_deg_max": 0.0,
+        "min_minutes": 98.0
+      },
+      "median_pack": {
+        "name": "water",
+        "T1_range_s": [
+          3.0,
+          3.0
+        ],
+        "T2_range_s": [
+          0.35,
+          0.35
+        ],
+        "pitch_mm": 0.345,
+        "spins": 24467,
+        "equiv_ml": 1.0047037128749996,
+        "envelope_ml": 1.0047037128749998,
+        "g": {
+          "angles": 10,
+          "radial": 7,
+          "axial": 7,
+          "fov": 24.0,
+          "fovz": 24.0,
+          "gt": -6.17,
+          "ga": 7.85,
+          "transverse_x": 0.36,
+          "axial_origin": 0.992,
+          "steps": 4075.77,
+          "direction": 1
+        },
+        "tau": 1550,
+        "pairs": 5,
+        "tr": 1.2,
+        "width": 41,
+        "span": 170,
+        "rough": true,
+        "noise_seed": 626,
+        "centre_Hz": 1539558.9901804992,
+        "linewidth_span_Hz": [
+          4536.549248071853,
+          4565.033604979282
+        ],
+        "B1": [
+          0.8810473808490861,
+          1.0268549350782985
+        ],
+        "adc_mV_ml": 26.623335652704466,
+        "sigma_mV_one_axis": 0.6684223552917113,
+        "peak_mV": 8.845026200883586,
+        "central_SNR_median": 11.360259913505756,
+        "angular_error_deg_max": 0.5156659397144749,
+        "min_minutes": 98.0
+      },
+      "correlation_to_linear": {
+        "linear": 1.0,
+        "nominal": 0.9976647960515557,
+        "pack": 0.9849450410579098,
+        "sampled": 0.9633371228360842
+      }
+    }
+  },
+  "long_tube_interpolation": {
+    "0": [
+      0.3621493454556912,
+      4.299283181220289,
+      2.8843745746930836,
+      0.0005276092345994552
+    ],
+    "1": [
+      4.290823556482792,
+      4.299283181220289,
+      2.8843745746930836,
+      0.0005276092345994552
+    ]
+  }
+}

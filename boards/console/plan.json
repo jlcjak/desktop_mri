@@ -1,0 +1,5672 @@
+{
+  "title": "Console   /   MRI pulse sequencer and transceiver",
+  "company": "Desktop MRI",
+  "rev": "A",
+  "paper": "A2",
+  "blocks": [
+    {
+      "title": "01    USB-C   /   device and protection",
+      "color": "green",
+      "parts": [
+        {
+          "ref": "J1",
+          "lib": "Connector:USB_C_Receptacle_USB2.0_16P",
+          "value": "USB-C",
+          "fp": "Probe:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+          "mpn": "TYPE-C-31-M-12",
+          "fields": {
+            "Manufacturer": "Korean Hroparts Elec",
+            "LCSC": "C165948"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "C1",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            34,
+            -16
+          ]
+        },
+        {
+          "ref": "R1",
+          "lib": "Device:R_Small",
+          "value": "5k1",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF5101T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23186"
+          },
+          "at": [
+            40,
+            -6
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R2",
+          "lib": "Device:R_Small",
+          "value": "5k1",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF5101T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23186"
+          },
+          "at": [
+            40,
+            0
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "D1",
+          "lib": "Power_Protection:USBLC6-2SC6",
+          "value": "USBLC6-2",
+          "fp": "Probe:SOT-23-6",
+          "mpn": "USBLC6-2SC6",
+          "fields": {
+            "Manufacturer": "TECH PUBLIC",
+            "LCSC": "C2827654"
+          },
+          "at": [
+            36,
+            12
+          ]
+        },
+        {
+          "ref": "R3",
+          "lib": "Device:R_Small",
+          "value": "27R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF270JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25190"
+          },
+          "at": [
+            58,
+            8
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R4",
+          "lib": "Device:R_Small",
+          "value": "27R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF270JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25190"
+          },
+          "at": [
+            58,
+            18
+          ],
+          "rot": 90
+        }
+      ],
+      "wires": [
+        [
+          "J1.SH",
+          "J1.A1"
+        ],
+        [
+          "J1.SH",
+          [
+            -12,
+            18
+          ]
+        ],
+        [
+          "J1.A4",
+          [
+            18,
+            -12
+          ],
+          [
+            18,
+            -18
+          ],
+          "C1.1"
+        ],
+        [
+          "J1.A5",
+          [
+            30,
+            -8
+          ],
+          [
+            30,
+            -6
+          ],
+          "R1.1"
+        ],
+        [
+          "J1.B5",
+          [
+            28,
+            -6
+          ],
+          [
+            28,
+            0
+          ],
+          "R2.1"
+        ],
+        [
+          "R1.2",
+          [
+            46,
+            -6
+          ],
+          [
+            46,
+            0
+          ],
+          "R2.2"
+        ],
+        [
+          "J1.A7",
+          "J1.B7"
+        ],
+        [
+          "J1.A6",
+          "J1.B6"
+        ],
+        [
+          "D1.6",
+          [
+            46,
+            12
+          ],
+          [
+            46,
+            8
+          ],
+          "R3.1"
+        ],
+        [
+          "D1.4",
+          [
+            46,
+            14
+          ],
+          [
+            46,
+            18
+          ],
+          "R4.1"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "J1.A1",
+          "net": "GND"
+        },
+        {
+          "pin": "C1.1",
+          "net": "VBUS"
+        },
+        {
+          "pin": "C1.2",
+          "net": "GND"
+        },
+        {
+          "at": [
+            46,
+            0
+          ],
+          "net": "GND"
+        },
+        {
+          "pin": "D1.2",
+          "net": "GND"
+        },
+        {
+          "pin": "D1.5",
+          "net": "VBUS"
+        }
+      ],
+      "labels": [
+        {
+          "at": [
+            30,
+            -6
+          ],
+          "net": "CC1",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            28,
+            0
+          ],
+          "net": "CC2",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "pin": "J1.B7",
+          "net": "DM",
+          "dir": "right"
+        },
+        {
+          "pin": "J1.B6",
+          "net": "DP",
+          "dir": "right"
+        },
+        {
+          "pin": "D1.1",
+          "net": "DM"
+        },
+        {
+          "pin": "D1.3",
+          "net": "DP"
+        },
+        {
+          "at": [
+            46,
+            8
+          ],
+          "net": "DM",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "pin": "R3.2",
+          "net": "USB_N"
+        },
+        {
+          "at": [
+            46,
+            18
+          ],
+          "net": "DP",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "pin": "R4.2",
+          "net": "USB_P"
+        }
+      ],
+      "nc": [
+        "J1.A8",
+        "J1.B8"
+      ],
+      "flags": [
+        [
+          -12,
+          18
+        ],
+        [
+          24,
+          -18
+        ]
+      ]
+    },
+    {
+      "title": "02    Logic and receive rails",
+      "color": "blue",
+      "parts": [
+        {
+          "ref": "U1",
+          "lib": "Regulator_Linear:TLV75533PDBV",
+          "value": "TLV75533",
+          "fp": "Probe:SOT-23-5",
+          "mpn": "TLV75533PDBVR",
+          "fields": {
+            "Manufacturer": "Texas Instruments",
+            "LCSC": "C404027"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "C2",
+          "lib": "Device:C_Small",
+          "value": "1u",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10A105KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C15849"
+          },
+          "at": [
+            -18,
+            0
+          ]
+        },
+        {
+          "ref": "C3",
+          "lib": "Device:C_Small",
+          "value": "4u7",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10A475KO8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C19666"
+          },
+          "at": [
+            16,
+            0
+          ]
+        },
+        {
+          "ref": "U2",
+          "lib": "Regulator_Linear:TLV75533PDBV",
+          "value": "TLV75533",
+          "fp": "Probe:SOT-23-5",
+          "mpn": "TLV75533PDBVR",
+          "fields": {
+            "Manufacturer": "Texas Instruments",
+            "LCSC": "C404027"
+          },
+          "at": [
+            0,
+            24
+          ]
+        },
+        {
+          "ref": "C4",
+          "lib": "Device:C_Small",
+          "value": "1u",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10A105KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C15849"
+          },
+          "at": [
+            -18,
+            24
+          ]
+        },
+        {
+          "ref": "C5",
+          "lib": "Device:C_Small",
+          "value": "4u7",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10A475KO8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C19666"
+          },
+          "at": [
+            16,
+            24
+          ]
+        },
+        {
+          "ref": "R5",
+          "lib": "Device:R_Small",
+          "value": "10k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1002T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25804"
+          },
+          "at": [
+            -10,
+            36
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "C2.1",
+          "U1.1"
+        ],
+        [
+          "C3.1",
+          "U1.5"
+        ],
+        [
+          "U1.3",
+          [
+            -9,
+            0
+          ],
+          [
+            -9,
+            -2
+          ]
+        ],
+        [
+          "C4.1",
+          "U2.1"
+        ],
+        [
+          "C5.1",
+          "U2.5"
+        ],
+        [
+          "U2.3",
+          [
+            -10,
+            24
+          ],
+          "R5.1"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "C2.1",
+          "net": "VBUS"
+        },
+        {
+          "pin": "C2.2",
+          "net": "GND"
+        },
+        {
+          "pin": "C3.1",
+          "net": "+3V3"
+        },
+        {
+          "pin": "C3.2",
+          "net": "GND"
+        },
+        {
+          "pin": "U1.2",
+          "net": "GND"
+        },
+        {
+          "pin": "C4.1",
+          "net": "VBUS"
+        },
+        {
+          "pin": "C4.2",
+          "net": "GND"
+        },
+        {
+          "pin": "C5.1",
+          "net": "+3V3A"
+        },
+        {
+          "pin": "C5.2",
+          "net": "GND"
+        },
+        {
+          "pin": "U2.2",
+          "net": "GND"
+        },
+        {
+          "pin": "R5.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "at": [
+            -10,
+            33
+          ],
+          "net": "RX_EN",
+          "dir": "left",
+          "stub": 2
+        }
+      ],
+      "nc": [
+        "U1.4",
+        "U2.4"
+      ],
+      "flags": []
+    },
+    {
+      "title": "03    RP2040   /   synchronous PIO",
+      "color": "blue",
+      "parts": [
+        {
+          "ref": "U3",
+          "lib": "MCU_RaspberryPi:RP2040",
+          "value": "RP2040",
+          "fp": "Probe:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
+          "mpn": "RP2040",
+          "fields": {
+            "Manufacturer": "Raspberry Pi",
+            "LCSC": "C2040"
+          },
+          "at": [
+            0,
+            0
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "U3.48",
+          [
+            -10,
+            -40
+          ]
+        ],
+        [
+          "U3.43",
+          [
+            -8,
+            -40
+          ]
+        ],
+        [
+          "U3.1",
+          [
+            -2,
+            -40
+          ]
+        ],
+        [
+          "U3.44",
+          [
+            2,
+            -40
+          ]
+        ],
+        [
+          "U3.45",
+          [
+            6,
+            -40
+          ]
+        ],
+        [
+          "U3.23",
+          [
+            10,
+            -40
+          ]
+        ],
+        [
+          [
+            -10,
+            -40
+          ],
+          [
+            2,
+            -40
+          ]
+        ],
+        [
+          [
+            6,
+            -40
+          ],
+          [
+            10,
+            -40
+          ]
+        ]
+      ],
+      "power": [
+        {
+          "at": [
+            -8,
+            -40
+          ],
+          "net": "+3V3"
+        },
+        {
+          "at": [
+            10,
+            -40
+          ],
+          "net": "+1V1"
+        },
+        {
+          "pin": "U3.57",
+          "net": "GND"
+        },
+        {
+          "pin": "U3.19",
+          "net": "GND",
+          "stub": 12
+        }
+      ],
+      "labels": [
+        {
+          "pin": "U3.2",
+          "net": "CLK_SRC"
+        },
+        {
+          "pin": "U3.3",
+          "net": "BIT0"
+        },
+        {
+          "pin": "U3.4",
+          "net": "BIT1"
+        },
+        {
+          "pin": "U3.5",
+          "net": "BIT2"
+        },
+        {
+          "pin": "U3.6",
+          "net": "BIT3"
+        },
+        {
+          "pin": "U3.7",
+          "net": "BIT4"
+        },
+        {
+          "pin": "U3.8",
+          "net": "BIT5"
+        },
+        {
+          "pin": "U3.9",
+          "net": "BIT6"
+        },
+        {
+          "pin": "U3.11",
+          "net": "BIT7"
+        },
+        {
+          "pin": "U3.12",
+          "net": "RF_BIT"
+        },
+        {
+          "pin": "U3.13",
+          "net": "RF_ARM"
+        },
+        {
+          "pin": "U3.14",
+          "net": "G_T"
+        },
+        {
+          "pin": "U3.15",
+          "net": "G_A"
+        },
+        {
+          "pin": "U3.16",
+          "net": "JACK_N"
+        },
+        {
+          "pin": "U3.17",
+          "net": "RX_EN"
+        },
+        {
+          "pin": "U3.20",
+          "net": "XIN"
+        },
+        {
+          "pin": "U3.21",
+          "net": "XOUT"
+        },
+        {
+          "pin": "U3.24",
+          "net": "SWCLK"
+        },
+        {
+          "pin": "U3.25",
+          "net": "SWDIO"
+        },
+        {
+          "pin": "U3.26",
+          "net": "RESET"
+        },
+        {
+          "pin": "U3.27",
+          "net": "M4"
+        },
+        {
+          "pin": "U3.28",
+          "net": "M3"
+        },
+        {
+          "pin": "U3.29",
+          "net": "M2"
+        },
+        {
+          "pin": "U3.30",
+          "net": "M1"
+        },
+        {
+          "pin": "U3.37",
+          "net": "LED"
+        },
+        {
+          "pin": "U3.38",
+          "net": "TUNE"
+        },
+        {
+          "pin": "U3.46",
+          "net": "USB_N"
+        },
+        {
+          "pin": "U3.47",
+          "net": "USB_P"
+        },
+        {
+          "pin": "U3.51",
+          "net": "IO3"
+        },
+        {
+          "pin": "U3.52",
+          "net": "SCK"
+        },
+        {
+          "pin": "U3.53",
+          "net": "IO0"
+        },
+        {
+          "pin": "U3.54",
+          "net": "IO2"
+        },
+        {
+          "pin": "U3.55",
+          "net": "IO1"
+        },
+        {
+          "pin": "U3.56",
+          "net": "CS"
+        }
+      ],
+      "nc": [
+        "U3.18",
+        "U3.31",
+        "U3.32",
+        "U3.34",
+        "U3.35",
+        "U3.36",
+        "U3.39",
+        "U3.40",
+        "U3.41"
+      ],
+      "flags": []
+    },
+    {
+      "title": "04    Supply bypass",
+      "color": "blue",
+      "parts": [
+        {
+          "ref": "C9",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "C10",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            9,
+            0
+          ]
+        },
+        {
+          "ref": "C11",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            18,
+            0
+          ]
+        },
+        {
+          "ref": "C12",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            27,
+            0
+          ]
+        },
+        {
+          "ref": "C17",
+          "lib": "Device:C_Small",
+          "value": "1u",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10A105KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C15849"
+          },
+          "at": [
+            36,
+            0
+          ]
+        },
+        {
+          "ref": "C13",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            0,
+            18
+          ]
+        },
+        {
+          "ref": "C14",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            9,
+            18
+          ]
+        },
+        {
+          "ref": "C15",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            18,
+            18
+          ]
+        },
+        {
+          "ref": "C16",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            27,
+            18
+          ]
+        },
+        {
+          "ref": "C18",
+          "lib": "Device:C_Small",
+          "value": "1u",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10A105KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C15849"
+          },
+          "at": [
+            0,
+            36
+          ]
+        },
+        {
+          "ref": "C19",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            9,
+            36
+          ]
+        },
+        {
+          "ref": "C20",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            18,
+            36
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "C9.1",
+          "C10.1"
+        ],
+        [
+          "C10.1",
+          "C11.1"
+        ],
+        [
+          "C11.1",
+          "C12.1"
+        ],
+        [
+          "C12.1",
+          "C17.1"
+        ],
+        [
+          "C9.2",
+          "C10.2"
+        ],
+        [
+          "C10.2",
+          "C11.2"
+        ],
+        [
+          "C11.2",
+          "C12.2"
+        ],
+        [
+          "C12.2",
+          "C17.2"
+        ],
+        [
+          "C13.1",
+          "C14.1"
+        ],
+        [
+          "C14.1",
+          "C15.1"
+        ],
+        [
+          "C15.1",
+          "C16.1"
+        ],
+        [
+          "C13.2",
+          "C14.2"
+        ],
+        [
+          "C14.2",
+          "C15.2"
+        ],
+        [
+          "C15.2",
+          "C16.2"
+        ],
+        [
+          "C18.1",
+          "C19.1"
+        ],
+        [
+          "C19.1",
+          "C20.1"
+        ],
+        [
+          "C18.2",
+          "C19.2"
+        ],
+        [
+          "C19.2",
+          "C20.2"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "C9.1",
+          "net": "+3V3"
+        },
+        {
+          "pin": "C9.2",
+          "net": "GND"
+        },
+        {
+          "pin": "C13.1",
+          "net": "+3V3"
+        },
+        {
+          "pin": "C13.2",
+          "net": "GND"
+        },
+        {
+          "pin": "C18.1",
+          "net": "+1V1"
+        },
+        {
+          "pin": "C18.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "05    QSPI flash and recovery",
+      "color": "blue",
+      "parts": [
+        {
+          "ref": "U4",
+          "lib": "Memory_Flash:W25Q16JVSS",
+          "value": "W25Q16JV",
+          "fp": "Probe:SOIC-8_5.3x5.3mm_P1.27mm",
+          "mpn": "W25Q16JVSSIQ",
+          "fields": {
+            "Manufacturer": "Winbond Elec",
+            "LCSC": "C131025"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "C6",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            14,
+            -8
+          ]
+        },
+        {
+          "ref": "R6",
+          "lib": "Device:R_Small",
+          "value": "10k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1002T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25804"
+          },
+          "at": [
+            -12,
+            26
+          ]
+        },
+        {
+          "ref": "SW1",
+          "lib": "Switch:SW_Push",
+          "value": "BOOT",
+          "fp": "Probe:SW_Push_1P1T_XKB_TS-1187A",
+          "mpn": "TS-1187A-B-A-B",
+          "fields": {
+            "Manufacturer": "XKB Connection",
+            "LCSC": "C318884"
+          },
+          "at": [
+            12,
+            30
+          ]
+        },
+        {
+          "ref": "R7",
+          "lib": "Device:R_Small",
+          "value": "1k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1001T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C21190"
+          },
+          "at": [
+            -4,
+            30
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R8",
+          "lib": "Device:R_Small",
+          "value": "10k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1002T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25804"
+          },
+          "at": [
+            -12,
+            40
+          ]
+        },
+        {
+          "ref": "SW2",
+          "lib": "Switch:SW_Push",
+          "value": "RESET",
+          "fp": "Probe:SW_Push_1P1T_XKB_TS-1187A",
+          "mpn": "TS-1187A-B-A-B",
+          "fields": {
+            "Manufacturer": "XKB Connection",
+            "LCSC": "C318884"
+          },
+          "at": [
+            12,
+            44
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "U4.8",
+          "C6.1"
+        ],
+        [
+          "R6.2",
+          [
+            -12,
+            30
+          ]
+        ],
+        [
+          [
+            -12,
+            30
+          ],
+          "R7.1"
+        ],
+        [
+          "R7.2",
+          "SW1.1"
+        ],
+        [
+          "R8.2",
+          [
+            -12,
+            44
+          ]
+        ],
+        [
+          [
+            -12,
+            44
+          ],
+          "SW2.1"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "U4.4",
+          "net": "GND"
+        },
+        {
+          "pin": "U4.8",
+          "net": "+3V3"
+        },
+        {
+          "pin": "C6.2",
+          "net": "GND"
+        },
+        {
+          "pin": "R6.1",
+          "net": "+3V3"
+        },
+        {
+          "pin": "SW1.2",
+          "net": "GND"
+        },
+        {
+          "pin": "R8.1",
+          "net": "+3V3"
+        },
+        {
+          "pin": "SW2.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "U4.1",
+          "net": "CS"
+        },
+        {
+          "pin": "U4.2",
+          "net": "IO1"
+        },
+        {
+          "pin": "U4.3",
+          "net": "IO2"
+        },
+        {
+          "pin": "U4.5",
+          "net": "IO0"
+        },
+        {
+          "pin": "U4.6",
+          "net": "SCK"
+        },
+        {
+          "pin": "U4.7",
+          "net": "IO3"
+        },
+        {
+          "at": [
+            -12,
+            30
+          ],
+          "net": "CS",
+          "dir": "left",
+          "stub": 2
+        },
+        {
+          "at": [
+            0,
+            30
+          ],
+          "net": "BOOT",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            -12,
+            44
+          ],
+          "net": "RESET",
+          "dir": "left",
+          "stub": 2
+        }
+      ],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "06    Crystal and debug",
+      "color": "blue",
+      "parts": [
+        {
+          "ref": "Y1",
+          "lib": "Device:Crystal_GND24",
+          "value": "12 MHz",
+          "fp": "Probe:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+          "mpn": "ABM8-272-T3",
+          "fields": {
+            "Manufacturer": "Abracon LLC",
+            "LCSC": "C20625731"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "C7",
+          "lib": "Device:C_Small",
+          "value": "15p",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10C150JB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1644"
+          },
+          "at": [
+            -10,
+            6
+          ]
+        },
+        {
+          "ref": "C8",
+          "lib": "Device:C_Small",
+          "value": "15p",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10C150JB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1644"
+          },
+          "at": [
+            10,
+            6
+          ]
+        },
+        {
+          "ref": "R9",
+          "lib": "Device:R_Small",
+          "value": "1k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1001T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C21190"
+          },
+          "at": [
+            20,
+            0
+          ],
+          "rot": 270
+        },
+        {
+          "ref": "TP1",
+          "lib": "Connector:TestPoint",
+          "value": "SWCLK",
+          "fp": "Probe:TestPoint_Pad_D1.5mm",
+          "mpn": "MECHANICAL",
+          "at": [
+            -12,
+            22
+          ]
+        },
+        {
+          "ref": "TP2",
+          "lib": "Connector:TestPoint",
+          "value": "SWDIO",
+          "fp": "Probe:TestPoint_Pad_D1.5mm",
+          "mpn": "MECHANICAL",
+          "at": [
+            2,
+            22
+          ]
+        },
+        {
+          "ref": "TP3",
+          "lib": "Connector:TestPoint",
+          "value": "GND",
+          "fp": "Probe:TestPoint_Pad_D1.5mm",
+          "mpn": "MECHANICAL",
+          "at": [
+            16,
+            22
+          ]
+        },
+        {
+          "ref": "TP4",
+          "lib": "Connector:TestPoint",
+          "value": "+3V3",
+          "fp": "Probe:TestPoint_Pad_D1.5mm",
+          "mpn": "MECHANICAL",
+          "at": [
+            30,
+            22
+          ]
+        },
+        {
+          "ref": "R10",
+          "lib": "Device:R_Small",
+          "value": "1k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1001T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C21190"
+          },
+          "at": [
+            -4,
+            38
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "D2",
+          "lib": "Device:LED_Small",
+          "value": "GREEN",
+          "fp": "Probe:LED_0603_1608Metric",
+          "mpn": "XL-1608UGC-04",
+          "fields": {
+            "Manufacturer": "XINGLIGHT",
+            "LCSC": "C965804"
+          },
+          "at": [
+            10,
+            38
+          ],
+          "rot": 180
+        }
+      ],
+      "wires": [
+        [
+          "C7.1",
+          [
+            -10,
+            0
+          ],
+          "Y1.1"
+        ],
+        [
+          "Y1.3",
+          [
+            10,
+            0
+          ],
+          "R9.2"
+        ],
+        [
+          "C8.1",
+          [
+            10,
+            0
+          ]
+        ],
+        [
+          "C7.2",
+          "C8.2"
+        ],
+        [
+          "Y1.2",
+          [
+            0,
+            8
+          ]
+        ],
+        [
+          "TP1.1",
+          [
+            -12,
+            28
+          ]
+        ],
+        [
+          "TP2.1",
+          [
+            2,
+            28
+          ]
+        ],
+        [
+          "TP3.1",
+          [
+            16,
+            28
+          ]
+        ],
+        [
+          "TP4.1",
+          [
+            30,
+            28
+          ]
+        ],
+        [
+          [
+            30,
+            28
+          ],
+          [
+            38,
+            28
+          ]
+        ],
+        [
+          "R10.2",
+          "D2.2"
+        ]
+      ],
+      "power": [
+        {
+          "at": [
+            0,
+            8
+          ],
+          "net": "GND"
+        },
+        {
+          "at": [
+            16,
+            28
+          ],
+          "net": "GND"
+        },
+        {
+          "at": [
+            38,
+            28
+          ],
+          "net": "+3V3"
+        },
+        {
+          "pin": "D2.1",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "at": [
+            -10,
+            0
+          ],
+          "net": "XIN",
+          "dir": "left",
+          "stub": 2
+        },
+        {
+          "at": [
+            5,
+            0
+          ],
+          "net": "XTAL",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "pin": "R9.1",
+          "net": "XOUT"
+        },
+        {
+          "at": [
+            -12,
+            28
+          ],
+          "net": "SWCLK",
+          "dir": "left",
+          "stub": 2
+        },
+        {
+          "at": [
+            2,
+            28
+          ],
+          "net": "SWDIO",
+          "dir": "left",
+          "stub": 2
+        },
+        {
+          "pin": "R10.1",
+          "net": "LED"
+        },
+        {
+          "at": [
+            0,
+            38
+          ],
+          "net": "GREEN",
+          "dir": "right",
+          "stub": 0
+        }
+      ],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "07    Jack   /   reverse protection",
+      "color": "orange",
+      "parts": [
+        {
+          "ref": "J2",
+          "lib": "Connector:Barrel_Jack_Switch",
+          "value": "5V 3A",
+          "fp": "Probe:BarrelJack_CUI_PJ-102AH_Horizontal",
+          "mpn": "PJ-102AH",
+          "fields": {
+            "Manufacturer": "Same Sky/CUl",
+            "LCSC": "C3096093"
+          },
+          "at": [
+            -32,
+            2
+          ]
+        },
+        {
+          "ref": "F1",
+          "lib": "Device:Polyfuse_Small",
+          "value": "2A",
+          "fp": "Probe:Fuse_1812_4532Metric",
+          "mpn": "BSMD1812-200-30V",
+          "fields": {
+            "Manufacturer": "BHFUSE",
+            "LCSC": "C960026"
+          },
+          "at": [
+            -12,
+            0
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "Q1",
+          "lib": "Transistor_FET:AO3401A",
+          "value": "AO3401A",
+          "fp": "Probe:SOT-23",
+          "mpn": "AO3401A",
+          "fields": {
+            "Manufacturer": "Alpha & Omega Semicon",
+            "LCSC": "C15127"
+          },
+          "at": [
+            4,
+            2
+          ],
+          "rot": 90,
+          "text": "above"
+        },
+        {
+          "ref": "C21",
+          "lib": "Device:C_Small",
+          "value": "47u",
+          "fp": "Probe:C_1206_3216Metric",
+          "mpn": "CL31A476MPHNNNE",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C96123"
+          },
+          "at": [
+            22,
+            2
+          ]
+        },
+        {
+          "ref": "C22",
+          "lib": "Device:C_Small",
+          "value": "47u",
+          "fp": "Probe:C_1206_3216Metric",
+          "mpn": "CL31A476MPHNNNE",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C96123"
+          },
+          "at": [
+            32,
+            2
+          ]
+        },
+        {
+          "ref": "R12",
+          "lib": "Device:R_Small",
+          "value": "10k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1002T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25804"
+          },
+          "at": [
+            42,
+            2
+          ]
+        },
+        {
+          "ref": "TP5",
+          "lib": "Connector:TestPoint",
+          "value": "+5V",
+          "fp": "Probe:TestPoint_Pad_D1.5mm",
+          "mpn": "MECHANICAL",
+          "at": [
+            50,
+            -4
+          ]
+        },
+        {
+          "ref": "Q2",
+          "lib": "Transistor_FET:AO3400A",
+          "value": "AO3400A",
+          "fp": "Probe:SOT-23",
+          "mpn": "AO3400A",
+          "fields": {
+            "Manufacturer": "Alpha & Omega Semicon",
+            "LCSC": "C20917"
+          },
+          "at": [
+            16,
+            26
+          ]
+        },
+        {
+          "ref": "R11",
+          "lib": "Device:R_Small",
+          "value": "10k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1002T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25804"
+          },
+          "at": [
+            18,
+            16
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "J2.2",
+          "J2.3"
+        ],
+        [
+          "J2.1",
+          "F1.1"
+        ],
+        [
+          "F1.2",
+          "Q1.3"
+        ],
+        [
+          "Q1.2",
+          "C21.1"
+        ],
+        [
+          "C21.1",
+          "C22.1"
+        ],
+        [
+          "C22.1",
+          "R12.1"
+        ],
+        [
+          "R12.1",
+          [
+            50,
+            0
+          ],
+          "TP5.1"
+        ],
+        [
+          "C21.2",
+          "C22.2"
+        ],
+        [
+          "C22.2",
+          "R12.2"
+        ],
+        [
+          "R11.2",
+          "Q2.3"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "J2.2",
+          "net": "GND"
+        },
+        {
+          "pin": "Q1.1",
+          "net": "GND"
+        },
+        {
+          "pin": "C21.1",
+          "net": "+5V"
+        },
+        {
+          "pin": "C22.2",
+          "net": "GND"
+        },
+        {
+          "pin": "Q2.2",
+          "net": "GND"
+        },
+        {
+          "pin": "Q2.1",
+          "net": "+5V"
+        },
+        {
+          "pin": "R11.1",
+          "net": "+3V3"
+        }
+      ],
+      "labels": [
+        {
+          "at": [
+            -22,
+            0
+          ],
+          "net": "DC",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            -9,
+            0
+          ],
+          "net": "FUSED",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            18,
+            20
+          ],
+          "net": "JACK_N",
+          "dir": "right",
+          "stub": 3
+        }
+      ],
+      "nc": [],
+      "flags": [
+        [
+          14,
+          0
+        ]
+      ]
+    },
+    {
+      "title": "08    Gradient drive   /   pulsed",
+      "color": "purple",
+      "parts": [
+        {
+          "ref": "R51",
+          "lib": "Device:R_Small",
+          "value": "2R2",
+          "fp": "Probe:R_2512_6332Metric",
+          "mpn": "25121WJ022JT4E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25480"
+          },
+          "at": [
+            14,
+            -26
+          ],
+          "text": "left"
+        },
+        {
+          "ref": "D5",
+          "lib": "Device:D_Schottky_Small",
+          "value": "SS34",
+          "fp": "Probe:D_SMA",
+          "mpn": "SS34",
+          "fields": {
+            "Manufacturer": "MDD(Microdiode Semiconductor)",
+            "LCSC": "C8678"
+          },
+          "at": [
+            2,
+            -26
+          ],
+          "rot": 270,
+          "text": "left"
+        },
+        {
+          "ref": "Q3",
+          "lib": "Transistor_FET:AO3400A",
+          "value": "AO3400A",
+          "fp": "Probe:SOT-23",
+          "mpn": "AO3400A",
+          "fields": {
+            "Manufacturer": "Alpha & Omega Semicon",
+            "LCSC": "C20917"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "R52",
+          "lib": "Device:R_Small",
+          "value": "100R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1000T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22775"
+          },
+          "at": [
+            -18,
+            0
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R53",
+          "lib": "Device:R_Small",
+          "value": "10k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1002T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25804"
+          },
+          "at": [
+            -10,
+            6
+          ]
+        },
+        {
+          "ref": "R54",
+          "lib": "Device:R_Small",
+          "value": "3R3",
+          "fp": "Probe:R_2512_6332Metric",
+          "mpn": "FRP2512F3R30TS",
+          "fields": {
+            "Manufacturer": "FOJAN",
+            "LCSC": "C7468316"
+          },
+          "at": [
+            70,
+            -26
+          ],
+          "text": "left"
+        },
+        {
+          "ref": "D6",
+          "lib": "Device:D_Schottky_Small",
+          "value": "SS34",
+          "fp": "Probe:D_SMA",
+          "mpn": "SS34",
+          "fields": {
+            "Manufacturer": "MDD(Microdiode Semiconductor)",
+            "LCSC": "C8678"
+          },
+          "at": [
+            58,
+            -26
+          ],
+          "rot": 270,
+          "text": "left"
+        },
+        {
+          "ref": "Q4",
+          "lib": "Transistor_FET:AO3400A",
+          "value": "AO3400A",
+          "fp": "Probe:SOT-23",
+          "mpn": "AO3400A",
+          "fields": {
+            "Manufacturer": "Alpha & Omega Semicon",
+            "LCSC": "C20917"
+          },
+          "at": [
+            56,
+            0
+          ]
+        },
+        {
+          "ref": "R55",
+          "lib": "Device:R_Small",
+          "value": "100R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1000T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22775"
+          },
+          "at": [
+            38,
+            0
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R56",
+          "lib": "Device:R_Small",
+          "value": "10k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1002T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25804"
+          },
+          "at": [
+            46,
+            6
+          ]
+        },
+        {
+          "ref": "C62",
+          "lib": "Device:C_Small",
+          "value": "47u",
+          "fp": "Probe:C_1206_3216Metric",
+          "mpn": "CL31A476MPHNNNE",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C96123"
+          },
+          "at": [
+            82,
+            -12
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "D5.1",
+          "R51.1"
+        ],
+        [
+          "R52.2",
+          "Q3.1"
+        ],
+        [
+          "R53.1",
+          [
+            -10,
+            0
+          ]
+        ],
+        [
+          "Q3.3",
+          "D5.2"
+        ],
+        [
+          "D6.1",
+          "R54.1"
+        ],
+        [
+          "R55.2",
+          "Q4.1"
+        ],
+        [
+          "R56.1",
+          [
+            46,
+            0
+          ]
+        ],
+        [
+          "Q4.3",
+          "D6.2"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "R51.1",
+          "net": "+5V"
+        },
+        {
+          "pin": "R53.2",
+          "net": "GND"
+        },
+        {
+          "pin": "Q3.2",
+          "net": "GND"
+        },
+        {
+          "pin": "R54.1",
+          "net": "+5V"
+        },
+        {
+          "pin": "R56.2",
+          "net": "GND"
+        },
+        {
+          "pin": "Q4.2",
+          "net": "GND"
+        },
+        {
+          "pin": "C62.1",
+          "net": "+5V"
+        },
+        {
+          "pin": "C62.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "R51.2",
+          "net": "T_SRC",
+          "dir": "right"
+        },
+        {
+          "pin": "R52.1",
+          "net": "G_T"
+        },
+        {
+          "at": [
+            -15,
+            0
+          ],
+          "net": "GATE_T",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            2,
+            -14
+          ],
+          "net": "T_RET",
+          "dir": "right",
+          "stub": 3
+        },
+        {
+          "pin": "R54.2",
+          "net": "A_SRC",
+          "dir": "right"
+        },
+        {
+          "pin": "R55.1",
+          "net": "G_A"
+        },
+        {
+          "at": [
+            41,
+            0
+          ],
+          "net": "GATE_A",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            58,
+            -14
+          ],
+          "net": "A_RET",
+          "dir": "right",
+          "stub": 3
+        }
+      ],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "09    Plates   /   straight cables",
+      "color": "purple",
+      "parts": [
+        {
+          "ref": "J3",
+          "lib": "Connector_Generic:Conn_01x04",
+          "value": "PLATE 1",
+          "fp": "Probe:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+          "mpn": "B4B-XH-A(LF)(SN)",
+          "fields": {
+            "Manufacturer": "JST",
+            "LCSC": "C144395"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "J4",
+          "lib": "Connector_Generic:Conn_01x04",
+          "value": "PLATE 2",
+          "fp": "Probe:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+          "mpn": "B4B-XH-A(LF)(SN)",
+          "fields": {
+            "Manufacturer": "JST",
+            "LCSC": "C144395"
+          },
+          "at": [
+            35,
+            0
+          ]
+        }
+      ],
+      "wires": [],
+      "power": [],
+      "labels": [
+        {
+          "pin": "J3.1",
+          "net": "T_SRC",
+          "stub": 3
+        },
+        {
+          "pin": "J3.2",
+          "net": "T_MID",
+          "stub": 13
+        },
+        {
+          "pin": "J3.3",
+          "net": "A_SRC",
+          "stub": 3
+        },
+        {
+          "pin": "J3.4",
+          "net": "A_MID",
+          "stub": 13
+        },
+        {
+          "pin": "J4.1",
+          "net": "T_MID",
+          "stub": 3
+        },
+        {
+          "pin": "J4.2",
+          "net": "T_RET",
+          "stub": 13
+        },
+        {
+          "pin": "J4.3",
+          "net": "A_RET",
+          "stub": 3
+        },
+        {
+          "pin": "J4.4",
+          "net": "A_MID",
+          "stub": 13
+        }
+      ],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "10    Rotary indexer   /   unipolar",
+      "color": "purple",
+      "parts": [
+        {
+          "ref": "U10",
+          "lib": "Transistor_Array:ULN2003A",
+          "value": "ULN2003A",
+          "fp": "Probe:SOIC-16_3.9x9.9mm_P1.27mm",
+          "mpn": "ULN2003ADR",
+          "fields": {
+            "Manufacturer": "Texas Instruments",
+            "LCSC": "C7512"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "J5",
+          "lib": "Connector_Generic:Conn_01x05",
+          "value": "INDEX",
+          "fp": "Probe:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical",
+          "mpn": "B5B-XH-A(LF)(SN)",
+          "fields": {
+            "Manufacturer": "JST",
+            "LCSC": "C157991"
+          },
+          "at": [
+            40,
+            0
+          ]
+        },
+        {
+          "ref": "C63",
+          "lib": "Device:C_Small",
+          "value": "10u",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CL21A106KAYNNNE",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C15850"
+          },
+          "at": [
+            6,
+            24
+          ]
+        },
+        {
+          "ref": "C64",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            15,
+            24
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "U10.16",
+          "J5.1"
+        ],
+        [
+          "U10.15",
+          "J5.2"
+        ],
+        [
+          "U10.14",
+          "J5.3"
+        ],
+        [
+          "U10.13",
+          "J5.4"
+        ],
+        [
+          "J5.5",
+          [
+            32,
+            4
+          ],
+          [
+            32,
+            12
+          ]
+        ],
+        [
+          "U10.5",
+          [
+            -12,
+            4
+          ],
+          [
+            -12,
+            12
+          ]
+        ],
+        [
+          "U10.6",
+          [
+            -12,
+            6
+          ]
+        ],
+        [
+          "U10.7",
+          [
+            -12,
+            8
+          ]
+        ],
+        [
+          [
+            -12,
+            12
+          ],
+          "U10.8"
+        ],
+        [
+          "C63.1",
+          "C64.1"
+        ],
+        [
+          "C63.2",
+          "C64.2"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "U10.9",
+          "net": "+5V"
+        },
+        {
+          "pin": "U10.8",
+          "net": "GND"
+        },
+        {
+          "pin": "C63.1",
+          "net": "+5V"
+        },
+        {
+          "pin": "C63.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "U10.1",
+          "net": "M1"
+        },
+        {
+          "at": [
+            18,
+            -4
+          ],
+          "net": "PH1",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "pin": "U10.2",
+          "net": "M2"
+        },
+        {
+          "at": [
+            18,
+            -2
+          ],
+          "net": "PH2",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "pin": "U10.3",
+          "net": "M3"
+        },
+        {
+          "at": [
+            18,
+            0
+          ],
+          "net": "PH3",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "pin": "U10.4",
+          "net": "M4"
+        },
+        {
+          "at": [
+            18,
+            2
+          ],
+          "net": "PH4",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            32,
+            12
+          ],
+          "net": "+5V",
+          "dir": "left",
+          "stub": 3
+        }
+      ],
+      "nc": [
+        "U10.10",
+        "U10.11",
+        "U10.12"
+      ],
+      "flags": []
+    },
+    {
+      "title": "11    Base mounting",
+      "color": "grey",
+      "parts": [
+        {
+          "ref": "H1",
+          "lib": "Mechanical:MountingHole_Pad",
+          "value": "M3",
+          "fp": "MountingHole:MountingHole_3.2mm_M3_Pad",
+          "mpn": "MECHANICAL",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "H2",
+          "lib": "Mechanical:MountingHole_Pad",
+          "value": "M3",
+          "fp": "MountingHole:MountingHole_3.2mm_M3_Pad",
+          "mpn": "MECHANICAL",
+          "at": [
+            13,
+            0
+          ]
+        },
+        {
+          "ref": "H3",
+          "lib": "Mechanical:MountingHole_Pad",
+          "value": "M3",
+          "fp": "MountingHole:MountingHole_3.2mm_M3_Pad",
+          "mpn": "MECHANICAL",
+          "at": [
+            26,
+            0
+          ]
+        },
+        {
+          "ref": "H4",
+          "lib": "Mechanical:MountingHole_Pad",
+          "value": "M3",
+          "fp": "MountingHole:MountingHole_3.2mm_M3_Pad",
+          "mpn": "MECHANICAL",
+          "at": [
+            39,
+            0
+          ]
+        }
+      ],
+      "wires": [],
+      "power": [
+        {
+          "pin": "H1.1",
+          "net": "GND"
+        },
+        {
+          "pin": "H2.1",
+          "net": "GND"
+        },
+        {
+          "pin": "H3.1",
+          "net": "GND"
+        },
+        {
+          "pin": "H4.1",
+          "net": "GND"
+        }
+      ],
+      "labels": [],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "12    RF gate and solenoid",
+      "color": "orange",
+      "parts": [
+        {
+          "ref": "U5",
+          "lib": "Probe:Conn_02x04_Counter_Clockwise",
+          "value": "UCC27614",
+          "fp": "Probe:SOIC-8_3.9x4.9mm_P1.27mm",
+          "mpn": "UCC27614DR",
+          "fields": {
+            "Manufacturer": "Texas Instruments",
+            "LCSC": "C5218775"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "R13",
+          "lib": "Device:R_Small",
+          "value": "47R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF470JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23182"
+          },
+          "at": [
+            -30,
+            -6
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R15",
+          "lib": "Device:R_Small",
+          "value": "100R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1000T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22775"
+          },
+          "at": [
+            -30,
+            4
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R14",
+          "lib": "Device:R_Small",
+          "value": "10k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1002T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25804"
+          },
+          "at": [
+            -12,
+            -12
+          ],
+          "rot": 180,
+          "text": "left"
+        },
+        {
+          "ref": "R16",
+          "lib": "Device:R_Small",
+          "value": "1k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1001T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C21190"
+          },
+          "at": [
+            -12,
+            10
+          ]
+        },
+        {
+          "ref": "R17",
+          "lib": "Device:R_Small",
+          "value": "2R2",
+          "fp": "Probe:R_2512_6332Metric",
+          "mpn": "25121WJ022JT4E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25480"
+          },
+          "at": [
+            28,
+            0
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "J6",
+          "lib": "Connector_Generic:Conn_01x02",
+          "value": "RF COIL",
+          "fp": "Probe:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal",
+          "mpn": "KF301-5.0-2P",
+          "fields": {
+            "Manufacturer": "Cixi Kefa Elec",
+            "LCSC": "C474881"
+          },
+          "at": [
+            48,
+            0
+          ]
+        },
+        {
+          "ref": "C23",
+          "lib": "Device:C_Small",
+          "value": "47u",
+          "fp": "Probe:C_1206_3216Metric",
+          "mpn": "CL31A476MPHNNNE",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C96123"
+          },
+          "at": [
+            18,
+            16
+          ]
+        },
+        {
+          "ref": "C24",
+          "lib": "Device:C_Small",
+          "value": "1u",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10A105KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C15849"
+          },
+          "at": [
+            27,
+            16
+          ]
+        },
+        {
+          "ref": "C25",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            36,
+            16
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "U5.1",
+          [
+            -6,
+            -2
+          ],
+          [
+            -6,
+            -18
+          ]
+        ],
+        [
+          "U5.8",
+          [
+            10,
+            -2
+          ],
+          [
+            10,
+            -18
+          ]
+        ],
+        [
+          "U5.4",
+          [
+            -8,
+            4
+          ],
+          [
+            -8,
+            18
+          ]
+        ],
+        [
+          "U5.5",
+          [
+            10,
+            4
+          ],
+          [
+            10,
+            18
+          ]
+        ],
+        [
+          "U5.2",
+          [
+            -10,
+            0
+          ],
+          [
+            -10,
+            -6
+          ],
+          "R13.2"
+        ],
+        [
+          "R14.1",
+          [
+            -12,
+            -6
+          ]
+        ],
+        [
+          "R14.2",
+          [
+            -12,
+            -18
+          ],
+          [
+            -22,
+            -18
+          ]
+        ],
+        [
+          "U5.3",
+          [
+            -10,
+            2
+          ],
+          [
+            -10,
+            4
+          ],
+          "R15.2"
+        ],
+        [
+          "R16.1",
+          [
+            -12,
+            4
+          ]
+        ],
+        [
+          "U5.7",
+          [
+            14,
+            0
+          ]
+        ],
+        [
+          "U5.6",
+          [
+            14,
+            2
+          ],
+          [
+            14,
+            0
+          ]
+        ],
+        [
+          [
+            14,
+            0
+          ],
+          "R17.1"
+        ],
+        [
+          "R17.2",
+          "J6.1"
+        ],
+        [
+          "C23.1",
+          "C24.1"
+        ],
+        [
+          "C24.1",
+          "C25.1"
+        ],
+        [
+          "C23.2",
+          "C24.2"
+        ],
+        [
+          "C24.2",
+          "C25.2"
+        ]
+      ],
+      "power": [
+        {
+          "at": [
+            -6,
+            -18
+          ],
+          "net": "+5V"
+        },
+        {
+          "at": [
+            10,
+            -18
+          ],
+          "net": "+5V"
+        },
+        {
+          "at": [
+            -8,
+            18
+          ],
+          "net": "GND"
+        },
+        {
+          "at": [
+            10,
+            18
+          ],
+          "net": "GND"
+        },
+        {
+          "at": [
+            -22,
+            -18
+          ],
+          "net": "GND"
+        },
+        {
+          "pin": "R16.2",
+          "net": "GND"
+        },
+        {
+          "pin": "C23.1",
+          "net": "+5V"
+        },
+        {
+          "pin": "C23.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "R13.1",
+          "net": "RF_BIT"
+        },
+        {
+          "at": [
+            -26,
+            -6
+          ],
+          "net": "TX_IN",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "pin": "R15.1",
+          "net": "RF_ARM"
+        },
+        {
+          "at": [
+            -26,
+            4
+          ],
+          "net": "TX_EN",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            16,
+            0
+          ],
+          "net": "DRIVE",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            33,
+            0
+          ],
+          "net": "SEND",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "pin": "J6.2",
+          "net": "TANK",
+          "stub": 4
+        }
+      ],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "13    Tank   /   link pairs 1-2 to 11-12",
+      "color": "orange",
+      "parts": [
+        {
+          "ref": "J7",
+          "lib": "Connector_Generic:Conn_02x06_Odd_Even",
+          "value": "TRIM",
+          "fp": "Probe:PinHeader_2x06_P2.54mm_Vertical",
+          "mpn": "PZ254V-12-12P",
+          "fields": {
+            "Manufacturer": "XFCN",
+            "LCSC": "C492423"
+          },
+          "at": [
+            4,
+            0
+          ]
+        },
+        {
+          "ref": "C26",
+          "lib": "Device:C_Small",
+          "value": "1n",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CC0805JRNPO0BN102",
+          "fields": {
+            "Manufacturer": "YAGEO",
+            "LCSC": "C326940"
+          },
+          "at": [
+            -42,
+            22
+          ]
+        },
+        {
+          "ref": "C27",
+          "lib": "Device:C_Small",
+          "value": "47p",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CC0805JRNPO0BN470",
+          "fields": {
+            "Manufacturer": "YAGEO",
+            "LCSC": "C113821"
+          },
+          "at": [
+            -31,
+            22
+          ]
+        },
+        {
+          "ref": "C28",
+          "lib": "Device:C_Small",
+          "value": "100p",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CC0805JRNPO0BN101",
+          "fields": {
+            "Manufacturer": "YAGEO",
+            "LCSC": "C107105"
+          },
+          "at": [
+            -20,
+            22
+          ]
+        },
+        {
+          "ref": "C29",
+          "lib": "Device:C_Small",
+          "value": "220p",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CC0805JRNPO0BN221",
+          "fields": {
+            "Manufacturer": "YAGEO",
+            "LCSC": "C113819"
+          },
+          "at": [
+            -9,
+            22
+          ]
+        },
+        {
+          "ref": "C30",
+          "lib": "Device:C_Small",
+          "value": "470p",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CC0805JRNPO0BN471",
+          "fields": {
+            "Manufacturer": "YAGEO",
+            "LCSC": "C513677"
+          },
+          "at": [
+            2,
+            22
+          ]
+        },
+        {
+          "ref": "C31",
+          "lib": "Device:C_Small",
+          "value": "1n",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CC0805JRNPO0BN102",
+          "fields": {
+            "Manufacturer": "YAGEO",
+            "LCSC": "C326940"
+          },
+          "at": [
+            13,
+            22
+          ]
+        },
+        {
+          "ref": "C32",
+          "lib": "Device:C_Small",
+          "value": "1n",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CC0805JRNPO0BN102",
+          "fields": {
+            "Manufacturer": "YAGEO",
+            "LCSC": "C326940"
+          },
+          "at": [
+            24,
+            22
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "J7.2",
+          [
+            14,
+            -4
+          ]
+        ],
+        [
+          "J7.4",
+          [
+            14,
+            -2
+          ]
+        ],
+        [
+          "J7.6",
+          [
+            14,
+            0
+          ]
+        ],
+        [
+          "J7.8",
+          [
+            14,
+            2
+          ]
+        ],
+        [
+          "J7.10",
+          [
+            14,
+            4
+          ]
+        ],
+        [
+          "J7.12",
+          [
+            14,
+            6
+          ]
+        ],
+        [
+          [
+            14,
+            -4
+          ],
+          [
+            14,
+            6
+          ]
+        ],
+        [
+          "C26.1",
+          "C27.1"
+        ],
+        [
+          "C27.2",
+          [
+            -31,
+            30
+          ]
+        ],
+        [
+          "C27.1",
+          "C28.1"
+        ],
+        [
+          "C28.2",
+          [
+            -20,
+            30
+          ]
+        ],
+        [
+          "C28.1",
+          "C29.1"
+        ],
+        [
+          "C29.2",
+          [
+            -9,
+            30
+          ]
+        ],
+        [
+          "C29.1",
+          "C30.1"
+        ],
+        [
+          "C30.2",
+          [
+            2,
+            30
+          ]
+        ],
+        [
+          "C30.1",
+          "C31.1"
+        ],
+        [
+          "C31.2",
+          [
+            13,
+            30
+          ]
+        ],
+        [
+          "C31.1",
+          "C32.1"
+        ],
+        [
+          "C32.2",
+          [
+            24,
+            30
+          ]
+        ]
+      ],
+      "power": [
+        {
+          "at": [
+            14,
+            6
+          ],
+          "net": "GND"
+        },
+        {
+          "pin": "C26.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "J7.1",
+          "net": "CSEL0",
+          "stub": 5
+        },
+        {
+          "pin": "J7.3",
+          "net": "CSEL1",
+          "stub": 5
+        },
+        {
+          "pin": "J7.5",
+          "net": "CSEL2",
+          "stub": 5
+        },
+        {
+          "pin": "J7.7",
+          "net": "CSEL3",
+          "stub": 5
+        },
+        {
+          "pin": "J7.9",
+          "net": "CSEL4",
+          "stub": 5
+        },
+        {
+          "pin": "J7.11",
+          "net": "CSEL5",
+          "stub": 5
+        },
+        {
+          "at": [
+            -31,
+            30
+          ],
+          "net": "CSEL0",
+          "dir": "left",
+          "stub": 1
+        },
+        {
+          "at": [
+            -20,
+            30
+          ],
+          "net": "CSEL1",
+          "dir": "left",
+          "stub": 1
+        },
+        {
+          "at": [
+            -9,
+            30
+          ],
+          "net": "CSEL2",
+          "dir": "left",
+          "stub": 1
+        },
+        {
+          "at": [
+            2,
+            30
+          ],
+          "net": "CSEL3",
+          "dir": "left",
+          "stub": 1
+        },
+        {
+          "at": [
+            13,
+            30
+          ],
+          "net": "CSEL4",
+          "dir": "left",
+          "stub": 1
+        },
+        {
+          "at": [
+            24,
+            30
+          ],
+          "net": "CSEL5",
+          "dir": "left",
+          "stub": 1
+        },
+        {
+          "at": [
+            -42,
+            20
+          ],
+          "net": "TANK",
+          "dir": "left",
+          "stub": 3
+        }
+      ],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "14    Coil envelope   /   ADC0",
+      "color": "orange",
+      "parts": [
+        {
+          "ref": "R18",
+          "lib": "Device:R_Small",
+          "value": "47k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF4702T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25819"
+          },
+          "at": [
+            0,
+            0
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R19",
+          "lib": "Device:R_Small",
+          "value": "2k2",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF2201T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C4190"
+          },
+          "at": [
+            14,
+            8
+          ]
+        },
+        {
+          "ref": "D3",
+          "lib": "Device:D_Small",
+          "value": "1N4148W",
+          "fp": "Probe:D_SOD-123",
+          "mpn": "1N4148W",
+          "fields": {
+            "Manufacturer": "ST(Semtech)",
+            "LCSC": "C81598"
+          },
+          "at": [
+            22,
+            0
+          ],
+          "rot": 180,
+          "text": "above"
+        },
+        {
+          "ref": "R20",
+          "lib": "Device:R_Small",
+          "value": "47k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF4702T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25819"
+          },
+          "at": [
+            34,
+            8
+          ]
+        },
+        {
+          "ref": "C33",
+          "lib": "Device:C_Small",
+          "value": "1n",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CC0805JRNPO0BN102",
+          "fields": {
+            "Manufacturer": "YAGEO",
+            "LCSC": "C326940"
+          },
+          "at": [
+            44,
+            8
+          ]
+        },
+        {
+          "ref": "R21",
+          "lib": "Device:R_Small",
+          "value": "1k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1001T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C21190"
+          },
+          "at": [
+            54,
+            0
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "C34",
+          "lib": "Device:C_Small",
+          "value": "100p",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CC0805JRNPO0BN101",
+          "fields": {
+            "Manufacturer": "YAGEO",
+            "LCSC": "C107105"
+          },
+          "at": [
+            64,
+            8
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "R18.2",
+          "D3.2"
+        ],
+        [
+          "R19.1",
+          [
+            14,
+            0
+          ]
+        ],
+        [
+          "D3.1",
+          "R21.1"
+        ],
+        [
+          "R20.1",
+          [
+            34,
+            0
+          ]
+        ],
+        [
+          "C33.1",
+          [
+            44,
+            0
+          ]
+        ],
+        [
+          "R20.2",
+          "C33.2"
+        ],
+        [
+          "R21.2",
+          [
+            64,
+            0
+          ],
+          "C34.1"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "R19.2",
+          "net": "GND"
+        },
+        {
+          "pin": "R20.2",
+          "net": "GND"
+        },
+        {
+          "pin": "C34.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "R18.1",
+          "net": "TANK"
+        },
+        {
+          "at": [
+            5,
+            0
+          ],
+          "net": "DIV",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            26,
+            0
+          ],
+          "net": "PEAK",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            64,
+            0
+          ],
+          "net": "TUNE",
+          "dir": "right",
+          "stub": 3
+        }
+      ],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "15    Limiter and receive bias",
+      "color": "teal",
+      "parts": [
+        {
+          "ref": "R22",
+          "lib": "Device:R_Small",
+          "value": "1k",
+          "fp": "Probe:R_1206_3216Metric",
+          "mpn": "1206W4F1001T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C4410"
+          },
+          "at": [
+            -8,
+            0
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R23",
+          "lib": "Device:R_Small",
+          "value": "1k",
+          "fp": "Probe:R_1206_3216Metric",
+          "mpn": "1206W4F1001T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C4410"
+          },
+          "at": [
+            8,
+            0
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "D4",
+          "lib": "Device:D_Small",
+          "value": "1N4148W",
+          "fp": "Probe:D_SOD-123",
+          "mpn": "1N4148W",
+          "fields": {
+            "Manufacturer": "ST(Semtech)",
+            "LCSC": "C81598"
+          },
+          "at": [
+            16,
+            8
+          ],
+          "rot": 270,
+          "text": "left"
+        },
+        {
+          "ref": "D7",
+          "lib": "Device:D_Small",
+          "value": "1N4148W",
+          "fp": "Probe:D_SOD-123",
+          "mpn": "1N4148W",
+          "fields": {
+            "Manufacturer": "ST(Semtech)",
+            "LCSC": "C81598"
+          },
+          "at": [
+            28,
+            8
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R24",
+          "lib": "Device:R_Small",
+          "value": "1k5",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1501T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22843"
+          },
+          "at": [
+            -6,
+            16
+          ]
+        },
+        {
+          "ref": "R25",
+          "lib": "Device:R_Small",
+          "value": "1k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1001T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C21190"
+          },
+          "at": [
+            -6,
+            28
+          ]
+        },
+        {
+          "ref": "C35",
+          "lib": "Device:C_Small",
+          "value": "10u",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CL21A106KAYNNNE",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C15850"
+          },
+          "at": [
+            8,
+            28
+          ]
+        },
+        {
+          "ref": "C36",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            20,
+            28
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "R22.2",
+          "R23.1"
+        ],
+        [
+          "R23.2",
+          [
+            28,
+            0
+          ],
+          "D7.2"
+        ],
+        [
+          [
+            16,
+            0
+          ],
+          "D4.1"
+        ],
+        [
+          "D4.2",
+          "D7.1"
+        ],
+        [
+          "R24.2",
+          "R25.1"
+        ],
+        [
+          [
+            -6,
+            22
+          ],
+          [
+            8,
+            22
+          ],
+          "C35.1"
+        ],
+        [
+          [
+            8,
+            22
+          ],
+          [
+            20,
+            22
+          ],
+          "C36.1"
+        ],
+        [
+          "R25.2",
+          "C35.2"
+        ],
+        [
+          "C35.2",
+          "C36.2"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "D4.2",
+          "net": "GND"
+        },
+        {
+          "pin": "R24.1",
+          "net": "+3V3A"
+        },
+        {
+          "pin": "R25.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "R22.1",
+          "net": "TANK"
+        },
+        {
+          "at": [
+            -2,
+            0
+          ],
+          "net": "LIM",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            28,
+            0
+          ],
+          "net": "CLIP",
+          "dir": "right",
+          "stub": 3
+        },
+        {
+          "at": [
+            -6,
+            22
+          ],
+          "net": "BIAS",
+          "dir": "left",
+          "stub": 3
+        }
+      ],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "16    Receive   /   gain 1",
+      "color": "teal",
+      "parts": [
+        {
+          "ref": "U6",
+          "lib": "Amplifier_Operational:OPA356xxDBV",
+          "value": "OPA356",
+          "fp": "Probe:SOT-23-5",
+          "mpn": "OPA356AIDBVR",
+          "fields": {
+            "Manufacturer": "Texas Instruments",
+            "LCSC": "C183100"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "C37",
+          "lib": "Device:C_Small",
+          "value": "330p",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10C331JB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1664"
+          },
+          "at": [
+            -32,
+            -2
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R26",
+          "lib": "Device:R_Small",
+          "value": "10k",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1002T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C25804"
+          },
+          "at": [
+            -20,
+            -10
+          ],
+          "rot": 180
+        },
+        {
+          "ref": "R28",
+          "lib": "Device:R_Small",
+          "value": "100R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1000T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22775"
+          },
+          "at": [
+            -26,
+            14
+          ],
+          "rot": 270
+        },
+        {
+          "ref": "C39",
+          "lib": "Device:C_Small",
+          "value": "4n7",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B472KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1621"
+          },
+          "at": [
+            -38,
+            14
+          ],
+          "rot": 270
+        },
+        {
+          "ref": "R27",
+          "lib": "Device:R_Small",
+          "value": "1k5",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1501T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22843"
+          },
+          "at": [
+            0,
+            16
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "C38",
+          "lib": "Device:C_Small",
+          "value": "22p",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10C220JB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1653"
+          },
+          "at": [
+            0,
+            24
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R29",
+          "lib": "Device:R_Small",
+          "value": "10R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF100JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22859"
+          },
+          "at": [
+            -2,
+            -18
+          ]
+        },
+        {
+          "ref": "C40",
+          "lib": "Device:C_Small",
+          "value": "1u",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10A105KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C15849"
+          },
+          "at": [
+            8,
+            -10
+          ]
+        },
+        {
+          "ref": "C41",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            18,
+            -10
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "C37.2",
+          "U6.3"
+        ],
+        [
+          "R26.1",
+          [
+            -20,
+            -2
+          ]
+        ],
+        [
+          "R26.2",
+          [
+            -20,
+            -16
+          ]
+        ],
+        [
+          "R28.2",
+          "C39.1"
+        ],
+        [
+          "R28.1",
+          [
+            -12,
+            14
+          ],
+          [
+            -12,
+            2
+          ],
+          "U6.4"
+        ],
+        [
+          [
+            -12,
+            14
+          ],
+          [
+            -12,
+            24
+          ],
+          "C38.1"
+        ],
+        [
+          [
+            -12,
+            16
+          ],
+          "R27.1"
+        ],
+        [
+          "R27.2",
+          [
+            12,
+            16
+          ]
+        ],
+        [
+          "C38.2",
+          [
+            12,
+            24
+          ],
+          [
+            12,
+            0
+          ],
+          "U6.1"
+        ],
+        [
+          "R29.2",
+          "U6.5"
+        ],
+        [
+          [
+            -2,
+            -12
+          ],
+          "C40.1"
+        ],
+        [
+          "C40.1",
+          "C41.1"
+        ],
+        [
+          "C40.2",
+          "C41.2"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "C39.2",
+          "net": "GND"
+        },
+        {
+          "pin": "U6.2",
+          "net": "GND"
+        },
+        {
+          "pin": "R29.1",
+          "net": "+3V3A"
+        },
+        {
+          "pin": "C41.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "C37.1",
+          "net": "CLIP"
+        },
+        {
+          "at": [
+            -28,
+            -2
+          ],
+          "net": "IN1",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            -20,
+            -16
+          ],
+          "net": "BIAS",
+          "dir": "left",
+          "stub": 3
+        },
+        {
+          "at": [
+            -36,
+            14
+          ],
+          "net": "AC1",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            -22,
+            14
+          ],
+          "net": "FB1",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            12,
+            0
+          ],
+          "net": "OUT1",
+          "dir": "right",
+          "stub": 3
+        },
+        {
+          "at": [
+            -2,
+            -12
+          ],
+          "net": "VAMP1",
+          "dir": "left",
+          "stub": 3
+        }
+      ],
+      "nc": [],
+      "flags": [
+        [
+          12,
+          -12
+        ]
+      ]
+    },
+    {
+      "title": "17    Receive   /   gain 2",
+      "color": "teal",
+      "parts": [
+        {
+          "ref": "U7",
+          "lib": "Amplifier_Operational:OPA356xxDBV",
+          "value": "OPA356",
+          "fp": "Probe:SOT-23-5",
+          "mpn": "OPA356AIDBVR",
+          "fields": {
+            "Manufacturer": "Texas Instruments",
+            "LCSC": "C183100"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "C42",
+          "lib": "Device:C_Small",
+          "value": "220p",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10C221JB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C27675"
+          },
+          "at": [
+            -32,
+            -2
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R30",
+          "lib": "Device:R_Small",
+          "value": "3k3",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF3301T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22978"
+          },
+          "at": [
+            -20,
+            -10
+          ],
+          "rot": 180
+        },
+        {
+          "ref": "R32",
+          "lib": "Device:R_Small",
+          "value": "100R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1000T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22775"
+          },
+          "at": [
+            -26,
+            14
+          ],
+          "rot": 270
+        },
+        {
+          "ref": "C44",
+          "lib": "Device:C_Small",
+          "value": "4n7",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B472KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1621"
+          },
+          "at": [
+            -38,
+            14
+          ],
+          "rot": 270
+        },
+        {
+          "ref": "R31",
+          "lib": "Device:R_Small",
+          "value": "1k5",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1501T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22843"
+          },
+          "at": [
+            0,
+            16
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "C43",
+          "lib": "Device:C_Small",
+          "value": "22p",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10C220JB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1653"
+          },
+          "at": [
+            0,
+            24
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R33",
+          "lib": "Device:R_Small",
+          "value": "10R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF100JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22859"
+          },
+          "at": [
+            -2,
+            -18
+          ]
+        },
+        {
+          "ref": "C45",
+          "lib": "Device:C_Small",
+          "value": "1u",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10A105KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C15849"
+          },
+          "at": [
+            8,
+            -10
+          ]
+        },
+        {
+          "ref": "C46",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            18,
+            -10
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "C42.2",
+          "U7.3"
+        ],
+        [
+          "R30.1",
+          [
+            -20,
+            -2
+          ]
+        ],
+        [
+          "R30.2",
+          [
+            -20,
+            -16
+          ]
+        ],
+        [
+          "R32.2",
+          "C44.1"
+        ],
+        [
+          "R32.1",
+          [
+            -12,
+            14
+          ],
+          [
+            -12,
+            2
+          ],
+          "U7.4"
+        ],
+        [
+          [
+            -12,
+            14
+          ],
+          [
+            -12,
+            24
+          ],
+          "C43.1"
+        ],
+        [
+          [
+            -12,
+            16
+          ],
+          "R31.1"
+        ],
+        [
+          "R31.2",
+          [
+            12,
+            16
+          ]
+        ],
+        [
+          "C43.2",
+          [
+            12,
+            24
+          ],
+          [
+            12,
+            0
+          ],
+          "U7.1"
+        ],
+        [
+          "R33.2",
+          "U7.5"
+        ],
+        [
+          [
+            -2,
+            -12
+          ],
+          "C45.1"
+        ],
+        [
+          "C45.1",
+          "C46.1"
+        ],
+        [
+          "C45.2",
+          "C46.2"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "C44.2",
+          "net": "GND"
+        },
+        {
+          "pin": "U7.2",
+          "net": "GND"
+        },
+        {
+          "pin": "R33.1",
+          "net": "+3V3A"
+        },
+        {
+          "pin": "C46.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "C42.1",
+          "net": "OUT1"
+        },
+        {
+          "at": [
+            -28,
+            -2
+          ],
+          "net": "IN2",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            -20,
+            -16
+          ],
+          "net": "BIAS",
+          "dir": "left",
+          "stub": 3
+        },
+        {
+          "at": [
+            -36,
+            14
+          ],
+          "net": "AC2",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            -22,
+            14
+          ],
+          "net": "FB2",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            12,
+            0
+          ],
+          "net": "OUT2",
+          "dir": "right",
+          "stub": 3
+        },
+        {
+          "at": [
+            -2,
+            -12
+          ],
+          "net": "VAMP2",
+          "dir": "left",
+          "stub": 3
+        }
+      ],
+      "nc": [],
+      "flags": [
+        [
+          12,
+          -12
+        ]
+      ]
+    },
+    {
+      "title": "18    Receive   /   gain 3",
+      "color": "teal",
+      "parts": [
+        {
+          "ref": "U8",
+          "lib": "Amplifier_Operational:OPA356xxDBV",
+          "value": "OPA356",
+          "fp": "Probe:SOT-23-5",
+          "mpn": "OPA356AIDBVR",
+          "fields": {
+            "Manufacturer": "Texas Instruments",
+            "LCSC": "C183100"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "C47",
+          "lib": "Device:C_Small",
+          "value": "220p",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10C221JB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C27675"
+          },
+          "at": [
+            -32,
+            -2
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R34",
+          "lib": "Device:R_Small",
+          "value": "3k3",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF3301T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22978"
+          },
+          "at": [
+            -20,
+            -10
+          ],
+          "rot": 180
+        },
+        {
+          "ref": "R36",
+          "lib": "Device:R_Small",
+          "value": "100R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1000T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22775"
+          },
+          "at": [
+            -26,
+            14
+          ],
+          "rot": 270
+        },
+        {
+          "ref": "C49",
+          "lib": "Device:C_Small",
+          "value": "4n7",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B472KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1621"
+          },
+          "at": [
+            -38,
+            14
+          ],
+          "rot": 270
+        },
+        {
+          "ref": "R35",
+          "lib": "Device:R_Small",
+          "value": "1k5",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1501T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22843"
+          },
+          "at": [
+            0,
+            16
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "C48",
+          "lib": "Device:C_Small",
+          "value": "22p",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10C220JB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1653"
+          },
+          "at": [
+            0,
+            24
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R37",
+          "lib": "Device:R_Small",
+          "value": "10R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF100JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22859"
+          },
+          "at": [
+            -2,
+            -18
+          ]
+        },
+        {
+          "ref": "C50",
+          "lib": "Device:C_Small",
+          "value": "1u",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10A105KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C15849"
+          },
+          "at": [
+            8,
+            -10
+          ]
+        },
+        {
+          "ref": "C51",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            18,
+            -10
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "C47.2",
+          "U8.3"
+        ],
+        [
+          "R34.1",
+          [
+            -20,
+            -2
+          ]
+        ],
+        [
+          "R34.2",
+          [
+            -20,
+            -16
+          ]
+        ],
+        [
+          "R36.2",
+          "C49.1"
+        ],
+        [
+          "R36.1",
+          [
+            -12,
+            14
+          ],
+          [
+            -12,
+            2
+          ],
+          "U8.4"
+        ],
+        [
+          [
+            -12,
+            14
+          ],
+          [
+            -12,
+            24
+          ],
+          "C48.1"
+        ],
+        [
+          [
+            -12,
+            16
+          ],
+          "R35.1"
+        ],
+        [
+          "R35.2",
+          [
+            12,
+            16
+          ]
+        ],
+        [
+          "C48.2",
+          [
+            12,
+            24
+          ],
+          [
+            12,
+            0
+          ],
+          "U8.1"
+        ],
+        [
+          "R37.2",
+          "U8.5"
+        ],
+        [
+          [
+            -2,
+            -12
+          ],
+          "C50.1"
+        ],
+        [
+          "C50.1",
+          "C51.1"
+        ],
+        [
+          "C50.2",
+          "C51.2"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "C49.2",
+          "net": "GND"
+        },
+        {
+          "pin": "U8.2",
+          "net": "GND"
+        },
+        {
+          "pin": "R37.1",
+          "net": "+3V3A"
+        },
+        {
+          "pin": "C51.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "C47.1",
+          "net": "OUT2"
+        },
+        {
+          "at": [
+            -28,
+            -2
+          ],
+          "net": "IN3",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            -20,
+            -16
+          ],
+          "net": "BIAS",
+          "dir": "left",
+          "stub": 3
+        },
+        {
+          "at": [
+            -36,
+            14
+          ],
+          "net": "AC3",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            -22,
+            14
+          ],
+          "net": "FB3",
+          "dir": "right",
+          "stub": 0
+        },
+        {
+          "at": [
+            12,
+            0
+          ],
+          "net": "OUT3",
+          "dir": "right",
+          "stub": 3
+        },
+        {
+          "at": [
+            -2,
+            -12
+          ],
+          "net": "VAMP3",
+          "dir": "left",
+          "stub": 3
+        }
+      ],
+      "nc": [],
+      "flags": [
+        [
+          12,
+          -12
+        ]
+      ]
+    },
+    {
+      "title": "19    Digitizer   /   22 MS per second",
+      "color": "teal",
+      "parts": [
+        {
+          "ref": "U9",
+          "lib": "Probe:Conn_02x12_Counter_Clockwise",
+          "value": "ADC08100",
+          "fp": "Probe:TSSOP-24_4.4x7.8mm_P0.65mm",
+          "mpn": "ADC08100CIMTCX/NOPB",
+          "fields": {
+            "Manufacturer": "Texas Instruments",
+            "LCSC": "C701581"
+          },
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "ref": "R38",
+          "lib": "Device:R_Small",
+          "value": "47R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF470JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23182"
+          },
+          "at": [
+            -8,
+            28
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "C52",
+          "lib": "Device:C_Small",
+          "value": "470p",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CC0805JRNPO0BN471",
+          "fields": {
+            "Manufacturer": "YAGEO",
+            "LCSC": "C513677"
+          },
+          "at": [
+            4,
+            34
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "R38.2",
+          [
+            4,
+            28
+          ],
+          "C52.1"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "C52.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "U9.1",
+          "net": "+3V3A",
+          "stub": 4
+        },
+        {
+          "pin": "U9.2",
+          "net": "GND",
+          "stub": 15
+        },
+        {
+          "pin": "U9.3",
+          "net": "VRT",
+          "stub": 4
+        },
+        {
+          "pin": "U9.4",
+          "net": "+3V3A",
+          "stub": 15
+        },
+        {
+          "pin": "U9.5",
+          "net": "GND",
+          "stub": 4
+        },
+        {
+          "pin": "U9.6",
+          "net": "VIN",
+          "stub": 15
+        },
+        {
+          "pin": "U9.7",
+          "net": "GND",
+          "stub": 4
+        },
+        {
+          "pin": "U9.8",
+          "net": "GND",
+          "stub": 15
+        },
+        {
+          "pin": "U9.9",
+          "net": "VRM",
+          "stub": 4
+        },
+        {
+          "pin": "U9.10",
+          "net": "VRB",
+          "stub": 15
+        },
+        {
+          "pin": "U9.11",
+          "net": "GND",
+          "stub": 4
+        },
+        {
+          "pin": "U9.12",
+          "net": "+3V3A",
+          "stub": 15
+        },
+        {
+          "pin": "U9.13",
+          "net": "AD7",
+          "stub": 4
+        },
+        {
+          "pin": "U9.14",
+          "net": "AD6",
+          "stub": 15
+        },
+        {
+          "pin": "U9.15",
+          "net": "AD5",
+          "stub": 4
+        },
+        {
+          "pin": "U9.16",
+          "net": "AD4",
+          "stub": 15
+        },
+        {
+          "pin": "U9.17",
+          "net": "GND",
+          "stub": 4
+        },
+        {
+          "pin": "U9.18",
+          "net": "+3V3A",
+          "stub": 15
+        },
+        {
+          "pin": "U9.19",
+          "net": "AD3",
+          "stub": 4
+        },
+        {
+          "pin": "U9.20",
+          "net": "AD2",
+          "stub": 15
+        },
+        {
+          "pin": "U9.21",
+          "net": "AD1",
+          "stub": 4
+        },
+        {
+          "pin": "U9.22",
+          "net": "AD0",
+          "stub": 15
+        },
+        {
+          "pin": "U9.23",
+          "net": "GND",
+          "stub": 4
+        },
+        {
+          "pin": "U9.24",
+          "net": "ADC_CLK",
+          "stub": 15
+        },
+        {
+          "pin": "R38.1",
+          "net": "OUT3"
+        },
+        {
+          "at": [
+            4,
+            28
+          ],
+          "net": "VIN",
+          "dir": "right",
+          "stub": 3
+        }
+      ],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "20    Converter references",
+      "color": "teal",
+      "parts": [
+        {
+          "ref": "R49",
+          "lib": "Device:R_Small",
+          "value": "150R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF1500T5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C22808"
+          },
+          "at": [
+            0,
+            -8
+          ]
+        },
+        {
+          "ref": "C54",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            0,
+            6
+          ]
+        },
+        {
+          "ref": "C55",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            18,
+            6
+          ]
+        },
+        {
+          "ref": "R50",
+          "lib": "Device:R_Small",
+          "value": "68R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF680JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C27592"
+          },
+          "at": [
+            34,
+            6
+          ]
+        },
+        {
+          "ref": "C56",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            44,
+            6
+          ]
+        },
+        {
+          "ref": "C57",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            0,
+            24
+          ]
+        },
+        {
+          "ref": "C58",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            9,
+            24
+          ]
+        },
+        {
+          "ref": "C59",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            18,
+            24
+          ]
+        },
+        {
+          "ref": "C60",
+          "lib": "Device:C_Small",
+          "value": "100n",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10B104KB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1591"
+          },
+          "at": [
+            27,
+            24
+          ]
+        },
+        {
+          "ref": "C61",
+          "lib": "Device:C_Small",
+          "value": "10u",
+          "fp": "Probe:C_0805_2012Metric",
+          "mpn": "CL21A106KAYNNNE",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C15850"
+          },
+          "at": [
+            36,
+            24
+          ]
+        }
+      ],
+      "wires": [
+        [
+          "R49.2",
+          "C54.1"
+        ],
+        [
+          "C55.1",
+          [
+            18,
+            0
+          ]
+        ],
+        [
+          "R50.1",
+          "C56.1"
+        ],
+        [
+          "R50.2",
+          "C56.2"
+        ],
+        [
+          "R50.1",
+          [
+            34,
+            0
+          ]
+        ],
+        [
+          "C57.1",
+          "C58.1"
+        ],
+        [
+          "C58.1",
+          "C59.1"
+        ],
+        [
+          "C59.1",
+          "C60.1"
+        ],
+        [
+          "C60.1",
+          "C61.1"
+        ],
+        [
+          "C57.2",
+          "C58.2"
+        ],
+        [
+          "C58.2",
+          "C59.2"
+        ],
+        [
+          "C59.2",
+          "C60.2"
+        ],
+        [
+          "C60.2",
+          "C61.2"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "R49.1",
+          "net": "+3V3A"
+        },
+        {
+          "pin": "C54.2",
+          "net": "GND"
+        },
+        {
+          "pin": "C55.2",
+          "net": "GND"
+        },
+        {
+          "pin": "R50.2",
+          "net": "GND"
+        },
+        {
+          "pin": "C57.1",
+          "net": "+3V3A"
+        },
+        {
+          "pin": "C57.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "at": [
+            0,
+            0
+          ],
+          "net": "VRT",
+          "dir": "right",
+          "stub": 3
+        },
+        {
+          "at": [
+            18,
+            0
+          ],
+          "net": "VRM",
+          "dir": "right",
+          "stub": 3
+        },
+        {
+          "at": [
+            34,
+            0
+          ],
+          "net": "VRB",
+          "dir": "right",
+          "stub": 3
+        }
+      ],
+      "nc": [],
+      "flags": []
+    },
+    {
+      "title": "21    Bus damping and clock",
+      "color": "blue",
+      "parts": [
+        {
+          "ref": "R39",
+          "lib": "Device:R_Small",
+          "value": "33R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF330JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23140"
+          },
+          "at": [
+            0,
+            0
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R40",
+          "lib": "Device:R_Small",
+          "value": "33R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF330JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23140"
+          },
+          "at": [
+            0,
+            8
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R41",
+          "lib": "Device:R_Small",
+          "value": "33R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF330JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23140"
+          },
+          "at": [
+            0,
+            16
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R42",
+          "lib": "Device:R_Small",
+          "value": "33R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF330JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23140"
+          },
+          "at": [
+            0,
+            24
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R43",
+          "lib": "Device:R_Small",
+          "value": "33R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF330JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23140"
+          },
+          "at": [
+            36,
+            0
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R44",
+          "lib": "Device:R_Small",
+          "value": "33R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF330JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23140"
+          },
+          "at": [
+            36,
+            8
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R45",
+          "lib": "Device:R_Small",
+          "value": "33R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF330JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23140"
+          },
+          "at": [
+            36,
+            16
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R46",
+          "lib": "Device:R_Small",
+          "value": "33R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF330JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23140"
+          },
+          "at": [
+            36,
+            24
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R47",
+          "lib": "Device:R_Small",
+          "value": "47R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF470JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23182"
+          },
+          "at": [
+            0,
+            36
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "R48",
+          "lib": "Device:R_Small",
+          "value": "47R",
+          "fp": "Probe:R_0603_1608Metric",
+          "mpn": "0603WAF470JT5E",
+          "fields": {
+            "Manufacturer": "UNI-ROYAL(Uniroyal Elec)",
+            "LCSC": "C23182"
+          },
+          "at": [
+            20,
+            36
+          ],
+          "rot": 90
+        },
+        {
+          "ref": "C53",
+          "lib": "Device:C_Small",
+          "value": "15p",
+          "fp": "Probe:C_0603_1608Metric",
+          "mpn": "CL10C150JB8NNNC",
+          "fields": {
+            "Manufacturer": "Samsung Electro-Mechanics",
+            "LCSC": "C1644"
+          },
+          "at": [
+            34,
+            36
+          ],
+          "rot": 90
+        }
+      ],
+      "wires": [
+        [
+          "R47.2",
+          "R48.1"
+        ],
+        [
+          [
+            6,
+            36
+          ],
+          [
+            6,
+            42
+          ]
+        ],
+        [
+          "R48.2",
+          "C53.1"
+        ]
+      ],
+      "power": [
+        {
+          "pin": "C53.2",
+          "net": "GND"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "R39.1",
+          "net": "AD0",
+          "stub": 3
+        },
+        {
+          "pin": "R39.2",
+          "net": "BIT0",
+          "stub": 3
+        },
+        {
+          "pin": "R40.1",
+          "net": "AD1",
+          "stub": 3
+        },
+        {
+          "pin": "R40.2",
+          "net": "BIT1",
+          "stub": 3
+        },
+        {
+          "pin": "R41.1",
+          "net": "AD2",
+          "stub": 3
+        },
+        {
+          "pin": "R41.2",
+          "net": "BIT2",
+          "stub": 3
+        },
+        {
+          "pin": "R42.1",
+          "net": "AD3",
+          "stub": 3
+        },
+        {
+          "pin": "R42.2",
+          "net": "BIT3",
+          "stub": 3
+        },
+        {
+          "pin": "R43.1",
+          "net": "AD4",
+          "stub": 3
+        },
+        {
+          "pin": "R43.2",
+          "net": "BIT4",
+          "stub": 3
+        },
+        {
+          "pin": "R44.1",
+          "net": "AD5",
+          "stub": 3
+        },
+        {
+          "pin": "R44.2",
+          "net": "BIT5",
+          "stub": 3
+        },
+        {
+          "pin": "R45.1",
+          "net": "AD6",
+          "stub": 3
+        },
+        {
+          "pin": "R45.2",
+          "net": "BIT6",
+          "stub": 3
+        },
+        {
+          "pin": "R46.1",
+          "net": "AD7",
+          "stub": 3
+        },
+        {
+          "pin": "R46.2",
+          "net": "BIT7",
+          "stub": 3
+        },
+        {
+          "pin": "R47.1",
+          "net": "CLK_SRC"
+        },
+        {
+          "at": [
+            6,
+            42
+          ],
+          "net": "ADC_CLK",
+          "dir": "right",
+          "stub": 2
+        },
+        {
+          "at": [
+            24,
+            36
+          ],
+          "net": "TERM",
+          "dir": "right",
+          "stub": 0
+        }
+      ],
+      "nc": [],
+      "flags": []
+    }
+  ],
+  "comments": [
+    "5 V ONLY     |     Passive samples     |     Prototype"
+  ],
+  "notes": [
+    "1. J1 supplies the logic. J2 supplies RF drive, both gradient channels and the motor.",
+    "2. Fit two identical plates. Route both cables straight through, pin 1 to pin 1.",
+    "3. J6 goes to a single solenoid. Both terminals are active. Never ground the tank.",
+    "4. Fit tuning links only with power disconnected. Close the insulating cover before pulsing.",
+    "5. Pin numbers follow the device data sheets. Sample AD0 first in the PIO input byte.",
+    "6. Do not use for human or animal scans. This prototype requires bench qualification."
+  ],
+  "netclasses": [
+    {
+      "name": "Digital supply",
+      "color": "blue",
+      "nets": [
+        "+3V3",
+        "+1V1",
+        "VBUS"
+      ]
+    },
+    {
+      "name": "Analog supply",
+      "color": "teal",
+      "nets": [
+        "+3V3A",
+        "VAMP*"
+      ]
+    },
+    {
+      "name": "Drive",
+      "color": "orange",
+      "nets": [
+        "+5V",
+        "FUSED",
+        "DC",
+        "DRIVE",
+        "SEND",
+        "TANK",
+        "CSEL*"
+      ]
+    },
+    {
+      "name": "Gradients",
+      "color": "purple",
+      "nets": [
+        "T_*",
+        "A_*"
+      ]
+    },
+    {
+      "name": "USB",
+      "color": "green",
+      "nets": [
+        "DP",
+        "DM",
+        "USB_*"
+      ]
+    }
+  ],
+  "rows": [
+    [
+      "01    USB-C   /   device and protection",
+      "02    Logic and receive rails",
+      "03    RP2040   /   synchronous PIO",
+      "04    Supply bypass",
+      "05    QSPI flash and recovery",
+      "06    Crystal and debug"
+    ],
+    [
+      "07    Jack   /   reverse protection",
+      "08    Gradient drive   /   pulsed",
+      [
+        "09    Plates   /   straight cables",
+        "11    Base mounting"
+      ],
+      "10    Rotary indexer   /   unipolar",
+      "15    Limiter and receive bias"
+    ],
+    [
+      "12    RF gate and solenoid",
+      "13    Tank   /   link pairs 1-2 to 11-12",
+      [
+        "14    Coil envelope   /   ADC0",
+        "legend"
+      ],
+      "19    Digitizer   /   22 MS per second",
+      "20    Converter references"
+    ],
+    [
+      "16    Receive   /   gain 1",
+      "17    Receive   /   gain 2",
+      "18    Receive   /   gain 3",
+      "21    Bus damping and clock",
+      "notes"
+    ]
+  ]
+}

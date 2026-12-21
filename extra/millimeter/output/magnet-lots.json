@@ -1,0 +1,2494 @@
+[
+  {
+    "rank": 0,
+    "pack": 118,
+    "spread_Hz": 1621.5071821147576,
+    "centre_Hz": 1541200.9461882906,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.342192488189729,
+        "gx": 0.34067194944300866,
+        "ga": 8.077842746241283,
+        "off_t": -0.1886255667385685,
+        "off_a": 1.1649946235310655,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9552763844301833,
+        0.942684139897544,
+        0.9558072072524678,
+        0.9738862937417125,
+        0.9538400301705833,
+        0.9522773257107168
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.2588263852567832,
+            1.163358731636858
+          ],
+          [
+            -2.3538096736134015,
+            1.1574797964620935
+          ],
+          [
+            1.9659499158656706,
+            1.1964001616736515
+          ],
+          [
+            -0.12082448828757061,
+            -1.0254531816989827
+          ],
+          [
+            -0.15841789227593403,
+            3.502254854410781
+          ],
+          [
+            1.3456985677391404,
+            -0.37115411261590636
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.07500857112028864,
+            -0.03444946064104326
+          ],
+          [
+            -0.008906598968807078,
+            -0.040162575215274776
+          ],
+          [
+            -0.00890659896880841,
+            -0.002339993554732578
+          ],
+          [
+            0.06555673907507795,
+            0.038476014705524975
+          ],
+          [
+            0.027265029982825845,
+            0.038476014705524975
+          ],
+          [
+            -0.04067924168799242,
+            0.0743199960323595
+          ]
+        ],
+        "worst_fit_axis_mm": 0.07500857112028864,
+        "worst_heldout_axis_mm": 0.0743199960323595,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.0032306359065090483,
+      "mc_noise_mV": 0.0032542879224431082,
+      "central_peak_mV": 0.07225174087273246,
+      "central_peak_over_noise": 22.364556998565046,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 86,
+      "three_peaks": 92,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 86,
+      "estimated_linear_noise_mV": 0.0013554378994262758,
+      "mc_noise_mV": 0.0014041828137766376,
+      "central_peak_mV": 0.008095618688525473,
+      "central_peak_over_noise": 5.972696124220928,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 8,
+    "pack": 65,
+    "spread_Hz": 3126.3927988384385,
+    "centre_Hz": 1539038.236951773,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.337764951538414,
+        "gx": 0.3404341235578684,
+        "ga": 8.07975199399325,
+        "off_t": -0.18769895791926006,
+        "off_a": 1.1625747810288307,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9553415272561885,
+        0.9407323188006552,
+        0.9563060036501362,
+        0.9741188270393986,
+        0.952063925847238,
+        0.953298885696543
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.25751205254066756,
+            1.1585224474267055
+          ],
+          [
+            -2.35095790580667,
+            1.1532191952463515
+          ],
+          [
+            1.9657860240337361,
+            1.196721525898666
+          ],
+          [
+            -0.1221288006235999,
+            -1.0271187975120075
+          ],
+          [
+            -0.15592401192113522,
+            3.501659390203955
+          ],
+          [
+            1.3443987811612776,
+            -0.3698268692955165
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.07477967171324335,
+            -0.03699552821751784
+          ],
+          [
+            -0.008601344733110139,
+            -0.04214797963517625
+          ],
+          [
+            -0.008601344733110583,
+            0.0001173393838413972
+          ],
+          [
+            0.06321468656158735,
+            0.0395130842344269
+          ],
+          [
+            0.028767674617876132,
+            0.039513084234426454
+          ],
+          [
+            -0.04197314372696459,
+            0.07811457105424147
+          ]
+        ],
+        "worst_fit_axis_mm": 0.07477967171324335,
+        "worst_heldout_axis_mm": 0.07811457105424147,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.003231733075425964,
+      "mc_noise_mV": 0.003203371873834541,
+      "central_peak_mV": 0.07215875419052747,
+      "central_peak_over_noise": 22.328191254166764,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 85,
+      "three_peaks": 93,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 85,
+      "estimated_linear_noise_mV": 0.0013558982250015173,
+      "mc_noise_mV": 0.001403720799161584,
+      "central_peak_mV": 0.008057704477383625,
+      "central_peak_over_noise": 5.942705970704112,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 22,
+    "pack": 176,
+    "spread_Hz": 3542.0138770863414,
+    "centre_Hz": 1544125.0783055713,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.33693017873748,
+        "gx": 0.3403892835947222,
+        "ga": 8.084785887030288,
+        "off_t": -0.18735069581305488,
+        "off_a": 1.1628659023548649,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9542800461809485,
+        0.939832869907196,
+        0.9560991166410212,
+        0.9738685766376114,
+        0.9532103330725844,
+        0.9529233262384367
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.25739657734164234,
+            1.1612659180517269
+          ],
+          [
+            -2.350085646833057,
+            1.1544382021699375
+          ],
+          [
+            1.966089707105784,
+            1.196234857067619
+          ],
+          [
+            -0.1198193735059527,
+            -1.0276541207208525
+          ],
+          [
+            -0.15769544557467774,
+            3.5039456121368886
+          ],
+          [
+            1.3466817809273723,
+            -0.37146335968077315
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.07504479265330047,
+            -0.035323678716023155
+          ],
+          [
+            -0.008376075720696985,
+            -0.041953114599789565
+          ],
+          [
+            -0.008376075720697429,
+            -0.0013702537137458837
+          ],
+          [
+            0.06520430457687013,
+            0.03932352351477908
+          ],
+          [
+            0.02659263951782545,
+            0.039323523514778636
+          ],
+          [
+            -0.039813552582679046,
+            0.07645820415339388
+          ]
+        ],
+        "worst_fit_axis_mm": 0.07504479265330047,
+        "worst_heldout_axis_mm": 0.07645820415339388,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.003227269097343585,
+      "mc_noise_mV": 0.0031997621247248772,
+      "central_peak_mV": 0.07156958010087706,
+      "central_peak_over_noise": 22.176514552129255,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 84,
+      "three_peaks": 93,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 84,
+      "estimated_linear_noise_mV": 0.0013540253289989457,
+      "mc_noise_mV": 0.0014072806436215748,
+      "central_peak_mV": 0.008078060894696383,
+      "central_peak_over_noise": 5.9659599578307985,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 44,
+    "pack": 27,
+    "spread_Hz": 4112.754395276541,
+    "centre_Hz": 1533720.6641389942,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.341556443571477,
+        "gx": 0.3406377841980344,
+        "ga": 8.077406754180485,
+        "off_t": -0.1892995437844542,
+        "off_a": 1.164962181543112,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9549168735601523,
+        0.9409977228219522,
+        0.9546430727835166,
+        0.9727688810317101,
+        0.9525423517043496,
+        0.9499901889351738
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.2599998779833508,
+            1.162266399116188
+          ],
+          [
+            -2.355016887026878,
+            1.15547849577046
+          ],
+          [
+            1.9643094832075647,
+            1.1972218699379493
+          ],
+          [
+            -0.11969075039251156,
+            -1.0244402455070962
+          ],
+          [
+            -0.158745730692941,
+            3.5030234128870616
+          ],
+          [
+            1.3438445814374076,
+            -0.3683994492143888
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.0755564464945693,
+            -0.03541757512100352
+          ],
+          [
+            -0.009702850275394415,
+            -0.042014375664245485
+          ],
+          [
+            -0.009702850275394415,
+            -0.0014462209102217294
+          ],
+          [
+            0.06737328570952524,
+            0.03943908584773492
+          ],
+          [
+            0.027588861335832354,
+            0.03943908584773492
+          ],
+          [
+            -0.04175640070911868,
+            0.07701007956207251
+          ]
+        ],
+        "worst_fit_axis_mm": 0.0755564464945693,
+        "worst_heldout_axis_mm": 0.07701007956207251,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.003229334015886356,
+      "mc_noise_mV": 0.0032531327900894103,
+      "central_peak_mV": 0.07171584667643623,
+      "central_peak_over_noise": 22.207627431426403,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 85,
+      "three_peaks": 92,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 85,
+      "estimated_linear_noise_mV": 0.0013548916813001942,
+      "mc_noise_mV": 0.0014039692972992433,
+      "central_peak_mV": 0.00802997096774207,
+      "central_peak_over_noise": 5.926651612501061,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 74,
+    "pack": 90,
+    "spread_Hz": 4858.768247062573,
+    "centre_Hz": 1536992.3027704551,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.3418564258443135,
+        "gx": 0.3406538977969004,
+        "ga": 8.070341738563453,
+        "off_t": -0.1871658445512634,
+        "off_a": 1.1656829295038444,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9544037981530711,
+        0.9389957802666483,
+        0.9553417407943492,
+        0.9721971035017594,
+        0.9521354033244969,
+        0.9517691038451639
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.2589237798465867,
+            1.1619810547958411
+          ],
+          [
+            -2.353573065741483,
+            1.1569917969828956
+          ],
+          [
+            1.9659576267840557,
+            1.193792140609889
+          ],
+          [
+            -0.11503686333292068,
+            -1.0221280790064282
+          ],
+          [
+            -0.1571382475581182,
+            3.5013755706342335
+          ],
+          [
+            1.3475956990547964,
+            -0.36861505862639504
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.07658147255805836,
+            -0.03542704002139763
+          ],
+          [
+            -0.010252353490929789,
+            -0.04028007786048593
+          ],
+          [
+            -0.010252353490930233,
+            -0.004484481238908433
+          ],
+          [
+            0.06998593897941327,
+            0.04009579956039655
+          ],
+          [
+            0.027100240560504807,
+            0.040095799560396106
+          ],
+          [
+            -0.040133855830238874,
+            0.07576618083676978
+          ]
+        ],
+        "worst_fit_axis_mm": 0.07658147255805836,
+        "worst_heldout_axis_mm": 0.07576618083676978,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.003231659395653091,
+      "mc_noise_mV": 0.003256160417210091,
+      "central_peak_mV": 0.07143506602569046,
+      "central_peak_over_noise": 22.10476330574251,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 86,
+      "three_peaks": 92,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 86,
+      "estimated_linear_noise_mV": 0.0013558673120916559,
+      "mc_noise_mV": 0.0014017410655834091,
+      "central_peak_mV": 0.008056499931673126,
+      "central_peak_over_noise": 5.94195306563192,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 104,
+    "pack": 278,
+    "spread_Hz": 5362.168047607411,
+    "centre_Hz": 1527893.0884311155,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.318899368160485,
+        "gx": 0.33942075553431705,
+        "ga": 8.085462121630162,
+        "off_t": -0.18993266959211508,
+        "off_a": 1.1630001123176654,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9507625038939633,
+        0.9343071121976284,
+        0.9469125709855863,
+        0.9703725837535013,
+        0.9478134701336135,
+        0.9424652325384757
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.26349721207876725,
+            1.1623130954789866
+          ],
+          [
+            -2.348386661973626,
+            1.1496391243409059
+          ],
+          [
+            1.9555076445133914,
+            1.1997528624348435
+          ],
+          [
+            -0.12050502165312924,
+            -1.0271306657892891
+          ],
+          [
+            -0.15203935707307867,
+            3.5048481030225203
+          ],
+          [
+            1.3349301082198577,
+            -0.3648560337129518
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.0794484189255783,
+            -0.03453550976870612
+          ],
+          [
+            -0.010893321211086437,
+            -0.04684039376139437
+          ],
+          [
+            -0.010893321211087326,
+            0.001813948825284406
+          ],
+          [
+            0.06673677826304719,
+            0.03978097735240915
+          ],
+          [
+            0.03449828308470468,
+            0.039780977352407376
+          ],
+          [
+            -0.045328315484984394,
+            0.08276906926261796
+          ]
+        ],
+        "worst_fit_axis_mm": 0.0794484189255783,
+        "worst_heldout_axis_mm": 0.08276906926261796,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.0032190362831535607,
+      "mc_noise_mV": 0.0031916429546289377,
+      "central_peak_mV": 0.06870789504605786,
+      "central_peak_over_noise": 21.344243743269487,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 81,
+      "three_peaks": 91,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 81,
+      "estimated_linear_noise_mV": 0.001350571189103574,
+      "mc_noise_mV": 0.0013900482188099576,
+      "central_peak_mV": 0.007786840646151524,
+      "central_peak_over_noise": 5.765590669322622,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 135,
+    "pack": 48,
+    "spread_Hz": 6056.506906813476,
+    "centre_Hz": 1539128.9024454425,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.303553665603198,
+        "gx": 0.338596458508407,
+        "ga": 8.081076644113681,
+        "off_t": -0.19332903501974744,
+        "off_a": 1.1633356310649847,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9552960740607973,
+        0.9362852222066381,
+        0.9497069328554046,
+        0.9740603168438591,
+        0.952677880169293,
+        0.9500105678319475
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.2618339115265476,
+            1.1645410895822161
+          ],
+          [
+            -2.3436466180959994,
+            1.1576390714455012
+          ],
+          [
+            1.949795507082649,
+            1.1911236348767282
+          ],
+          [
+            -0.12118189323276614,
+            -1.027461786282013
+          ],
+          [
+            -0.16636833760679265,
+            3.502058880482343
+          ],
+          [
+            1.3390352342530503,
+            -0.3743942682077421
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.0750032673910769,
+            -0.03209434282906076
+          ],
+          [
+            -0.008483966988126479,
+            -0.0387989992454405
+          ],
+          [
+            -0.008483966988127367,
+            -0.006271919685243876
+          ],
+          [
+            0.06913955844633614,
+            0.03858263087987268
+          ],
+          [
+            0.022831642920994377,
+            0.03858263087987224
+          ],
+          [
+            -0.03440254748801341,
+            0.07297582409593595
+          ]
+        ],
+        "worst_fit_axis_mm": 0.0750032673910769,
+        "worst_heldout_axis_mm": 0.07297582409593595,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.003231711316177115,
+      "mc_noise_mV": 0.003206205045908673,
+      "central_peak_mV": 0.07233661108373728,
+      "central_peak_over_noise": 22.383376485900467,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 81,
+      "three_peaks": 92,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 81,
+      "estimated_linear_noise_mV": 0.001355889095742942,
+      "mc_noise_mV": 0.0013955802727097877,
+      "central_peak_mV": 0.00815511957839325,
+      "central_peak_over_noise": 6.014591904306714,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 164,
+    "pack": 197,
+    "spread_Hz": 6681.90780818928,
+    "centre_Hz": 1523054.9574498492,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.3442065108781085,
+        "gx": 0.34078013301466,
+        "ga": 8.052815654512454,
+        "off_t": -0.18444460127340787,
+        "off_a": 1.169611347349409,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9515775312874887,
+        0.9376321613620433,
+        0.9523418896437499,
+        0.9662321956212763,
+        0.944547777316343,
+        0.9436873647229117
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.2609532011759896,
+            1.1614573697550743
+          ],
+          [
+            -2.3540773573435625,
+            1.1575651088752912
+          ],
+          [
+            1.967054012294778,
+            1.1970518674963064
+          ],
+          [
+            -0.10585144021542203,
+            -1.0153025260379334
+          ],
+          [
+            -0.15186445960862097,
+            3.49837758604548
+          ],
+          [
+            1.3475627159833226,
+            -0.3562672499359647
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.08127147790945041,
+            -0.03740607359918857
+          ],
+          [
+            -0.012599016768361615,
+            -0.04120030523407969
+          ],
+          [
+            -0.012599016768361615,
+            -0.0027080475600480547
+          ],
+          [
+            0.0766611767239159,
+            0.04065721319665805
+          ],
+          [
+            0.029808334722257412,
+            0.040657213196657604
+          ],
+          [
+            -0.0433971736868215,
+            0.08309423638884894
+          ]
+        ],
+        "worst_fit_axis_mm": 0.08127147790945041,
+        "worst_heldout_axis_mm": 0.08309423638884894,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.0032281415288056906,
+      "mc_noise_mV": 0.0032206358451365297,
+      "central_peak_mV": 0.06927185811575415,
+      "central_peak_over_noise": 21.45874259155624,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 82,
+      "three_peaks": 89,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 82,
+      "estimated_linear_noise_mV": 0.0013543913642633985,
+      "mc_noise_mV": 0.0013812689593488113,
+      "central_peak_mV": 0.007785193508535686,
+      "central_peak_over_noise": 5.748112188215076,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 195,
+    "pack": 159,
+    "spread_Hz": 7430.53889642423,
+    "centre_Hz": 1528673.7433034186,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.350890175785255,
+        "gx": 0.34113914721323274,
+        "ga": 8.103930492290306,
+        "off_t": -0.18556509783514163,
+        "off_a": 1.1606442974618953,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9442546569693787,
+        0.927837973452051,
+        0.94412804172079,
+        0.965499847277213,
+        0.9426013619942272,
+        0.9377086588363772
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.26670835654644265,
+            1.1585822318712853
+          ],
+          [
+            -2.356699943944543,
+            1.1523994634954189
+          ],
+          [
+            1.9689837671166213,
+            1.194244907345309
+          ],
+          [
+            -0.10828097249482371,
+            -1.0283069702449088
+          ],
+          [
+            -0.14944894986597576,
+            3.5140234967713138
+          ],
+          [
+            1.3416718136634262,
+            -0.3667225309363081
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.08572537257155016,
+            -0.03836535777429373
+          ],
+          [
+            -0.011623519270702154,
+            -0.04435439381016848
+          ],
+          [
+            -0.011623519270703042,
+            -0.003820145085535076
+          ],
+          [
+            0.07542383212980731,
+            0.04326994833499942
+          ],
+          [
+            0.03354857898314753,
+            0.04326994833499853
+          ],
+          [
+            -0.04971284330890002,
+            0.08412414291543224
+          ]
+        ],
+        "worst_fit_axis_mm": 0.08572537257155016,
+        "worst_heldout_axis_mm": 0.08412414291543224,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.003217108196279332,
+      "mc_noise_mV": 0.0031863742532261667,
+      "central_peak_mV": 0.06456556589482161,
+      "central_peak_over_noise": 20.069441857595383,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 78,
+      "three_peaks": 92,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 78,
+      "estimated_linear_noise_mV": 0.0013497622455709863,
+      "mc_noise_mV": 0.0014043930609597794,
+      "central_peak_mV": 0.007648295798582924,
+      "central_peak_over_noise": 5.666402230229433,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 225,
+    "pack": 115,
+    "spread_Hz": 8181.209503828315,
+    "centre_Hz": 1534222.0019876258,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.319795087151191,
+        "gx": 0.33946886923242464,
+        "ga": 8.051183805858521,
+        "off_t": -0.18402257361880192,
+        "off_a": 1.1719115856324684,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9538953835004139,
+        0.9370514095835536,
+        0.9539210188806446,
+        0.9688372528823371,
+        0.9493143498888428,
+        0.9500098315767682
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.25554353463442553,
+            1.1661634168170234
+          ],
+          [
+            -2.3430920899105088,
+            1.1687453222220854
+          ],
+          [
+            1.9614123038147606,
+            1.1912958444502404
+          ],
+          [
+            -0.09694346776069121,
+            -1.0146201799654981
+          ],
+          [
+            -0.16597636683500455,
+            3.4981452653564755
+          ],
+          [
+            1.3527167786265948,
+            -0.3645397692298801
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.07719020479780558,
+            -0.03488837975902159
+          ],
+          [
+            -0.011051110272584097,
+            -0.03237099127076126
+          ],
+          [
+            -0.011051110272584541,
+            -0.010383963802551577
+          ],
+          [
+            0.0849284110553183,
+            0.038821667416168104
+          ],
+          [
+            0.014364014287655269,
+            0.03882166741616766
+          ],
+          [
+            -0.03325057061744152,
+            0.07265780224161533
+          ]
+        ],
+        "worst_fit_axis_mm": 0.0849284110553183,
+        "worst_heldout_axis_mm": 0.07265780224161533,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.003229861780734977,
+      "mc_noise_mV": 0.0032007110394469303,
+      "central_peak_mV": 0.07081977031838892,
+      "central_peak_over_noise": 21.926563774587713,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 84,
+      "three_peaks": 92,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 84,
+      "estimated_linear_noise_mV": 0.0013551131090619437,
+      "mc_noise_mV": 0.0014032765592793272,
+      "central_peak_mV": 0.007980899040194271,
+      "central_peak_over_noise": 5.889470765815944,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 255,
+    "pack": 16,
+    "spread_Hz": 9213.27540939278,
+    "centre_Hz": 1534426.4466528853,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.2274042014413205,
+        "gx": 0.3345060770743248,
+        "ga": 8.092111341063328,
+        "off_t": -0.18147423052881256,
+        "off_a": 1.1648472701026693,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9492335961538352,
+        0.9181187186133752,
+        0.9445527593286112,
+        0.9698308744389715,
+        0.9458654682175945,
+        0.9478646103042764
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.25283857633588686,
+            1.1608811523844396
+          ],
+          [
+            -2.3032310041028814,
+            1.1652492622711987
+          ],
+          [
+            1.938344612977894,
+            1.1917014615548065
+          ],
+          [
+            -0.09377484626678323,
+            -1.0248344652170884
+          ],
+          [
+            -0.16320094915814687,
+            3.510871254614586
+          ],
+          [
+            1.3429408786065022,
+            -0.3740615347817505
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.08080795805175145,
+            -0.038699017547807024
+          ],
+          [
+            -0.007783284353700903,
+            -0.03446159900945123
+          ],
+          [
+            -0.007783284353701347,
+            -0.008800834392607149
+          ],
+          [
+            0.08419685984790963,
+            0.040980725474933255
+          ],
+          [
+            0.012177666911243279,
+            0.0409807254749337
+          ],
+          [
+            -0.02542556348325742,
+            0.07228290220031197
+          ]
+        ],
+        "worst_fit_axis_mm": 0.08419685984790963,
+        "worst_heldout_axis_mm": 0.07228290220031197,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.0032300595568450635,
+      "mc_noise_mV": 0.003254583931210697,
+      "central_peak_mV": 0.06738511386505601,
+      "central_peak_over_noise": 20.861879689572632,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 83,
+      "three_peaks": 95,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 83,
+      "estimated_linear_noise_mV": 0.0013551960875352134,
+      "mc_noise_mV": 0.0013492054972707088,
+      "central_peak_mV": 0.007904664823387161,
+      "central_peak_over_noise": 5.832856880338187,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 277,
+    "pack": 261,
+    "spread_Hz": 10387.51324985316,
+    "centre_Hz": 1531598.9424987393,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.358542703696683,
+        "gx": 0.34155020405305714,
+        "ga": 8.093140895911857,
+        "off_t": -0.18519122829186055,
+        "off_a": 1.1597451737731586,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9449106294742629,
+        0.9298784650205361,
+        0.9418786832809138,
+        0.9648578358087021,
+        0.937789216444732,
+        0.9380691258945445
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.2703418340735617,
+            1.1559264968128307
+          ],
+          [
+            -2.360851078193837,
+            1.1527109547029242
+          ],
+          [
+            1.9700448809803748,
+            1.1858226986690448
+          ],
+          [
+            -0.10865734722448749,
+            -1.0262055189466925
+          ],
+          [
+            -0.14160819226545232,
+            3.5100772762140933
+          ],
+          [
+            1.3361236967127748,
+            -0.3657030429480475
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.08946419662175911,
+            -0.03854598588254077
+          ],
+          [
+            -0.013329734108157965,
+            -0.04166492399166444
+          ],
+          [
+            -0.013329734108158409,
+            -0.009547950683397088
+          ],
+          [
+            0.07480013778898349,
+            0.04487943027880181
+          ],
+          [
+            0.04132352704909173,
+            0.04487943027880137
+          ],
+          [
+            -0.05736580356600718,
+            0.08553853942744771
+          ]
+        ],
+        "worst_fit_axis_mm": 0.08946419662175911,
+        "worst_heldout_axis_mm": 0.08553853942744771,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.003226447605181516,
+      "mc_noise_mV": 0.0032543214623683915,
+      "central_peak_mV": 0.06502388051499068,
+      "central_peak_over_noise": 20.15339731863785,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 82,
+      "three_peaks": 91,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 82,
+      "estimated_linear_noise_mV": 0.001353680665705782,
+      "mc_noise_mV": 0.0014000791263985048,
+      "central_peak_mV": 0.00793456296760354,
+      "central_peak_over_noise": 5.861473217885266,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 291,
+    "pack": 195,
+    "spread_Hz": 11512.479691661429,
+    "centre_Hz": 1537620.6785479672,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.3174680248356445,
+        "gx": 0.33934387068389604,
+        "ga": 8.113540881311216,
+        "off_t": -0.1850774772582103,
+        "off_a": 1.1601369958701264,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.9400608099798246,
+        0.9216944965098388,
+        0.9390542736374125,
+        0.9638465672568278,
+        0.9301591337229262,
+        0.932366671577471
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.26345530579272475,
+            1.155079253880539
+          ],
+          [
+            -2.3373273355349675,
+            1.1564802516897887
+          ],
+          [
+            1.9655920621859049,
+            1.1917051336290312
+          ],
+          [
+            -0.08735217556280134,
+            -1.0277778710773913
+          ],
+          [
+            -0.1824270941313168,
+            3.5199393108040544
+          ],
+          [
+            1.3555372072581007,
+            -0.3728499451073804
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.08432179294470918,
+            -0.042576577354447975
+          ],
+          [
+            -0.004983624467541414,
+            -0.04122108621149412
+          ],
+          [
+            -0.004983624467541414,
+            -0.007140365196088849
+          ],
+          [
+            0.09575449977461989,
+            0.04546901438101658
+          ],
+          [
+            -0.0014654578948276875,
+            0.04546901438101525
+          ],
+          [
+            -0.02880227259376511,
+            0.07912382601903034
+          ]
+        ],
+        "worst_fit_axis_mm": 0.09575449977461989,
+        "worst_heldout_axis_mm": 0.07912382601903034,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.0032317968472208953,
+      "mc_noise_mV": 0.003202092424939988,
+      "central_peak_mV": 0.06239115440160806,
+      "central_peak_over_noise": 19.30540728612314,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 83,
+      "three_peaks": 89,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 83,
+      "estimated_linear_noise_mV": 0.0013559249809437731,
+      "mc_noise_mV": 0.0013977481245534625,
+      "central_peak_mV": 0.008056709470831218,
+      "central_peak_over_noise": 5.94185488434873,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  },
+  {
+    "rank": 299,
+    "pack": 297,
+    "spread_Hz": 15634.97746341722,
+    "centre_Hz": 1533931.0248913637,
+    "calibration": {
+      "origin": "simulated",
+      "cal": {
+        "gt": -6.241261410186372,
+        "gx": 0.33525041940165184,
+        "ga": 8.045613425661715,
+        "off_t": -0.1782259205386882,
+        "off_a": 1.1691902358054087,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "scores": [
+        0.941187026745214,
+        0.9170438327624615,
+        0.9327178301268084,
+        0.9558089651917997,
+        0.9191348328079576,
+        0.901155418081337
+      ],
+      "check": {
+        "measured_yz_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            -2.2,
+            0.0
+          ],
+          [
+            2.2,
+            0.0
+          ],
+          [
+            0.0,
+            -2.2
+          ],
+          [
+            0.0,
+            2.2
+          ],
+          [
+            1.6,
+            -1.6
+          ]
+        ],
+        "nominal_encoding_yz_mm": [
+          [
+            -0.2662026292520381,
+            1.152125704072415
+          ],
+          [
+            -2.3187328071297406,
+            1.1354719200460417
+          ],
+          [
+            1.9322811564646922,
+            1.2234660455919761
+          ],
+          [
+            -0.12905974796691766,
+            -1.0145404833372957
+          ],
+          [
+            -0.07924151403012718,
+            3.495102710664175
+          ],
+          [
+            1.274094452645886,
+            -0.31202228201430704
+          ]
+        ],
+        "residual_mm": [
+          [
+            -0.0973063592279455,
+            -0.04507622504250475
+          ],
+          [
+            -0.021771924385873387,
+            -0.06132510473514041
+          ],
+          [
+            -0.02177192438587383,
+            0.024529614972421676
+          ],
+          [
+            0.04464299281424411,
+            0.040935857402610853
+          ],
+          [
+            0.09620721518544845,
+            0.04093585740261041
+          ],
+          [
+            -0.10302621373994225,
+            0.1263736964610911
+          ]
+        ],
+        "worst_fit_axis_mm": 0.0973063592279455,
+        "worst_heldout_axis_mm": 0.1263736964610911,
+        "prescribed_limit_mm": 0.25,
+        "fit_placements": 5,
+        "holdouts": 1
+      },
+      "description": "Five translated 2 mm bores for the fit and a sixth independent placement. Same hardware model. No position measurement errors. Noise seeds 521 through 526."
+    },
+    "detail": {
+      "trials": 96,
+      "separated": 96,
+      "three_peaks": 96,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 96,
+      "estimated_linear_noise_mV": 0.003229562830838364,
+      "mc_noise_mV": 0.003157721702260954,
+      "central_peak_mV": 0.06215388852820892,
+      "central_peak_over_noise": 19.245294729898276,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    },
+    "volume": {
+      "trials": 96,
+      "separated": 76,
+      "three_peaks": 93,
+      "any_low_reference_estimate": 0,
+      "pass_and_reference": 76,
+      "estimated_linear_noise_mV": 0.001354987682355987,
+      "mc_noise_mV": 0.0014237800233848981,
+      "central_peak_mV": 0.007917492957329303,
+      "central_peak_over_noise": 5.843221352066278,
+      "seed": 71345,
+      "input": {
+        "rough": true,
+        "carrier_error": 155.0,
+        "width": 41,
+        "b1": 1.0,
+        "tscale": 1.0,
+        "ascale": 1.0,
+        "roll_deg": 0.0,
+        "motor_error": 0.0,
+        "y_mm": -0.26,
+        "z_mm": 0.15,
+        "span": 240,
+        "residual": true,
+        "tr_offset": 0.0,
+        "rf_scale": 0.94,
+        "tip_us": 0,
+        "rf_relax": true,
+        "reset": true
+      },
+      "noise_scale": 1.0,
+      "liquid_length_mm": 8.0
+    }
+  }
+]

@@ -1,0 +1,2 @@
+ref,code,model,catalog,x_mm,y_mm,ccw_deg,kicad_x_mm,kicad_y_mm,kicad_ccw_deg,correction_deg,rms_centre_mm,max_centre_mm,min_rect_overlap_vs_smaller,next_best_rms_mm
+J1,C144395,B4B-XH-A(LF)(SN),CONN-TH_B4B-XH-A-LF-SN,150.0,-41.0,180,146.25,-41.0,0,-180,0.0,0.0,1.0,3.95285

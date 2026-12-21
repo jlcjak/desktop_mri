@@ -1,0 +1,5 @@
+ref,code,catalog_pin,net,board_x,board_y,board_w,board_h,catalog_x,catalog_y,catalog_w,catalog_h,delta_mm,rect_overlap_vs_smaller
+J1,C144395,1,T_IN,146.25,-41,1.7,1.95,146.25,-41.0,1.7,1.7,0.0,1.0
+J1,C144395,2,T_OUT,148.75,-41,1.7,1.95,148.75,-41.0,1.7,1.7,0.0,1.0
+J1,C144395,3,A_IN,151.25,-41,1.7,1.95,151.25,-41.0,1.7,1.7,0.0,1.0
+J1,C144395,4,A_OUT,153.75,-41,1.7,1.95,153.75,-41.0,1.7,1.7,0.0,1.0

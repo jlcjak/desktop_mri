@@ -1,0 +1,557 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desktop MRI · Assembly</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e2e;--mid:#486462;--line:#d5dfd9;--a:#006556;--wash:#e5efeb;--bg:#f4f6f3}
+html{color:var(--ink);background:var(--bg);font:15px/1.49 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+body,figure,h1,h2,p{margin:0}
+main{width:min(1500px,94%);margin:auto;padding:21px 0 34px}
+header,.flex,.bar,nav,footer,.controls{display:flex;align-items:center;gap:12px}
+header{padding-bottom:18px;border-bottom:1px solid var(--line);font-size:20px;letter-spacing:-.7px;gap:12px}
+header strong{font-weight:680}
+header span,.muted{color:var(--mid)}
+header em{font-size:12px;line-height:1;font-family:ui-monospace,monospace;font-style:normal;font-weight:650;letter-spacing:.065em;margin-left:auto;color:var(--a);background:#dfece7;padding:9px 13px;border-radius:4px}
+.logo{width:37px;height:37px;fill:none;stroke:var(--a);stroke-width:2}
+button,input,select{font:inherit;color:inherit;accent-color:var(--a)}
+button,select{cursor:pointer;border:0;border-radius:7px;background:white;min-height:36px;font-weight:550;padding:7px 12px;transition:background .15s}
+button:hover{background:#edf5ee}select{border:1px solid var(--line);font-size:14px}
+button:focus-visible,canvas:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d87b30;outline-offset:3px}
+button[aria-pressed=true],button.on{color:white;background:#143232}button[disabled]{opacity:.42;cursor:default}
+.bar{margin:21px 0;justify-content:space-between;flex-wrap:wrap}
+nav{flex-wrap:wrap;gap:4px;background:#e6eeea;border-radius:9px;padding:4px}
+nav button{font-size:14px;background:none;padding:7px 15px}
+.bar .flex{gap:7px;flex-wrap:wrap}
+.bar .flex button{border:1px solid var(--line);font-size:13px;font-weight:600;min-height:37px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(270px,23%,335px);gap:18px;align-items:stretch}
+.panel{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.stage{position:relative;min-width:0;background:#e8ebe6;isolation:isolate;border-bottom:1px solid var(--line);flex:1}
+#drawing{width:100%;height:100%;display:block;position:absolute;inset:0;touch-action:none;cursor:grab}
+#drawing:active{cursor:grabbing}
+#view{display:flex;flex-direction:column;min-height:clamp(530px,71vh,836px)}
+#loadmsg{position:absolute;inset:0;z-index:2;display:grid;place-items:center;padding:22px;text-align:center;background:var(--wash);font-weight:550}
+#loadmsg[hidden]{display:none}
+.guide{position:absolute;top:17px;left:20px;font-size:12px;pointer-events:none;color:#405c58;letter-spacing:.01em}
+#overlay{position:absolute;bottom:15px;left:16px;border:1px solid #c9d6ce;background:#f9fbf8e6;border-radius:8px;display:flex;align-items:center;gap:9px;padding:7px 10px;font-size:12px;font-weight:560}
+#overlay strong{color:var(--a);font-feature-settings:'tnum'}
+.tool{display:flex;gap:4px;position:absolute;right:13px;top:12px}
+.tool button{font-size:20px;font-weight:400;padding:0;width:36px;height:36px;line-height:1}
+#axis{width:95px;height:95px;bottom:10px;right:10px;position:absolute;pointer-events:none}
+.controls{margin:17px 19px;min-height:40px}
+.controls button{min-width:91px}
+#progress{width:100%;min-width:54px;height:26px;margin:0}
+#clock{font-feature-settings:'tnum';min-width:53px;font-weight:600;color:var(--mid);font-size:13px;text-align:center}
+#play{background:var(--a);color:white}
+#rate{font-size:13px}
+aside{padding:22px;display:flex;flex-direction:column;gap:20px}
+h1{font-size:clamp(24px,2.1vw,32px);font-weight:610;letter-spacing:-.045em;line-height:1.13}
+h2{font-size:17px;line-height:1.21;letter-spacing:-.02em}
+.small{font-size:12px;letter-spacing:.095em;color:var(--a);font-weight:650;text-transform:uppercase}
+p{font-size:14px;color:var(--mid);margin-top:9px}
+section+section{padding-top:18px;border-top:1px solid var(--line)}
+section:last-child{margin-top:auto}
+.selectline{display:flex;flex-direction:column;gap:13px}
+.selectline label{font-size:13px;color:var(--mid);font-weight:600}
+.selectline select{width:100%;margin-top:6px;max-width:100%}
+#name{font-size:18px;display:block;margin-top:8px}
+#size{letter-spacing:0;font:500 12px/1.5 ui-monospace,monospace;margin-top:8px;color:var(--a);overflow-wrap:anywhere}
+#stat{font-size:13px;margin:7px 0 0}
+#jump{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}
+#jump button{border:1px solid var(--line);font-size:13px;min-height:31px;padding:6px 10px}
+#modeNote{font-size:12px;color:var(--mid)}
+#detail{background:#edf4f0;border-radius:9px;padding:13px}
+#viewtitle{margin-top:6px}
+footer{justify-content:space-between;flex-wrap:wrap;font-size:12px;color:var(--mid);margin:18px 3px 4px}
+a{color:var(--a);font-weight:600}
+[hidden]{display:none!important}
+@media (max-width:980px){
+ .layout{display:block}#view{min-height:0}#drawing{position:static;height:clamp(340px,59vw,580px)}
+ aside{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+ section+section{border:0;padding:0}section:last-child{grid-column:span 2}nav{width:100%}nav button{flex-grow:1}.bar{gap:10px}
+}
+@media (max-width:600px){
+ main{padding-top:13px;width:94%}header{font-size:16px;gap:8px;padding-bottom:12px}header em{font-size:10px;letter-spacing:.02em;padding:8px}
+ .logo{width:26px;height:26px}.bar{margin:14px 0}nav button{font-size:13px;padding:5px 8px;min-height:33px}
+ aside{display:flex;padding:17px;gap:17px}section+section{padding-top:12px;border-top:1px solid var(--line)}
+ .controls{gap:8px;margin:10px}.controls button{min-width:60px;font-size:13px}#rate{font-size:12px;padding:4px;max-width:69px}
+ #clock{min-width:47px;font-size:12px}#axis{width:64px;height:64px}
+ .guide{font-size:11px;top:14px;left:11px;max-width:160px}.tool button{width:30px;height:30px;min-height:30px}
+ #overlay{font-size:11px;bottom:10px;left:10px;padding:6px}.bar .flex button{font-size:12px;padding:5px 9px}
+}
+</style></head>
+<body><main>
+<header><svg class="logo" viewBox="0 0 38 38" aria-hidden="true"><g transform="rotate(32 19 19)"><ellipse cx="11" cy="19" rx="6.8" ry="15"/><ellipse cx="19" cy="19" rx="6.8" ry="15"/><ellipse cx="27" cy="19" rx="6.8" ry="15"/></g></svg><strong>Desktop MRI</strong><span>/</span><span>Assembly</span><em>SIMULATION</em></header>
+<div class="bar"><nav id="views" aria-label="Assembly view"></nav><div class="flex">
+<button id="cover" aria-pressed="false">See inside</button><button id="wire" aria-pressed="true">Leads</button><button id="home">Reset view</button></div></div>
+<div class="layout">
+<figure class="panel" id="view">
+<div class="stage">
+<canvas id="drawing" width="1150" height="760" tabindex="0" aria-label="Interactive desktop MRI model. Drag or use arrow keys to rotate. Use plus and minus to zoom."></canvas>
+<div id="loadmsg" role="status">Preparing the part meshes…</div>
+<div class="guide">Drag to orbit · Select a part to inspect it</div>
+<div class="tool"><button title="Zoom out" aria-label="Zoom out" id="minus">−</button><button title="Zoom in" aria-label="Zoom in" id="plus">+</button></div>
+<svg id="axis" viewBox="-50 -50 100 100" aria-label="Axes"></svg>
+<div id="overlay"><span id="phase">Indexing</span><strong id="degrees"></strong></div>
+</div>
+<div class="controls"><button id="play">Play</button><input id="progress" type="range" min="0" max="15" step=".001" value="0" aria-label="Motion, seconds"><output for="progress" id="clock">0.00 s</output><select id="rate" aria-label="Playback speed"><option value=".25">0.25×</option><option value=".5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option></select></div>
+</figure>
+<aside class="panel"><section>
+<div class="small" id="chapter"></div><h1 id="viewtitle"></h1><p id="lead"></p>
+<div id="jump"></div></section>
+<section class="selectline"><label>Inspect a part<select id="parts"></select></label>
+<div id="detail"><div class="small" id="ref"></div><strong id="name"></strong><p id="stat"></p><div id="size"></div></div></section>
+<section><h2 id="tip"></h2><p id="modeNote"></p></section></aside>
+</div>
+<footer><span>CAD-based display · Visual separation is for inspection only · All dimensions in mm</span><span><a href="build/build-guide.pdf">Build guide</a> &nbsp; / &nbsp; <a href="scan-lab.html">Scan lab</a></span></footer>
+</main><script>
+"use strict";
+const $=id=>document.getElementById(id);
+const set=(key,v)=>$(key).textContent=v;
+const source=/*HEADER*/{};
+const encoded='__COMPRESSED__';
+
+const sceneList=[
+ ['Whole machine','Desktop scanner','The motor turns the specimen in small steps. The magnets, RF coil and two gradient boards stay still. Each reading starts after the motor settles.','What you are seeing','The 15-second tour uses simulated mechanical angles. Real scans pause for many RF shots at each angle.',['Side','Front','Above'],[14,17,0,0,-18,465,310]],
+ ['Drive','Motor and barrel','The two pins on the coupling engage the sample barrel. Drag the timeline to see the shaft, coupling and barrel take up the small gaps between them.','Before powering','The drive pins must slide freely in the flange. Line the bearings only after a dry fit. Verify the actual step count with a complete revolution.',['Side','Rear','Front'],[-18,13,-50,0,-4,300,155]],
+ ['Magnets','Four stationary trays','The two end trays carry magnets closer to the axis. The inner trays have a larger pocket radius. All four lids face the cap.','Check the poles','With lids off, orange marks north and blue marks south. Verify each pole and the field direction using the full-size templates. A reversed tray still fits the rods.',['Front','Side','Above'],[55,18,0,0,0,300,215]],
+ ['Coils','RF and gradients','The copper solenoid sends the RF pulse and receives the echo. Each of the two flat boards carries a transverse winding and a separate axial winding.','Depth encoding','The motor provides angles. The axial current pulse supplies depth information. Without axial encoding each result integrates through the sensitive depth.',['Front','Side','Above'],[38,31,0,0,0,218,162]],
+ ['Loading','The split carrier','Place the specimen between the two matching inserts, slide them into the barrel and fit the cap. The loading moves are manual. The drive starts only after the cap is on.','Fit check','This illustrative succulent fits inside the 15.8 mm channel. Check actual clearance and retention. Keep the system unpowered while loading.',['Side','Above','Front'],[12,25,76,0,14,349,166]],
+ ['Electronics','The USB console','The RP2040 times the pulses and digitizer. The three receiver stages sit between the RF terminal and the ADC. The same board drives the motor and gradients.','Through-hole parts included','The display exposes the copper through a simplified mask. Keep the cover fitted during a powered measurement. Check the actual placement preview before fabrication.',['Above','Side','Front'],[90,75,120,18,-84,192,132]]
+];
+const parts={
+ base:['Plywood base','210 × 360 × 12. Drill the six pilots from the top and the four nut counterbores from below.'],
+ stand:['Bore frame','Two identical frames face each other. The seats locate the stationary former and the through holes guide the barrel.'],
+ motor_plate:['Motor bridge','Supports the geared motor on the four long sleeves. The shaft is centred on the bore.'],
+ bridge_sleeve:['Bridge sleeve','68.8 long. Match all four lengths to keep the motor shaft parallel to the bore.'],
+ outer_spacer:['Outer spacer','14.4 long. These spacers set the separation between an end and an inner tray.'],
+ middle_spacer:['Middle spacer','11 long. Four identical spacers separate the inner trays.'],
+ carrier_end:['End tray','16 pockets on a 48.04 mm radius. Lid faces the sample end of the machine.'],
+ carrier_centre:['Inner tray','16 pockets on a 54.45 mm radius. Pocket orientation sets the magnetic axis, but you must still choose the correct pole.'],
+ retainer:['Retaining lid','2 mm thick. Captures one tray of 16 cubes. The lid side always faces the sample cap.'],
+ core_cube:['Neodymium cube','10 mm on a side. Mark the north face and follow the pole template before fitting the lid.'],
+ tie_rod:['Brass tie rod','M4 × 0.7 mm. Four rods hold the stack together. Verify the dry length before installing magnets.'],
+ m4_nut:['Brass nut','Use a flat brass washer under each nut. Check thread engagement without crushing the parts.'],
+ washer:['Brass washer','One under each M4 nut. Check the actual thickness in the dry stack.'],
+ motor:['Motor',''],
+ stepper:['28BYJ-48','5 V unipolar gearmotor with five leads. The console replaces the included driver board.'],
+ spindle:['Output shaft','The two flats engage the drive socket. The mechanism has no encoder.'],
+ drive:['Drive coupling','Two 4.4 mm drive pins engage the barrel flange. The clearance allows alignment error and introduces some angular play.'],
+ rotor:['Sample barrel','23.6 mm outside diameter, 20.4 mm inside. The flange is at the motor end.'],
+ cap:['Front cap','A removable friction fit locates the barrel. There is a small index mark on its face.'],
+ caddy:['Split insert','Two identical halves hold the specimen. Match the small side holes to centre the specimen in the coil.'],
+ former:['RF former','A stationary 30 mm winding surface and 26.2 mm bore. The two ribs locate the winding.'],
+ solenoid:['Transmit and receive coil','16 turns of 0.8 mm enamelled wire at 1.6 mm pitch. Connect the two ends to J6.'],
+ board_post:['Board spacer','8 mm high. Four support the console on the plywood.'],
+ nylon_20:['M3 × 20 nylon screw','Through the console and spacer, into the counterbored nut under the base.'],
+ nylon_12:['M3 × 12 nylon screw','One through each motor mounting tab and the motor bridge.'],
+ m3_nut:['M3 nylon nut','For the board or motor mount. Keep steel out of the magnet area.'],
+ wood_screw:['Brass wood screw','3 × 16 countersunk. Four retain the frames and two hold the coil terminal guard.'],
+ rf_guard:['RF terminal guard','An insulating cover over the tuning links and coil terminals. It provides no RF shielding or interlock.'],
+ console:['Two-layer console','150 × 90 PCB. USB data and logic power at J1. External regulated 5 V at J2. 152 fitted parts in the assembly list.'],
+ gradient:['Two-layer gradient plate','62 × 130 PCB. The other side uses a second copy, turned 180° around the bore. Keep the plugs facing outward.'],
+ optical:['Illustrative specimen','A synthetic thick leaf from the motion study. Its proxy surface is simplified for the browser.'],
+ dressing:['Cable route','Centreline fit is calculated on the imported hardware. Check both housing orientation and continuity.']
+};
+const extra={
+ G1:'To J3. Pins 1 and 2 carry T. Pins 3 and 4 carry A.',
+ G2:'To J4. Its traces are identical to the first plate. Keep the cable straight through.',
+ SEND:'Connect to J6 pin 1, facing the RF winding.',
+ TANK:'Connect to J6 pin 2. Route the tails close together.',
+ 'G1 lead':'Short route to J3, about 155.5 mm.',
+ 'G2 lead':'Short route to J4, about 164.9 mm.',
+ 'motor lead':'5-pin cable to J5 with pin 5 to the winding common. Keep it away from the RF leads.'
+};
+const camera=$('drawing'),nodes=source.nodes;
+let gl,prog,ao,vbo,ebo,vao,fb,ct,dt,idx=0,mode=0,selected='',timer=0,rate=1,playing=false,angle=0,pitch=0,zoom=1,wire=true,cut=false,origin,fit,axes,offset,request=0,prev=0;
+const pi=Math.PI,cos=Math.cos,sin=Math.sin,radians=x=>x*pi/180,clamp=(x,l,h)=>Math.max(l,Math.min(x,h)),mix=(a,b,t)=>a+(b-a)*t;
+const vec=(a,b,t)=>a.map((v,i)=>mix(v,b[i],t));
+function openAngles(t){
+ let i=clamp(Math.floor(t*100),0,1499);
+ return vec(source.angles[i],source.angles[i+1],t*100-i)
+}
+function offsetAt(t){
+ const ease=(a,b)=>{let x=clamp((t-a)/(b-a),0,1);return x*x*x*(10+x*(6*x-15))};
+ const base=136*(1-ease(3.8,7.36)),up=31*(1-ease(2.14,3.70)),side=17*(1-ease(1.58,2.96));
+ return {INSERT1:[base,side,up],INSERT2:[base,0,0],LEAF:[base,0,12*(1-ease(.54,1.95))],CAP:[base+23*(1-ease(7.48,8.80)),0,0]}
+}
+const groups=['base','studs','spacers','ring1','ring2','ring3','ring4','stand','guard','motor','rotating','rf','controller','gradients','plant','harness'];
+function show(n){
+ let g=n.group,k=n.part;
+ if(g==='harness'&&!wire)return false;
+ if(mode===0){
+   if(!cut)return g!=='plant';
+   return !g.startsWith('ring')&&!['studs','spacers','guard','stand','plant'].includes(g)&&n.ref!=='G2'&&n.ref!=='G2 lead'&&k!=='former';
+ }
+ if(mode===1)return (g==='motor'||g==='rotating'||(!cut&&g==='stand')||n.ref==='motor lead');
+ if(mode===2)return g.startsWith('ring')&&(!cut||k!=='retainer');
+ if(mode===3)return (g==='rf'||g==='gradients'||['TANK','SEND','G1 lead','G2 lead'].includes(n.ref))&&(!cut||!['gradient','former','dressing'].includes(k));
+ if(mode===4)return ['plant','rotating'].includes(g)&&(!cut||!['rotor','cap'].includes(k))&&k!=='drive'&&k!=='tape';
+ return g==='controller'||(!cut&&g==='guard')||n.ref==='SEND'||n.ref==='TANK';
+}
+
+const vertexCode=`#version 300 es
+layout(location=0) in vec3 position;
+layout(location=1) in vec3 normal;
+layout(location=2) in vec3 colour;
+uniform mat3 basis;
+uniform vec3 centre,delta;
+uniform vec2 aspect;
+uniform float angle;
+out vec3 eyeNormal,albedo,loc;
+vec3 around(vec3 p){
+ float s=sin(angle),c=cos(angle);
+ return vec3(p.x,p.y*c-p.z*s,p.z*c+p.y*s);
+}
+void main(){
+ vec3 p=around(position/140.+delta);
+ loc=p;
+ vec3 v=basis*(p-centre);
+ gl_Position=vec4(aspect*v.xy,-v.z/730.,1.);
+ eyeNormal=basis*around(normal);
+ albedo=colour;
+}`;
+const fragmentCode=`#version 300 es
+precision highp float;
+in vec3 eyeNormal,albedo,loc;
+uniform float id,kind,highlight;
+uniform vec4 pole;
+layout(location=0) out vec4 fragment;
+void main(){
+ vec3 n=normalize(eyeNormal);
+ if(n.z<0.)n=-n;
+ vec3 v=vec3(0.,0.,1.);
+ vec3 L=normalize(vec3(-.48,.78,.62));
+ float key=clamp(dot(n,L),0.,1.);
+ float fill=clamp(.17+dot(n,normalize(vec3(.86,.43,-.35))),0.,1.);
+ float diffuse=.57+.48*key+.12*fill+.088*n.y;
+ float spec=pow(max(0.,dot(n,normalize(v+L))),(kind==2.||kind==6.)?38.:17.);
+ float rim=pow(1.-clamp(n.z,0.,1.),3.);
+ vec3 color=albedo;
+ if(kind==1.){
+    float grain=sin(.4*loc.y+2.55*sin(.032*loc.x+loc.y*.05)+.3*sin(loc.y*1.12));
+    color+=vec3(.034,.031,.023)*grain+vec3(.018)*cos(.78*loc.y+sin(.055*loc.x));
+    if(loc.z< -96.6)color*=.93+.09*sin(loc.z*4.);
+ }
+ if(kind==5. && abs(color.r-.827)<.03 && abs(color.g-.588)<.04 && color.b<.4){
+    color=vec3(.123,.387,.302);
+ }
+ if(kind==6.){
+    float d=dot(loc.yz-pole.xy,pole.zw);
+    if(d>2.65)color=vec3(.88,.38,.16);
+    if(d< -2.65)color=vec3(.18,.42,.55);
+ }
+ if(kind==4.){
+    float veins=sin(5.*loc.x+3.45*abs(loc.y)+sin(loc.x*.71));
+    color+=.048*veins+.18*exp(-loc.y*loc.y*4.);
+ }
+ color*=diffuse;
+ color+=vec3(1.,.992,.96)*(((kind==2.||kind==6.)?.24:.08)*spec+rim*((kind==2.||kind==6.)?.14:.064));
+ if(kind==2.)color+=.051*sin(8.*n.x+4.*n.y);
+ color=mix(color,vec3(.95,.50,.19)*(.84+.19*key),highlight*.65);
+ fragment=vec4(color,id/255.);
+}`;
+const postVertex=`#version 300 es
+out vec2 uv;
+void main(){
+ vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);
+ uv=p;gl_Position=vec4(p*2.-1.,0.,1.);
+}`;
+const postFragment=`#version 300 es
+precision highp float;
+uniform highp sampler2D col,depth;
+uniform vec2 pix;
+uniform float mm;
+uniform float ground;
+in vec2 uv;
+out vec4 fragColor;
+vec3 sky(vec2 a){
+ vec2 p=a-.5;
+ float l=.988-.12*dot(p,p)+.018*p.y;
+ vec3 base=vec3(.955,.969,.949)*l;
+ vec2 shadow=(a-vec2(.5,.238))*vec2(2.35,7.4);
+ float k=exp(-dot(shadow,shadow)*1.5);
+ return base*(1.-ground*.21*k);
+}
+vec3 sh(vec2 a){
+ vec4 p=texture(col,a);
+ if(p.a==0.)return sky(a);
+ return p.rgb;
+}
+void main(){
+ vec4 raw=texture(col,uv);
+ vec3 c=raw.rgb;
+ if(raw.a==0.){c=sky(uv);}
+ else{
+  float d=texture(depth,uv).r;
+  float blocked=0.;
+  float edge=0.;
+  float noise=fract(52.982*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))*6.283;
+  vec2 rot=vec2(cos(noise),sin(noise));
+  for(int i=0;i<16;++i){
+   float radius=.6+float(i*i)*.052;
+   vec2 ofs=rot*radius*pix;
+   float t=(d-texture(depth,uv+ofs).r)*1460.;
+   blocked+=smoothstep(.35,2.1,t/(.16+mm*radius))*(1.-smoothstep(8.,24.,t));
+   if(i<5)edge+=step(.9,abs(raw.a-texture(col,uv+ofs).a)*255.);
+   rot=mat2(-.73737,.67549,-.67549,-.73737)*rot;
+  }
+  c*=1.-.023*blocked-.016*edge;
+ }
+ vec3 neighbours=sh(uv+vec2(pix.x,0.))+sh(uv-vec2(pix.x,0.))+sh(uv+vec2(0.,pix.y))+sh(uv-vec2(0.,pix.y));
+ float a=clamp(length(c-neighbours*.25)*.21,.016,.083);
+ fragColor=vec4(c*(1.-4.*a)+neighbours*a,1.);
+}`;
+function shader(v,f){
+ let p=gl.createProgram();
+ function attach(kind,text){
+   let s=gl.createShader(kind);gl.shaderSource(s,text);gl.compileShader(s);
+   if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));
+   gl.attachShader(p,s);gl.deleteShader(s)
+ }
+ attach(gl.VERTEX_SHADER,v);attach(gl.FRAGMENT_SHADER,f);gl.linkProgram(p);
+ if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(p));
+ return new Proxy({p},{get(obj,k){return k in obj?obj[k]:obj[k]=gl.getUniformLocation(p,k)}})
+}
+function texture(kind,format,type,w,h){
+ let t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);
+ gl.texImage2D(gl.TEXTURE_2D,0,kind,w,h,0,format,type,null);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);
+ gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+ return t
+}
+function size(){
+ const r=camera.getBoundingClientRect(),ratio=Math.min(1.7,2100/r.width,Math.max(1,window.devicePixelRatio));
+ let w=Math.max(2,Math.round(r.width*ratio)),h=Math.max(2,Math.round(r.height*ratio));
+ if(fb&&w===camera.width&&h===camera.height)return;
+ camera.width=w;camera.height=h;
+ if(fb){gl.deleteTexture(ct);gl.deleteTexture(dt);gl.deleteFramebuffer(fb)}
+ gl.activeTexture(gl.TEXTURE0);ct=texture(gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,w,h);
+ gl.activeTexture(gl.TEXTURE1);dt=texture(gl.DEPTH_COMPONENT24,gl.DEPTH_COMPONENT,gl.UNSIGNED_INT,w,h);
+ fb=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,fb);
+ gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,ct,0);
+ gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.TEXTURE_2D,dt,0);
+ if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('Display buffer unavailable');
+ gl.bindFramebuffer(gl.FRAMEBUFFER,null)
+}
+async function graphics(){
+ gl=camera.getContext('webgl2',{alpha:false,antialias:false,preserveDrawingBuffer:true});
+ if(!gl)throw Error('Open in a browser with WebGL 2 enabled.');
+ prog=shader(vertexCode,fragmentCode);
+ ao=shader(postVertex,postFragment);
+ const packed=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));
+ const bytes=await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer();
+ if(bytes.byteLength!==12*source.n+12*source.triangles)throw Error('Truncated display geometry');
+ if(crypto.subtle){
+    const sha=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(x=>x.toString(16).padStart(2,'0')).join('');
+    if(sha!==source.packet_sha256)throw Error('Display geometry failed verification');
+ }
+ vao=gl.createVertexArray();gl.bindVertexArray(vao);
+ vbo=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,vbo);gl.bufferData(gl.ARRAY_BUFFER,new Uint8Array(bytes,0,source.n*12),gl.STATIC_DRAW);
+ for(let [i,type,off]of [[0,gl.SHORT,0],[1,gl.BYTE,6],[2,gl.UNSIGNED_BYTE,9]]){
+   gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,3,type,!!i,12,off)
+ }
+ ebo=gl.createBuffer();gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,ebo);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint32Array(bytes,source.n*12),gl.STATIC_DRAW);
+ gl.bindVertexArray(null);gl.disable(gl.DITHER);size();
+}
+
+const metallic=['washer','m4_nut','core_cube','spindle','stepper','tie_rod','solenoid','wood_screw'];
+function translation(s,lift){
+  if(mode===2)return [(Number(s.group.slice(-1))-2.5)*timer*2.7+(s.part==='retainer'?timer*1.1:0),0,0];
+  if(mode===3&&s.part==='gradient')return [0,(s.ref==='G1'?1:-1)*timer*3.0,0];
+  if(mode===5&&s.group==='guard')return [0,0,timer*2.1];
+  return lift[s.ref]||[0,0,0]
+}
+function position(t,lift){
+ const ca=cos(angle),sa=sin(angle),ce=cos(pitch),se=sin(pitch);
+ axes=[ca,-sa*se,sa*ce,sa,ca*se,-ca*ce,0,ce,se];
+ const r=camera.width/camera.height;
+ const low=[Infinity,Infinity],high=[-Infinity,-Infinity];
+ for(let s of nodes){
+   if(!show(s))continue;
+   const d=translation(s,lift);
+   for(let j=0;j<2;j++){
+    let b=0,h=0;
+    for(let i=0;i<3;i++){
+     let u=axes[i*3+j]*(s.low[i]+d[i]),v=axes[i*3+j]*(s.high[i]+d[i]);
+     b+=Math.min(u,v);h+=Math.max(u,v);
+    }
+    low[j]=Math.min(low[j],b);high[j]=Math.max(high[j],h)
+   }
+ }
+ const mx=.5*(low[0]+high[0]),my=.5*(low[1]+high[1]);
+ origin=[0,3,6].map(k=>mx*axes[k]+my*axes[k+1]);
+ const x=high[0]-low[0],y=high[1]-low[1],margin=mode===0?1.20:1.16;
+ fit=Math.max(x*margin,y*r*(camera.clientHeight<390?1.5:1.31),68)/zoom
+}
+function draw(){
+ if(!gl||!fb)return;
+ $('play').parentElement.hidden=(mode===5&&cut||mode===3&&cut);
+ if(mode===5&&cut||mode===3&&cut){$('overlay').hidden=true}else{$('overlay').hidden=false}
+ size();
+ let w=camera.width,h=camera.height;
+ const lift=mode===4?offsetAt(timer):{};position(timer,lift);
+ gl.viewport(0,0,w,h);
+ gl.bindFramebuffer(gl.FRAMEBUFFER,fb);gl.enable(gl.DEPTH_TEST);
+ gl.clearColor(0,0,0,0);gl.clear(gl.DEPTH_BUFFER_BIT|gl.COLOR_BUFFER_BIT);
+ gl.useProgram(prog.p);gl.bindVertexArray(vao);
+ gl.uniformMatrix3fv(prog.basis,false,axes);
+ gl.uniform3fv(prog.centre,origin);gl.uniform2f(prog.aspect,2/fit,2*w/(fit*h));
+ let phaseTime=mode===4?Math.max(0,timer-9):timer;
+ let [shaft,drive,barrel]=openAngles(phaseTime);
+ let turn={shaft,drive,barrel,fixed:0},visible=0;
+ nodes.forEach((s,i)=>{
+  if(!show(s))return;
+  let d=translation(s,lift);
+  if(mode===2&&s.part==='core_cube'){
+   let theta=(Number(s.ref.slice(1))-1)*Math.PI/4;
+   gl.uniform4f(prog.pole,.5*(s.low[1]+s.high[1]),.5*(s.low[2]+s.high[2]),Math.cos(theta),Math.sin(theta))
+  }
+  gl.uniform3fv(prog.delta,d);gl.uniform1f(prog.angle,turn[s.motion]||0);
+  gl.uniform1f(prog.id,i+1);gl.uniform1f(prog.kind,s.part==='console'?5:s.part==='core_cube'&&mode===2?6:s.part==='base'?1:s.part==='optical'?4:metallic.includes(s.part)?2:0);
+  gl.uniform1f(prog.highlight,s.ref===selected?1:0);
+  gl.drawElements(gl.TRIANGLES,s.n,gl.UNSIGNED_INT,s.first*4);visible++
+ });
+ gl.bindVertexArray(null);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.disable(gl.DEPTH_TEST);
+ gl.useProgram(ao.p);gl.uniform1i(ao.col,0);gl.uniform1i(ao.depth,1);
+ gl.uniform2f(ao.pix,1/w,1/h);gl.uniform1f(ao.mm,fit/w);gl.uniform1f(ao.ground,mode===0?1.:0.);
+ gl.drawArrays(gl.TRIANGLES,0,3);
+ if(isStill()) {
+   set('clock',Math.round(timer*100/15)+'%');set('phase',timer<.002?'Installed':'Inspection spacing');set('degrees','');
+ } else {
+   const manual=mode===4&&timer<9;
+   set('clock',timer.toFixed(2)+' s');set('degrees',manual?'':(barrel*180/pi).toFixed(1)+'°');
+   set('phase',manual?(timer<2?'Seat leaf':timer<3.8?'Close insert':timer<7.45?'Insert':'Fit cap'):'Barrel');
+ }
+ $('progress').value=timer;
+ let axisSvg='';
+ for(let [i,k,col]of [[3,'X','#B15C33'],[6,'Y','#347C67'],[0,'Z','#44668A']]){
+  let x=axes[i],y=-axes[i+1];
+  if(x*x+y*y<.05)continue;
+  axisSvg+='<path stroke="'+col+'" stroke-width="2" d="M0 0 L'+(x*28)+' '+(y*28)+'"/><text dominant-baseline="middle" text-anchor="middle" font-size="12" font-weight="600" fill="'+col+'" x="'+(x*38)+'" y="'+(y*38)+'">'+k+'</text>'
+ }
+ $('axis').innerHTML=axisSvg+'<circle cx="0" cy="0" r="3" fill="#28403d"/>';
+ camera.dataset.visible=visible;
+}
+const isStill=()=>[2,3,5].includes(mode);
+function select(ref){
+ const p=nodes.find(q=>q.ref===ref&&show(q));
+ selected=p?ref:'';
+ $('parts').value=selected;
+ if(!p){
+  let summary=[
+   ['360 × 210 × 178','Overall dimensions. One motor, two PCB designs and three installed boards.'],
+   ['Motor and coupling','A geared 5 V motor indexes the barrel. The separate rotation traces include the play between parts.'],
+   ['64 permanent magnets','Four trays hold 16 cubes each. Use the spacing control to separate the layers for inspection.'],
+   ['1 solenoid  +  2 plates','One switched transmit and receive winding, with two independently driven gradient circuits.'],
+   ['15.8 mm channel','Two split inserts and the removable cap locate the specimen. Select a piece to inspect it.'],
+   ['USB and 5 V','One 150 × 90 mm console handles timing, signal acquisition and the drive.']
+  ][mode];
+  set('name',summary[0]);set('stat',summary[1]);set('ref','Overview');set('size','')
+ }else{
+   const desc=parts[p.part]||[p.part,''];
+   set('ref',p.ref+'   /   '+p.group.replace('ring','Tray '));set('name',desc[0]);
+   let detail=extra[p.ref]||'';
+   if(p.part==='core_cube'){
+      const id=Number(p.ref.slice(1))-1;
+      detail='Tray '+(1+Math.floor(id/16))+', slot '+(1+id%16)+'. North points '+(['right','up and right','up','up and left','left','down and left','down','down and right'][id%8])+' from the cap side.';
+   }
+   set('stat',desc[1]+' '+detail);
+   const length=p.high.map((x,i)=>+(x-p.low[i]).toFixed(2));
+   set('size',p.part==='dressing'?'':('Bounds (Z × X × Y)  '+[length[0],length[1],length[2]].join(' × ')+' mm'))
+ }
+ draw()
+}
+function partsList(){
+ const q=Array.from(new Map(nodes.filter(n=>show(n)&&n.part!=='tape').map(x=>[x.ref,x])).values());
+ q.sort((a,b)=>a.ref.localeCompare(b.ref,'en',{numeric:true}));
+ $('parts').replaceChildren(new Option('All visible parts',''),...q.map(p=>new Option(p.ref+' · '+(parts[p.part]||[p.part])[0],p.ref)));
+ select(selected)
+}
+function inspect(x,y){
+ let r=camera.getBoundingClientRect(),data=new Uint8Array(4);
+ gl.bindFramebuffer(gl.FRAMEBUFFER,fb);
+ gl.readPixels(clamp(Math.floor((x-r.left)*camera.width/r.width),0,camera.width-1),clamp(Math.floor((r.bottom-y)*camera.height/r.height),0,camera.height-1),1,1,gl.RGBA,gl.UNSIGNED_BYTE,data);
+ gl.bindFramebuffer(gl.FRAMEBUFFER,null);
+ let n=nodes[data[3]-1];
+ select(n&&n.ref!==selected?n.ref:'')
+}
+function jump(view){
+ let pos={'Side':[0,0],'Front':[90,0],'Rear':[-90,0],'Above':[0,89]}[view]||sceneList[mode][6];
+ if(mode===5&&view==='Above')pos=[90,89];
+ angle=radians(pos[0]);pitch=radians(pos[1]);zoom=1;
+ draw()
+}
+function pace(on){
+ playing=on;prev=performance.now();
+ set('play',playing?'Pause':isStill()?(timer>14.99?'Close':'Separate'):'Play');
+ cancelAnimationFrame(request);
+ if(playing)request=requestAnimationFrame(loop)
+}
+function loop(t){
+ if(!playing)return;
+ let dt=clamp((t-prev)*.001,0,.40);
+ prev=t;timer=Math.min(15,timer+dt*rate*(isStill()?6:1));draw();
+ if(timer>=15){pace(false);return}
+ request=requestAnimationFrame(loop)
+}
+function switchView(k){
+ mode=k;timer=mode===2?12:mode===3?10:0;selected='';cut=[1,2,5].includes(mode);wire=mode===0;
+ pace(false);
+ let [short,heading,lead,tip,note,jumpers]=sceneList[k];
+ Array.from($('views').children).forEach((el,i)=>el.setAttribute('aria-pressed',String(i===k)));
+ set('chapter','0'+(k+1)+'   /   '+short);set('viewtitle',heading);set('lead',lead);
+ set('tip',tip);set('modeNote',note);
+ $('jump').replaceChildren();
+ for(const caption of jumpers){
+   const b=document.createElement('button');b.textContent=caption;
+   b.onclick=()=>jump(caption);$('jump').appendChild(b)
+ }
+ $('home').onclick=()=>switchView(mode);
+ set('cover',['See inside','Hide frames','Lids off','RF only','Inside barrel','Hide cover'][k]);
+ $('cover').setAttribute('aria-pressed',String(cut));$('wire').setAttribute('aria-pressed',String(wire));$('wire').hidden=k===2||k===4;
+ $('rate').hidden=isStill();
+ $('progress').setAttribute('aria-label',isStill()?'Inspection spacing':'Motion in seconds');
+ jump();partsList()
+}
+function scale(v){zoom=clamp(zoom*v,.45,8);draw()}
+function setup(){
+ let drag=null;
+ function spin(dx,dy){angle+=dx;pitch=clamp(pitch+dy,-1.558,1.558);draw()}
+ camera.onpointerdown=e=>{
+  drag=[e.clientX,e.clientY,angle,pitch,false];camera.setPointerCapture(e.pointerId)
+ };
+ camera.onpointermove=e=>{
+   if(!drag)return;
+   let dx=e.clientX-drag[0],dy=e.clientY-drag[1];
+   if(dx*dx+dy*dy<10&&!drag[4])return;
+   drag[4]=true;angle=drag[2];pitch=drag[3];spin(-dx*.009,dy*.009)
+ };
+ camera.onpointerup=e=>{if(drag&&!drag[4])inspect(e.clientX,e.clientY);drag=null};
+ camera.onpointercancel=()=>{drag=null};
+ camera.onwheel=e=>{e.preventDefault();scale(Math.exp(-.001*e.deltaY))};
+ camera.onkeydown=e=>{
+  if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','+','-','='].includes(e.key))e.preventDefault();
+  if(e.key==='ArrowLeft')spin(-.13,0);if(e.key==='ArrowRight')spin(.13,0);
+  if(e.key==='ArrowUp')spin(0,.13);if(e.key==='ArrowDown')spin(0,-.13);
+  if(['+','='].includes(e.key))scale(1.13);if(e.key==='-')scale(1/1.13)
+ };
+ $('parts').onchange=e=>select(e.target.value);
+ sceneList.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name;b.onclick=()=>switchView(i);$('views').appendChild(b)});
+ $('play').onclick=()=>{
+   if(!playing&&timer>=15){
+    timer=0;if(isStill()){pace(false);draw();return}
+   }
+   if(mode===3&&wire){wire=false;$('wire').setAttribute('aria-pressed','false');partsList()}pace(!playing)
+ };
+ $('progress').oninput=e=>{timer=+e.target.value;if(mode===3&&timer>0){wire=false;$('wire').setAttribute('aria-pressed','false')}pace(false);partsList()};
+ $('rate').onchange=e=>rate=+e.target.value;
+ $('cover').onclick=()=>{pace(false);cut=!cut;$('cover').setAttribute('aria-pressed',String(cut));partsList()};
+ $('wire').onclick=()=>{wire=!wire;if(wire&&mode===3){timer=0;pace(false)}$('wire').setAttribute('aria-pressed',String(wire));partsList()};
+ $('minus').onclick=()=>scale(1/1.23);$('plus').onclick=()=>scale(1.23);
+ window.addEventListener('resize',draw);new ResizeObserver(draw).observe(camera.parentNode);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)pace(false)});
+ switchView(0);$('loadmsg').hidden=true;
+ document.documentElement.dataset.ready='true'
+}
+graphics().then(setup).catch(e=>{set('loadmsg','The 3D view could not start. '+e.message);console.error(e)});
+</script></body></html>

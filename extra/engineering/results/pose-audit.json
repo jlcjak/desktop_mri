@@ -1,0 +1,4181 @@
+{
+  "target": "Exported reference pose before tube loading. Raw source mesh metrology before cosmetic materials and bevels. PCB results compare envelopes only.",
+  "placements": 147,
+  "closed_bodies": 353,
+  "mechanical": 144,
+  "max_mechanical_bbox_delta_mm": 0.01368,
+  "largest_abs_mechanical_volume_fraction": 0.011998,
+  "board_envelope_deltas_mm": {
+    "CTRL": 0.0,
+    "G1": 1e-05,
+    "G2": 1e-05
+  },
+  "comparison": [
+    {
+      "ref": "PLY",
+      "model": "base",
+      "bodies": [
+        0
+      ],
+      "worst_axis_delta_mm": 1e-05,
+      "cad_bbox": [
+        -180,
+        -105,
+        -108,
+        180,
+        105,
+        -96
+      ],
+      "mesh_bbox": [
+        -180.0,
+        -105.0,
+        -108.0,
+        180.0,
+        105.0,
+        -96.0
+      ],
+      "CAD_volume": 903450.342,
+      "mesh_volume": 903452.0346,
+      "fractional_volume_difference": 2e-06
+    },
+    {
+      "ref": "STUD1",
+      "model": "tie_rod",
+      "bodies": [
+        3
+      ],
+      "worst_axis_delta_mm": 0.00156,
+      "cad_bbox": [
+        -138.3,
+        50.0,
+        33.0,
+        61.7,
+        54.0,
+        37.0
+      ],
+      "mesh_bbox": [
+        -138.3,
+        50.0012,
+        33.0001,
+        61.7,
+        53.9998,
+        36.9984
+      ],
+      "CAD_volume": 2512.521,
+      "mesh_volume": 2508.3586,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "RW1",
+      "model": "washer",
+      "bodies": [
+        4
+      ],
+      "worst_axis_delta_mm": 0.00353,
+      "cad_bbox": [
+        -134.3,
+        47.5,
+        30.5,
+        -133.8,
+        56.5,
+        39.5
+      ],
+      "mesh_bbox": [
+        -134.3,
+        47.5028,
+        30.5002,
+        -133.8,
+        56.4995,
+        39.4965
+      ],
+      "CAD_volume": 24.378,
+      "mesh_volume": 24.3374,
+      "fractional_volume_difference": -0.001666
+    },
+    {
+      "ref": "FW1",
+      "model": "washer",
+      "bodies": [
+        5
+      ],
+      "worst_axis_delta_mm": 0.00353,
+      "cad_bbox": [
+        57.2,
+        47.5,
+        30.5,
+        57.7,
+        56.5,
+        39.5
+      ],
+      "mesh_bbox": [
+        57.2,
+        47.5028,
+        30.5002,
+        57.7,
+        56.4995,
+        39.4965
+      ],
+      "CAD_volume": 24.378,
+      "mesh_volume": 24.3374,
+      "fractional_volume_difference": -0.001666
+    },
+    {
+      "ref": "RN1",
+      "model": "m4_nut",
+      "bodies": [
+        6
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -137.5,
+        47.95855,
+        31.5,
+        -134.3,
+        56.04145,
+        38.5
+      ],
+      "mesh_bbox": [
+        -137.5,
+        47.9585,
+        31.5,
+        -134.3,
+        56.0415,
+        38.5
+      ],
+      "CAD_volume": 95.061,
+      "mesh_volume": 95.1285,
+      "fractional_volume_difference": 0.00071
+    },
+    {
+      "ref": "FN1",
+      "model": "m4_nut",
+      "bodies": [
+        7
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        57.7,
+        47.95855,
+        31.5,
+        60.9,
+        56.04145,
+        38.5
+      ],
+      "mesh_bbox": [
+        57.7,
+        47.9585,
+        31.5,
+        60.9,
+        56.0415,
+        38.5
+      ],
+      "CAD_volume": 95.061,
+      "mesh_volume": 95.1285,
+      "fractional_volume_difference": 0.00071
+    },
+    {
+      "ref": "SLEEVE1",
+      "model": "bridge_sleeve",
+      "bodies": [
+        8
+      ],
+      "worst_axis_delta_mm": 0.00549,
+      "cad_bbox": [
+        -125.8,
+        45.0,
+        28.0,
+        -57.0,
+        59.0,
+        42.0
+      ],
+      "mesh_bbox": [
+        -125.8,
+        45.0043,
+        28.0004,
+        -57.0,
+        58.9992,
+        41.9945
+      ],
+      "CAD_volume": 9420.678,
+      "mesh_volume": 9405.0701,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "SP1-1",
+      "model": "outer_spacer",
+      "bodies": [
+        287
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        -34.4,
+        46.0,
+        29.0,
+        -20.0,
+        58.0,
+        41.0
+      ],
+      "mesh_bbox": [
+        -34.4,
+        46.0037,
+        29.0003,
+        -20.0,
+        57.9994,
+        40.9953
+      ],
+      "CAD_volume": 1382.178,
+      "mesh_volume": 1379.8876,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "SP2-1",
+      "model": "middle_spacer",
+      "bodies": [
+        288
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        -5.4,
+        46.0,
+        29.0,
+        5.6,
+        58.0,
+        41.0
+      ],
+      "mesh_bbox": [
+        -5.4,
+        46.0037,
+        29.0003,
+        5.6,
+        57.9994,
+        40.9953
+      ],
+      "CAD_volume": 1055.386,
+      "mesh_volume": 1053.6378,
+      "fractional_volume_difference": -0.001656
+    },
+    {
+      "ref": "SP3-1",
+      "model": "outer_spacer",
+      "bodies": [
+        289
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        20.2,
+        46.0,
+        29.0,
+        34.6,
+        58.0,
+        41.0
+      ],
+      "mesh_bbox": [
+        20.2,
+        46.0037,
+        29.0003,
+        34.6,
+        57.9994,
+        40.9953
+      ],
+      "CAD_volume": 1382.178,
+      "mesh_volume": 1379.8876,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "STUD2",
+      "model": "tie_rod",
+      "bodies": [
+        9
+      ],
+      "worst_axis_delta_mm": 0.00156,
+      "cad_bbox": [
+        -138.3,
+        -54.0,
+        33.0,
+        61.7,
+        -50.0,
+        37.0
+      ],
+      "mesh_bbox": [
+        -138.3,
+        -53.9988,
+        33.0001,
+        61.7,
+        -50.0002,
+        36.9984
+      ],
+      "CAD_volume": 2512.521,
+      "mesh_volume": 2508.3586,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "RW2",
+      "model": "washer",
+      "bodies": [
+        10
+      ],
+      "worst_axis_delta_mm": 0.00353,
+      "cad_bbox": [
+        -134.3,
+        -56.5,
+        30.5,
+        -133.8,
+        -47.5,
+        39.5
+      ],
+      "mesh_bbox": [
+        -134.3,
+        -56.4972,
+        30.5002,
+        -133.8,
+        -47.5005,
+        39.4965
+      ],
+      "CAD_volume": 24.378,
+      "mesh_volume": 24.3374,
+      "fractional_volume_difference": -0.001666
+    },
+    {
+      "ref": "FW2",
+      "model": "washer",
+      "bodies": [
+        11
+      ],
+      "worst_axis_delta_mm": 0.00353,
+      "cad_bbox": [
+        57.2,
+        -56.5,
+        30.5,
+        57.7,
+        -47.5,
+        39.5
+      ],
+      "mesh_bbox": [
+        57.2,
+        -56.4972,
+        30.5002,
+        57.7,
+        -47.5005,
+        39.4965
+      ],
+      "CAD_volume": 24.378,
+      "mesh_volume": 24.3374,
+      "fractional_volume_difference": -0.001666
+    },
+    {
+      "ref": "RN2",
+      "model": "m4_nut",
+      "bodies": [
+        12
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -137.5,
+        -56.04145,
+        31.5,
+        -134.3,
+        -47.95855,
+        38.5
+      ],
+      "mesh_bbox": [
+        -137.5,
+        -56.0415,
+        31.5,
+        -134.3,
+        -47.9585,
+        38.5
+      ],
+      "CAD_volume": 95.061,
+      "mesh_volume": 95.1285,
+      "fractional_volume_difference": 0.00071
+    },
+    {
+      "ref": "FN2",
+      "model": "m4_nut",
+      "bodies": [
+        13
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        57.7,
+        -56.04145,
+        31.5,
+        60.9,
+        -47.95855,
+        38.5
+      ],
+      "mesh_bbox": [
+        57.7,
+        -56.0415,
+        31.5,
+        60.9,
+        -47.9585,
+        38.5
+      ],
+      "CAD_volume": 95.061,
+      "mesh_volume": 95.1285,
+      "fractional_volume_difference": 0.00071
+    },
+    {
+      "ref": "SLEEVE2",
+      "model": "bridge_sleeve",
+      "bodies": [
+        14
+      ],
+      "worst_axis_delta_mm": 0.00549,
+      "cad_bbox": [
+        -125.8,
+        -59.0,
+        28.0,
+        -57.0,
+        -45.0,
+        42.0
+      ],
+      "mesh_bbox": [
+        -125.8,
+        -58.9957,
+        28.0004,
+        -57.0,
+        -45.0008,
+        41.9945
+      ],
+      "CAD_volume": 9420.678,
+      "mesh_volume": 9405.0701,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "SP1-2",
+      "model": "outer_spacer",
+      "bodies": [
+        290
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        -34.4,
+        -58.0,
+        29.0,
+        -20.0,
+        -46.0,
+        41.0
+      ],
+      "mesh_bbox": [
+        -34.4,
+        -57.9963,
+        29.0003,
+        -20.0,
+        -46.0006,
+        40.9953
+      ],
+      "CAD_volume": 1382.178,
+      "mesh_volume": 1379.8876,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "SP2-2",
+      "model": "middle_spacer",
+      "bodies": [
+        291
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        -5.4,
+        -58.0,
+        29.0,
+        5.6,
+        -46.0,
+        41.0
+      ],
+      "mesh_bbox": [
+        -5.4,
+        -57.9963,
+        29.0003,
+        5.6,
+        -46.0006,
+        40.9953
+      ],
+      "CAD_volume": 1055.386,
+      "mesh_volume": 1053.6378,
+      "fractional_volume_difference": -0.001656
+    },
+    {
+      "ref": "SP3-2",
+      "model": "outer_spacer",
+      "bodies": [
+        292
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        20.2,
+        -58.0,
+        29.0,
+        34.6,
+        -46.0,
+        41.0
+      ],
+      "mesh_bbox": [
+        20.2,
+        -57.9963,
+        29.0003,
+        34.6,
+        -46.0006,
+        40.9953
+      ],
+      "CAD_volume": 1382.178,
+      "mesh_volume": 1379.8876,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "STUD3",
+      "model": "tie_rod",
+      "bodies": [
+        15
+      ],
+      "worst_axis_delta_mm": 0.00156,
+      "cad_bbox": [
+        -138.3,
+        51.5,
+        -38.5,
+        61.7,
+        55.5,
+        -34.5
+      ],
+      "mesh_bbox": [
+        -138.3,
+        51.5012,
+        -38.4999,
+        61.7,
+        55.4998,
+        -34.5016
+      ],
+      "CAD_volume": 2512.521,
+      "mesh_volume": 2508.3586,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "RW3",
+      "model": "washer",
+      "bodies": [
+        16
+      ],
+      "worst_axis_delta_mm": 0.00353,
+      "cad_bbox": [
+        -134.3,
+        49.0,
+        -41.0,
+        -133.8,
+        58.0,
+        -32.0
+      ],
+      "mesh_bbox": [
+        -134.3,
+        49.0028,
+        -40.9998,
+        -133.8,
+        57.9995,
+        -32.0035
+      ],
+      "CAD_volume": 24.378,
+      "mesh_volume": 24.3374,
+      "fractional_volume_difference": -0.001666
+    },
+    {
+      "ref": "FW3",
+      "model": "washer",
+      "bodies": [
+        17
+      ],
+      "worst_axis_delta_mm": 0.00353,
+      "cad_bbox": [
+        57.2,
+        49.0,
+        -41.0,
+        57.7,
+        58.0,
+        -32.0
+      ],
+      "mesh_bbox": [
+        57.2,
+        49.0028,
+        -40.9998,
+        57.7,
+        57.9995,
+        -32.0035
+      ],
+      "CAD_volume": 24.378,
+      "mesh_volume": 24.3374,
+      "fractional_volume_difference": -0.001666
+    },
+    {
+      "ref": "RN3",
+      "model": "m4_nut",
+      "bodies": [
+        18
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -137.5,
+        49.45855,
+        -40.0,
+        -134.3,
+        57.54145,
+        -33.0
+      ],
+      "mesh_bbox": [
+        -137.5,
+        49.4585,
+        -40.0,
+        -134.3,
+        57.5415,
+        -33.0
+      ],
+      "CAD_volume": 95.061,
+      "mesh_volume": 95.1285,
+      "fractional_volume_difference": 0.00071
+    },
+    {
+      "ref": "FN3",
+      "model": "m4_nut",
+      "bodies": [
+        19
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        57.7,
+        49.45855,
+        -40.0,
+        60.9,
+        57.54145,
+        -33.0
+      ],
+      "mesh_bbox": [
+        57.7,
+        49.4585,
+        -40.0,
+        60.9,
+        57.5415,
+        -33.0
+      ],
+      "CAD_volume": 95.061,
+      "mesh_volume": 95.1285,
+      "fractional_volume_difference": 0.00071
+    },
+    {
+      "ref": "SLEEVE3",
+      "model": "bridge_sleeve",
+      "bodies": [
+        20
+      ],
+      "worst_axis_delta_mm": 0.00549,
+      "cad_bbox": [
+        -125.8,
+        46.5,
+        -43.5,
+        -57.0,
+        60.5,
+        -29.5
+      ],
+      "mesh_bbox": [
+        -125.8,
+        46.5043,
+        -43.4996,
+        -57.0,
+        60.4992,
+        -29.5055
+      ],
+      "CAD_volume": 9420.678,
+      "mesh_volume": 9405.0701,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "SP1-3",
+      "model": "outer_spacer",
+      "bodies": [
+        293
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        -34.4,
+        47.5,
+        -42.5,
+        -20.0,
+        59.5,
+        -30.5
+      ],
+      "mesh_bbox": [
+        -34.4,
+        47.5037,
+        -42.4997,
+        -20.0,
+        59.4994,
+        -30.5047
+      ],
+      "CAD_volume": 1382.178,
+      "mesh_volume": 1379.8876,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "SP2-3",
+      "model": "middle_spacer",
+      "bodies": [
+        294
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        -5.4,
+        47.5,
+        -42.5,
+        5.6,
+        59.5,
+        -30.5
+      ],
+      "mesh_bbox": [
+        -5.4,
+        47.5037,
+        -42.4997,
+        5.6,
+        59.4994,
+        -30.5047
+      ],
+      "CAD_volume": 1055.386,
+      "mesh_volume": 1053.6378,
+      "fractional_volume_difference": -0.001656
+    },
+    {
+      "ref": "SP3-3",
+      "model": "outer_spacer",
+      "bodies": [
+        295
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        20.2,
+        47.5,
+        -42.5,
+        34.6,
+        59.5,
+        -30.5
+      ],
+      "mesh_bbox": [
+        20.2,
+        47.5037,
+        -42.4997,
+        34.6,
+        59.4994,
+        -30.5047
+      ],
+      "CAD_volume": 1382.178,
+      "mesh_volume": 1379.8876,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "STUD4",
+      "model": "tie_rod",
+      "bodies": [
+        21
+      ],
+      "worst_axis_delta_mm": 0.00156,
+      "cad_bbox": [
+        -138.3,
+        -55.5,
+        -38.5,
+        61.7,
+        -51.5,
+        -34.5
+      ],
+      "mesh_bbox": [
+        -138.3,
+        -55.4988,
+        -38.4999,
+        61.7,
+        -51.5002,
+        -34.5016
+      ],
+      "CAD_volume": 2512.521,
+      "mesh_volume": 2508.3586,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "RW4",
+      "model": "washer",
+      "bodies": [
+        22
+      ],
+      "worst_axis_delta_mm": 0.00353,
+      "cad_bbox": [
+        -134.3,
+        -58.0,
+        -41.0,
+        -133.8,
+        -49.0,
+        -32.0
+      ],
+      "mesh_bbox": [
+        -134.3,
+        -57.9972,
+        -40.9998,
+        -133.8,
+        -49.0005,
+        -32.0035
+      ],
+      "CAD_volume": 24.378,
+      "mesh_volume": 24.3374,
+      "fractional_volume_difference": -0.001666
+    },
+    {
+      "ref": "FW4",
+      "model": "washer",
+      "bodies": [
+        23
+      ],
+      "worst_axis_delta_mm": 0.00353,
+      "cad_bbox": [
+        57.2,
+        -58.0,
+        -41.0,
+        57.7,
+        -49.0,
+        -32.0
+      ],
+      "mesh_bbox": [
+        57.2,
+        -57.9972,
+        -40.9998,
+        57.7,
+        -49.0005,
+        -32.0035
+      ],
+      "CAD_volume": 24.378,
+      "mesh_volume": 24.3374,
+      "fractional_volume_difference": -0.001666
+    },
+    {
+      "ref": "RN4",
+      "model": "m4_nut",
+      "bodies": [
+        24
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -137.5,
+        -57.54145,
+        -40.0,
+        -134.3,
+        -49.45855,
+        -33.0
+      ],
+      "mesh_bbox": [
+        -137.5,
+        -57.5415,
+        -40.0,
+        -134.3,
+        -49.4585,
+        -33.0
+      ],
+      "CAD_volume": 95.061,
+      "mesh_volume": 95.1285,
+      "fractional_volume_difference": 0.00071
+    },
+    {
+      "ref": "FN4",
+      "model": "m4_nut",
+      "bodies": [
+        25
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        57.7,
+        -57.54145,
+        -40.0,
+        60.9,
+        -49.45855,
+        -33.0
+      ],
+      "mesh_bbox": [
+        57.7,
+        -57.5415,
+        -40.0,
+        60.9,
+        -49.4585,
+        -33.0
+      ],
+      "CAD_volume": 95.061,
+      "mesh_volume": 95.1285,
+      "fractional_volume_difference": 0.00071
+    },
+    {
+      "ref": "SLEEVE4",
+      "model": "bridge_sleeve",
+      "bodies": [
+        26
+      ],
+      "worst_axis_delta_mm": 0.00549,
+      "cad_bbox": [
+        -125.8,
+        -60.5,
+        -43.5,
+        -57.0,
+        -46.5,
+        -29.5
+      ],
+      "mesh_bbox": [
+        -125.8,
+        -60.4957,
+        -43.4996,
+        -57.0,
+        -46.5008,
+        -29.5055
+      ],
+      "CAD_volume": 9420.678,
+      "mesh_volume": 9405.0701,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "SP1-4",
+      "model": "outer_spacer",
+      "bodies": [
+        296
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        -34.4,
+        -59.5,
+        -42.5,
+        -20.0,
+        -47.5,
+        -30.5
+      ],
+      "mesh_bbox": [
+        -34.4,
+        -59.4963,
+        -42.4997,
+        -20.0,
+        -47.5006,
+        -30.5047
+      ],
+      "CAD_volume": 1382.178,
+      "mesh_volume": 1379.8876,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "SP2-4",
+      "model": "middle_spacer",
+      "bodies": [
+        297
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        -5.4,
+        -59.5,
+        -42.5,
+        5.6,
+        -47.5,
+        -30.5
+      ],
+      "mesh_bbox": [
+        -5.4,
+        -59.4963,
+        -42.4997,
+        5.6,
+        -47.5006,
+        -30.5047
+      ],
+      "CAD_volume": 1055.386,
+      "mesh_volume": 1053.6378,
+      "fractional_volume_difference": -0.001656
+    },
+    {
+      "ref": "SP3-4",
+      "model": "outer_spacer",
+      "bodies": [
+        298
+      ],
+      "worst_axis_delta_mm": 0.00471,
+      "cad_bbox": [
+        20.2,
+        -59.5,
+        -42.5,
+        34.6,
+        -47.5,
+        -30.5
+      ],
+      "mesh_bbox": [
+        20.2,
+        -59.4963,
+        -42.4997,
+        34.6,
+        -47.5006,
+        -30.5047
+      ],
+      "CAD_volume": 1382.178,
+      "mesh_volume": 1379.8876,
+      "fractional_volume_difference": -0.001657
+    },
+    {
+      "ref": "PAN1",
+      "model": "carrier_end",
+      "bodies": [
+        269
+      ],
+      "worst_axis_delta_mm": 0.00162,
+      "cad_bbox": [
+        -49.0,
+        -70.0,
+        -70.0,
+        -36.4,
+        70.0,
+        69.95536
+      ],
+      "mesh_bbox": [
+        -49.0,
+        -69.9987,
+        -69.9986,
+        -36.4,
+        69.9984,
+        69.9554
+      ],
+      "CAD_volume": 114345.308,
+      "mesh_volume": 114323.3518,
+      "fractional_volume_difference": -0.000192
+    },
+    {
+      "ref": "M1",
+      "model": "core_cube",
+      "bodies": [
+        270
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        43.04,
+        -5.0,
+        -36.8,
+        53.04,
+        5.0
+      ],
+      "mesh_bbox": [
+        -46.8,
+        43.04,
+        -5.0,
+        -36.8,
+        53.04,
+        5.0
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M2",
+      "model": "core_cube",
+      "bodies": [
+        271
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        37.3121,
+        11.31304,
+        -36.8,
+        51.32696,
+        25.3279
+      ],
+      "mesh_bbox": [
+        -46.8,
+        37.3121,
+        11.313,
+        -36.8,
+        51.327,
+        25.3279
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M3",
+      "model": "core_cube",
+      "bodies": [
+        272
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        28.96941,
+        28.96941,
+        -36.8,
+        38.96941,
+        38.96941
+      ],
+      "mesh_bbox": [
+        -46.8,
+        28.9694,
+        28.9694,
+        -36.8,
+        38.9694,
+        38.9694
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M4",
+      "model": "core_cube",
+      "bodies": [
+        273
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        11.44032,
+        37.3121,
+        -36.8,
+        25.45518,
+        51.32696
+      ],
+      "mesh_bbox": [
+        -46.8,
+        11.4403,
+        37.3121,
+        -36.8,
+        25.4552,
+        51.327
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M5",
+      "model": "core_cube",
+      "bodies": [
+        274
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        -5.0,
+        43.04,
+        -36.8,
+        5.0,
+        53.04
+      ],
+      "mesh_bbox": [
+        -46.8,
+        -5.0,
+        43.04,
+        -36.8,
+        5.0,
+        53.04
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M6",
+      "model": "core_cube",
+      "bodies": [
+        275
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        -25.3279,
+        37.43938,
+        -36.8,
+        -11.31304,
+        51.45424
+      ],
+      "mesh_bbox": [
+        -46.8,
+        -25.3279,
+        37.4394,
+        -36.8,
+        -11.313,
+        51.4542
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M7",
+      "model": "core_cube",
+      "bodies": [
+        276
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        -38.96941,
+        28.96941,
+        -36.8,
+        -28.96941,
+        38.96941
+      ],
+      "mesh_bbox": [
+        -46.8,
+        -38.9694,
+        28.9694,
+        -36.8,
+        -28.9694,
+        38.9694
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M8",
+      "model": "core_cube",
+      "bodies": [
+        277
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        -51.45424,
+        11.44032,
+        -36.8,
+        -37.43938,
+        25.45518
+      ],
+      "mesh_bbox": [
+        -46.8,
+        -51.4542,
+        11.4403,
+        -36.8,
+        -37.4394,
+        25.4552
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M9",
+      "model": "core_cube",
+      "bodies": [
+        278
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        -53.04,
+        -5.0,
+        -36.8,
+        -43.04,
+        5.0
+      ],
+      "mesh_bbox": [
+        -46.8,
+        -53.04,
+        -5.0,
+        -36.8,
+        -43.04,
+        5.0
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M10",
+      "model": "core_cube",
+      "bodies": [
+        279
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        -51.45424,
+        -25.45518,
+        -36.8,
+        -37.43938,
+        -11.44032
+      ],
+      "mesh_bbox": [
+        -46.8,
+        -51.4542,
+        -25.4552,
+        -36.8,
+        -37.4394,
+        -11.4403
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M11",
+      "model": "core_cube",
+      "bodies": [
+        280
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        -38.96941,
+        -38.96941,
+        -36.8,
+        -28.96941,
+        -28.96941
+      ],
+      "mesh_bbox": [
+        -46.8,
+        -38.9694,
+        -38.9694,
+        -36.8,
+        -28.9694,
+        -28.9694
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M12",
+      "model": "core_cube",
+      "bodies": [
+        281
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        -25.3279,
+        -51.45424,
+        -36.8,
+        -11.31304,
+        -37.43938
+      ],
+      "mesh_bbox": [
+        -46.8,
+        -25.3279,
+        -51.4542,
+        -36.8,
+        -11.313,
+        -37.4394
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M13",
+      "model": "core_cube",
+      "bodies": [
+        282
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        -5.0,
+        -53.04,
+        -36.8,
+        5.0,
+        -43.04
+      ],
+      "mesh_bbox": [
+        -46.8,
+        -5.0,
+        -53.04,
+        -36.8,
+        5.0,
+        -43.04
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M14",
+      "model": "core_cube",
+      "bodies": [
+        283
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        11.44032,
+        -51.32696,
+        -36.8,
+        25.45518,
+        -37.3121
+      ],
+      "mesh_bbox": [
+        -46.8,
+        11.4403,
+        -51.327,
+        -36.8,
+        25.4552,
+        -37.3121
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M15",
+      "model": "core_cube",
+      "bodies": [
+        284
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        28.96941,
+        -38.96941,
+        -36.8,
+        38.96941,
+        -28.96941
+      ],
+      "mesh_bbox": [
+        -46.8,
+        28.9694,
+        -38.9694,
+        -36.8,
+        38.9694,
+        -28.9694
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M16",
+      "model": "core_cube",
+      "bodies": [
+        285
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -46.8,
+        37.3121,
+        -25.3279,
+        -36.8,
+        51.32696,
+        -11.31304
+      ],
+      "mesh_bbox": [
+        -46.8,
+        37.3121,
+        -25.3279,
+        -36.8,
+        51.327,
+        -11.313
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "LID1",
+      "model": "retainer",
+      "bodies": [
+        286
+      ],
+      "worst_axis_delta_mm": 0.00162,
+      "cad_bbox": [
+        -36.4,
+        -70.0,
+        -70.0,
+        -34.4,
+        70.0,
+        69.95536
+      ],
+      "mesh_bbox": [
+        -36.4,
+        -69.9987,
+        -69.9986,
+        -34.4,
+        69.9984,
+        69.9554
+      ],
+      "CAD_volume": 20990.553,
+      "mesh_volume": 20987.1049,
+      "fractional_volume_difference": -0.000164
+    },
+    {
+      "ref": "PAN2",
+      "model": "carrier_centre",
+      "bodies": [
+        299
+      ],
+      "worst_axis_delta_mm": 0.00162,
+      "cad_bbox": [
+        -20.0,
+        -70.0,
+        -70.0,
+        -7.4,
+        70.0,
+        69.95536
+      ],
+      "mesh_bbox": [
+        -20.0,
+        -69.9987,
+        -69.9986,
+        -7.4,
+        69.9984,
+        69.9554
+      ],
+      "CAD_volume": 114345.308,
+      "mesh_volume": 114323.3473,
+      "fractional_volume_difference": -0.000192
+    },
+    {
+      "ref": "M17",
+      "model": "core_cube",
+      "bodies": [
+        300
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        49.45,
+        -5.0,
+        -7.8,
+        59.45,
+        5.0
+      ],
+      "mesh_bbox": [
+        -17.8,
+        49.45,
+        -5.0,
+        -7.8,
+        59.45,
+        5.0
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M18",
+      "model": "core_cube",
+      "bodies": [
+        301
+      ],
+      "worst_axis_delta_mm": 1e-05,
+      "cad_bbox": [
+        -17.8,
+        43.23417,
+        13.76605,
+        -7.8,
+        57.24903,
+        27.7809
+      ],
+      "mesh_bbox": [
+        -17.8,
+        43.2342,
+        13.766,
+        -7.8,
+        57.249,
+        27.7809
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M19",
+      "model": "core_cube",
+      "bodies": [
+        302
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        33.50196,
+        33.50196,
+        -7.8,
+        43.50196,
+        43.50196
+      ],
+      "mesh_bbox": [
+        -17.8,
+        33.502,
+        33.502,
+        -7.8,
+        43.502,
+        43.502
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M20",
+      "model": "core_cube",
+      "bodies": [
+        303
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        13.89332,
+        43.23417,
+        -7.8,
+        27.90818,
+        57.24903
+      ],
+      "mesh_bbox": [
+        -17.8,
+        13.8933,
+        43.2342,
+        -7.8,
+        27.9082,
+        57.249
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M21",
+      "model": "core_cube",
+      "bodies": [
+        304
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        -5.0,
+        49.45,
+        -7.8,
+        5.0,
+        59.45
+      ],
+      "mesh_bbox": [
+        -17.8,
+        -5.0,
+        49.45,
+        -7.8,
+        5.0,
+        59.45
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M22",
+      "model": "core_cube",
+      "bodies": [
+        305
+      ],
+      "worst_axis_delta_mm": 1e-05,
+      "cad_bbox": [
+        -17.8,
+        -27.7809,
+        43.36145,
+        -7.8,
+        -13.76605,
+        57.37631
+      ],
+      "mesh_bbox": [
+        -17.8,
+        -27.7809,
+        43.3615,
+        -7.8,
+        -13.766,
+        57.3763
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M23",
+      "model": "core_cube",
+      "bodies": [
+        306
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        -43.50196,
+        33.50196,
+        -7.8,
+        -33.50196,
+        43.50196
+      ],
+      "mesh_bbox": [
+        -17.8,
+        -43.502,
+        33.502,
+        -7.8,
+        -33.502,
+        43.502
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M24",
+      "model": "core_cube",
+      "bodies": [
+        307
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        -57.37631,
+        13.89332,
+        -7.8,
+        -43.36145,
+        27.90818
+      ],
+      "mesh_bbox": [
+        -17.8,
+        -57.3763,
+        13.8933,
+        -7.8,
+        -43.3615,
+        27.9082
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M25",
+      "model": "core_cube",
+      "bodies": [
+        308
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        -59.45,
+        -5.0,
+        -7.8,
+        -49.45,
+        5.0
+      ],
+      "mesh_bbox": [
+        -17.8,
+        -59.45,
+        -5.0,
+        -7.8,
+        -49.45,
+        5.0
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M26",
+      "model": "core_cube",
+      "bodies": [
+        309
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        -57.37631,
+        -27.90818,
+        -7.8,
+        -43.36145,
+        -13.89332
+      ],
+      "mesh_bbox": [
+        -17.8,
+        -57.3763,
+        -27.9082,
+        -7.8,
+        -43.3615,
+        -13.8933
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M27",
+      "model": "core_cube",
+      "bodies": [
+        310
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        -43.50196,
+        -43.50196,
+        -7.8,
+        -33.50196,
+        -33.50196
+      ],
+      "mesh_bbox": [
+        -17.8,
+        -43.502,
+        -43.502,
+        -7.8,
+        -33.502,
+        -33.502
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M28",
+      "model": "core_cube",
+      "bodies": [
+        311
+      ],
+      "worst_axis_delta_mm": 1e-05,
+      "cad_bbox": [
+        -17.8,
+        -27.7809,
+        -57.37631,
+        -7.8,
+        -13.76605,
+        -43.36145
+      ],
+      "mesh_bbox": [
+        -17.8,
+        -27.7809,
+        -57.3763,
+        -7.8,
+        -13.766,
+        -43.3615
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M29",
+      "model": "core_cube",
+      "bodies": [
+        312
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        -5.0,
+        -59.45,
+        -7.8,
+        5.0,
+        -49.45
+      ],
+      "mesh_bbox": [
+        -17.8,
+        -5.0,
+        -59.45,
+        -7.8,
+        5.0,
+        -49.45
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M30",
+      "model": "core_cube",
+      "bodies": [
+        313
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        13.89332,
+        -57.24903,
+        -7.8,
+        27.90818,
+        -43.23417
+      ],
+      "mesh_bbox": [
+        -17.8,
+        13.8933,
+        -57.249,
+        -7.8,
+        27.9082,
+        -43.2342
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M31",
+      "model": "core_cube",
+      "bodies": [
+        314
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -17.8,
+        33.50196,
+        -43.50196,
+        -7.8,
+        43.50196,
+        -33.50196
+      ],
+      "mesh_bbox": [
+        -17.8,
+        33.502,
+        -43.502,
+        -7.8,
+        43.502,
+        -33.502
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M32",
+      "model": "core_cube",
+      "bodies": [
+        315
+      ],
+      "worst_axis_delta_mm": 1e-05,
+      "cad_bbox": [
+        -17.8,
+        43.23417,
+        -27.7809,
+        -7.8,
+        57.24903,
+        -13.76605
+      ],
+      "mesh_bbox": [
+        -17.8,
+        43.2342,
+        -27.7809,
+        -7.8,
+        57.249,
+        -13.766
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "LID2",
+      "model": "retainer",
+      "bodies": [
+        316
+      ],
+      "worst_axis_delta_mm": 0.00162,
+      "cad_bbox": [
+        -7.4,
+        -70.0,
+        -70.0,
+        -5.4,
+        70.0,
+        69.95536
+      ],
+      "mesh_bbox": [
+        -7.4,
+        -69.9987,
+        -69.9986,
+        -5.4,
+        69.9984,
+        69.9554
+      ],
+      "CAD_volume": 20990.553,
+      "mesh_volume": 20987.1049,
+      "fractional_volume_difference": -0.000164
+    },
+    {
+      "ref": "PAN3",
+      "model": "carrier_centre",
+      "bodies": [
+        317
+      ],
+      "worst_axis_delta_mm": 0.00162,
+      "cad_bbox": [
+        5.6,
+        -70.0,
+        -70.0,
+        18.2,
+        70.0,
+        69.95536
+      ],
+      "mesh_bbox": [
+        5.6,
+        -69.9987,
+        -69.9986,
+        18.2,
+        69.9984,
+        69.9554
+      ],
+      "CAD_volume": 114345.308,
+      "mesh_volume": 114323.3473,
+      "fractional_volume_difference": -0.000192
+    },
+    {
+      "ref": "M33",
+      "model": "core_cube",
+      "bodies": [
+        318
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        49.45,
+        -5.0,
+        17.8,
+        59.45,
+        5.0
+      ],
+      "mesh_bbox": [
+        7.8,
+        49.45,
+        -5.0,
+        17.8,
+        59.45,
+        5.0
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M34",
+      "model": "core_cube",
+      "bodies": [
+        319
+      ],
+      "worst_axis_delta_mm": 1e-05,
+      "cad_bbox": [
+        7.8,
+        43.23417,
+        13.76605,
+        17.8,
+        57.24903,
+        27.7809
+      ],
+      "mesh_bbox": [
+        7.8,
+        43.2342,
+        13.766,
+        17.8,
+        57.249,
+        27.7809
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M35",
+      "model": "core_cube",
+      "bodies": [
+        320
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        33.50196,
+        33.50196,
+        17.8,
+        43.50196,
+        43.50196
+      ],
+      "mesh_bbox": [
+        7.8,
+        33.502,
+        33.502,
+        17.8,
+        43.502,
+        43.502
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M36",
+      "model": "core_cube",
+      "bodies": [
+        321
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        13.89332,
+        43.23417,
+        17.8,
+        27.90818,
+        57.24903
+      ],
+      "mesh_bbox": [
+        7.8,
+        13.8933,
+        43.2342,
+        17.8,
+        27.9082,
+        57.249
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M37",
+      "model": "core_cube",
+      "bodies": [
+        322
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        -5.0,
+        49.45,
+        17.8,
+        5.0,
+        59.45
+      ],
+      "mesh_bbox": [
+        7.8,
+        -5.0,
+        49.45,
+        17.8,
+        5.0,
+        59.45
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M38",
+      "model": "core_cube",
+      "bodies": [
+        323
+      ],
+      "worst_axis_delta_mm": 1e-05,
+      "cad_bbox": [
+        7.8,
+        -27.7809,
+        43.36145,
+        17.8,
+        -13.76605,
+        57.37631
+      ],
+      "mesh_bbox": [
+        7.8,
+        -27.7809,
+        43.3615,
+        17.8,
+        -13.766,
+        57.3763
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M39",
+      "model": "core_cube",
+      "bodies": [
+        324
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        -43.50196,
+        33.50196,
+        17.8,
+        -33.50196,
+        43.50196
+      ],
+      "mesh_bbox": [
+        7.8,
+        -43.502,
+        33.502,
+        17.8,
+        -33.502,
+        43.502
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M40",
+      "model": "core_cube",
+      "bodies": [
+        325
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        -57.37631,
+        13.89332,
+        17.8,
+        -43.36145,
+        27.90818
+      ],
+      "mesh_bbox": [
+        7.8,
+        -57.3763,
+        13.8933,
+        17.8,
+        -43.3615,
+        27.9082
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M41",
+      "model": "core_cube",
+      "bodies": [
+        326
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        -59.45,
+        -5.0,
+        17.8,
+        -49.45,
+        5.0
+      ],
+      "mesh_bbox": [
+        7.8,
+        -59.45,
+        -5.0,
+        17.8,
+        -49.45,
+        5.0
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M42",
+      "model": "core_cube",
+      "bodies": [
+        327
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        -57.37631,
+        -27.90818,
+        17.8,
+        -43.36145,
+        -13.89332
+      ],
+      "mesh_bbox": [
+        7.8,
+        -57.3763,
+        -27.9082,
+        17.8,
+        -43.3615,
+        -13.8933
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M43",
+      "model": "core_cube",
+      "bodies": [
+        328
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        -43.50196,
+        -43.50196,
+        17.8,
+        -33.50196,
+        -33.50196
+      ],
+      "mesh_bbox": [
+        7.8,
+        -43.502,
+        -43.502,
+        17.8,
+        -33.502,
+        -33.502
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M44",
+      "model": "core_cube",
+      "bodies": [
+        329
+      ],
+      "worst_axis_delta_mm": 1e-05,
+      "cad_bbox": [
+        7.8,
+        -27.7809,
+        -57.37631,
+        17.8,
+        -13.76605,
+        -43.36145
+      ],
+      "mesh_bbox": [
+        7.8,
+        -27.7809,
+        -57.3763,
+        17.8,
+        -13.766,
+        -43.3615
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M45",
+      "model": "core_cube",
+      "bodies": [
+        330
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        -5.0,
+        -59.45,
+        17.8,
+        5.0,
+        -49.45
+      ],
+      "mesh_bbox": [
+        7.8,
+        -5.0,
+        -59.45,
+        17.8,
+        5.0,
+        -49.45
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M46",
+      "model": "core_cube",
+      "bodies": [
+        331
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        13.89332,
+        -57.24903,
+        17.8,
+        27.90818,
+        -43.23417
+      ],
+      "mesh_bbox": [
+        7.8,
+        13.8933,
+        -57.249,
+        17.8,
+        27.9082,
+        -43.2342
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M47",
+      "model": "core_cube",
+      "bodies": [
+        332
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        7.8,
+        33.50196,
+        -43.50196,
+        17.8,
+        43.50196,
+        -33.50196
+      ],
+      "mesh_bbox": [
+        7.8,
+        33.502,
+        -43.502,
+        17.8,
+        43.502,
+        -33.502
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M48",
+      "model": "core_cube",
+      "bodies": [
+        333
+      ],
+      "worst_axis_delta_mm": 1e-05,
+      "cad_bbox": [
+        7.8,
+        43.23417,
+        -27.7809,
+        17.8,
+        57.24903,
+        -13.76605
+      ],
+      "mesh_bbox": [
+        7.8,
+        43.2342,
+        -27.7809,
+        17.8,
+        57.249,
+        -13.766
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "LID3",
+      "model": "retainer",
+      "bodies": [
+        334
+      ],
+      "worst_axis_delta_mm": 0.00162,
+      "cad_bbox": [
+        18.2,
+        -70.0,
+        -70.0,
+        20.2,
+        70.0,
+        69.95536
+      ],
+      "mesh_bbox": [
+        18.2,
+        -69.9987,
+        -69.9986,
+        20.2,
+        69.9984,
+        69.9554
+      ],
+      "CAD_volume": 20990.553,
+      "mesh_volume": 20987.1049,
+      "fractional_volume_difference": -0.000164
+    },
+    {
+      "ref": "PAN4",
+      "model": "carrier_end",
+      "bodies": [
+        335
+      ],
+      "worst_axis_delta_mm": 0.00162,
+      "cad_bbox": [
+        34.6,
+        -70.0,
+        -70.0,
+        47.2,
+        70.0,
+        69.95536
+      ],
+      "mesh_bbox": [
+        34.6,
+        -69.9987,
+        -69.9986,
+        47.2,
+        69.9984,
+        69.9554
+      ],
+      "CAD_volume": 114345.308,
+      "mesh_volume": 114323.3518,
+      "fractional_volume_difference": -0.000192
+    },
+    {
+      "ref": "M49",
+      "model": "core_cube",
+      "bodies": [
+        336
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        43.04,
+        -5.0,
+        46.8,
+        53.04,
+        5.0
+      ],
+      "mesh_bbox": [
+        36.8,
+        43.04,
+        -5.0,
+        46.8,
+        53.04,
+        5.0
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M50",
+      "model": "core_cube",
+      "bodies": [
+        337
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        37.3121,
+        11.31304,
+        46.8,
+        51.32696,
+        25.3279
+      ],
+      "mesh_bbox": [
+        36.8,
+        37.3121,
+        11.313,
+        46.8,
+        51.327,
+        25.3279
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M51",
+      "model": "core_cube",
+      "bodies": [
+        338
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        28.96941,
+        28.96941,
+        46.8,
+        38.96941,
+        38.96941
+      ],
+      "mesh_bbox": [
+        36.8,
+        28.9694,
+        28.9694,
+        46.8,
+        38.9694,
+        38.9694
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M52",
+      "model": "core_cube",
+      "bodies": [
+        339
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        11.44032,
+        37.3121,
+        46.8,
+        25.45518,
+        51.32696
+      ],
+      "mesh_bbox": [
+        36.8,
+        11.4403,
+        37.3121,
+        46.8,
+        25.4552,
+        51.327
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M53",
+      "model": "core_cube",
+      "bodies": [
+        340
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        -5.0,
+        43.04,
+        46.8,
+        5.0,
+        53.04
+      ],
+      "mesh_bbox": [
+        36.8,
+        -5.0,
+        43.04,
+        46.8,
+        5.0,
+        53.04
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M54",
+      "model": "core_cube",
+      "bodies": [
+        341
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        -25.3279,
+        37.43938,
+        46.8,
+        -11.31304,
+        51.45424
+      ],
+      "mesh_bbox": [
+        36.8,
+        -25.3279,
+        37.4394,
+        46.8,
+        -11.313,
+        51.4542
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M55",
+      "model": "core_cube",
+      "bodies": [
+        342
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        -38.96941,
+        28.96941,
+        46.8,
+        -28.96941,
+        38.96941
+      ],
+      "mesh_bbox": [
+        36.8,
+        -38.9694,
+        28.9694,
+        46.8,
+        -28.9694,
+        38.9694
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M56",
+      "model": "core_cube",
+      "bodies": [
+        343
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        -51.45424,
+        11.44032,
+        46.8,
+        -37.43938,
+        25.45518
+      ],
+      "mesh_bbox": [
+        36.8,
+        -51.4542,
+        11.4403,
+        46.8,
+        -37.4394,
+        25.4552
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M57",
+      "model": "core_cube",
+      "bodies": [
+        344
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        -53.04,
+        -5.0,
+        46.8,
+        -43.04,
+        5.0
+      ],
+      "mesh_bbox": [
+        36.8,
+        -53.04,
+        -5.0,
+        46.8,
+        -43.04,
+        5.0
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M58",
+      "model": "core_cube",
+      "bodies": [
+        345
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        -51.45424,
+        -25.45518,
+        46.8,
+        -37.43938,
+        -11.44032
+      ],
+      "mesh_bbox": [
+        36.8,
+        -51.4542,
+        -25.4552,
+        46.8,
+        -37.4394,
+        -11.4403
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M59",
+      "model": "core_cube",
+      "bodies": [
+        346
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        -38.96941,
+        -38.96941,
+        46.8,
+        -28.96941,
+        -28.96941
+      ],
+      "mesh_bbox": [
+        36.8,
+        -38.9694,
+        -38.9694,
+        46.8,
+        -28.9694,
+        -28.9694
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M60",
+      "model": "core_cube",
+      "bodies": [
+        347
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        -25.3279,
+        -51.45424,
+        46.8,
+        -11.31304,
+        -37.43938
+      ],
+      "mesh_bbox": [
+        36.8,
+        -25.3279,
+        -51.4542,
+        46.8,
+        -11.313,
+        -37.4394
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M61",
+      "model": "core_cube",
+      "bodies": [
+        348
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        -5.0,
+        -53.04,
+        46.8,
+        5.0,
+        -43.04
+      ],
+      "mesh_bbox": [
+        36.8,
+        -5.0,
+        -53.04,
+        46.8,
+        5.0,
+        -43.04
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M62",
+      "model": "core_cube",
+      "bodies": [
+        349
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        11.44032,
+        -51.32696,
+        46.8,
+        25.45518,
+        -37.3121
+      ],
+      "mesh_bbox": [
+        36.8,
+        11.4403,
+        -51.327,
+        46.8,
+        25.4552,
+        -37.3121
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M63",
+      "model": "core_cube",
+      "bodies": [
+        350
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        28.96941,
+        -38.96941,
+        46.8,
+        38.96941,
+        -28.96941
+      ],
+      "mesh_bbox": [
+        36.8,
+        28.9694,
+        -38.9694,
+        46.8,
+        38.9694,
+        -28.9694
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "M64",
+      "model": "core_cube",
+      "bodies": [
+        351
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        36.8,
+        37.3121,
+        -25.3279,
+        46.8,
+        51.32696,
+        -11.31304
+      ],
+      "mesh_bbox": [
+        36.8,
+        37.3121,
+        -25.3279,
+        46.8,
+        51.327,
+        -11.313
+      ],
+      "CAD_volume": 999.36,
+      "mesh_volume": 999.36,
+      "fractional_volume_difference": -0.0
+    },
+    {
+      "ref": "LID4",
+      "model": "retainer",
+      "bodies": [
+        352
+      ],
+      "worst_axis_delta_mm": 0.00162,
+      "cad_bbox": [
+        47.2,
+        -70.0,
+        -70.0,
+        49.2,
+        70.0,
+        69.95536
+      ],
+      "mesh_bbox": [
+        47.2,
+        -69.9987,
+        -69.9986,
+        49.2,
+        69.9984,
+        69.9554
+      ],
+      "CAD_volume": 20990.553,
+      "mesh_volume": 20987.1049,
+      "fractional_volume_difference": -0.000164
+    },
+    {
+      "ref": "REAR",
+      "model": "stand",
+      "bodies": [
+        1
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -57,
+        -85,
+        -96,
+        -31,
+        85,
+        49
+      ],
+      "mesh_bbox": [
+        -57.0,
+        -85.0,
+        -96.0,
+        -31.0,
+        85.0,
+        49.0
+      ],
+      "CAD_volume": 155922.614,
+      "mesh_volume": 155938.7366,
+      "fractional_volume_difference": 0.000103
+    },
+    {
+      "ref": "FRONT",
+      "model": "stand",
+      "bodies": [
+        2
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        31.2,
+        -85.0,
+        -96.0,
+        57.2,
+        85.0,
+        49.0
+      ],
+      "mesh_bbox": [
+        31.2,
+        -85.0,
+        -96.0,
+        57.2,
+        85.0,
+        49.0
+      ],
+      "CAD_volume": 155922.614,
+      "mesh_volume": 155938.7366,
+      "fractional_volume_difference": 0.000103
+    },
+    {
+      "ref": "WS1",
+      "model": "wood_screw",
+      "bodies": [
+        27
+      ],
+      "worst_axis_delta_mm": 0.00228,
+      "cad_bbox": [
+        -45.65,
+        -80.9,
+        -104.0,
+        -39.85,
+        -75.1,
+        -88.0
+      ],
+      "mesh_bbox": [
+        -45.6498,
+        -80.8982,
+        -104.0,
+        -39.8523,
+        -75.1003,
+        -88.0
+      ],
+      "CAD_volume": 120.103,
+      "mesh_volume": 119.8271,
+      "fractional_volume_difference": -0.002297
+    },
+    {
+      "ref": "WS2",
+      "model": "wood_screw",
+      "bodies": [
+        28
+      ],
+      "worst_axis_delta_mm": 0.00228,
+      "cad_bbox": [
+        -45.65,
+        75.1,
+        -104.0,
+        -39.85,
+        80.9,
+        -88.0
+      ],
+      "mesh_bbox": [
+        -45.6498,
+        75.1018,
+        -104.0,
+        -39.8523,
+        80.8997,
+        -88.0
+      ],
+      "CAD_volume": 120.103,
+      "mesh_volume": 119.8271,
+      "fractional_volume_difference": -0.002297
+    },
+    {
+      "ref": "WS3",
+      "model": "wood_screw",
+      "bodies": [
+        29
+      ],
+      "worst_axis_delta_mm": 0.00228,
+      "cad_bbox": [
+        40.05,
+        -80.9,
+        -104.0,
+        45.85,
+        -75.1,
+        -88.0
+      ],
+      "mesh_bbox": [
+        40.0502,
+        -80.8982,
+        -104.0,
+        45.8477,
+        -75.1003,
+        -88.0
+      ],
+      "CAD_volume": 120.103,
+      "mesh_volume": 119.8271,
+      "fractional_volume_difference": -0.002297
+    },
+    {
+      "ref": "WS4",
+      "model": "wood_screw",
+      "bodies": [
+        30
+      ],
+      "worst_axis_delta_mm": 0.00228,
+      "cad_bbox": [
+        40.05,
+        75.1,
+        -104.0,
+        45.85,
+        80.9,
+        -88.0
+      ],
+      "mesh_bbox": [
+        40.0502,
+        75.1018,
+        -104.0,
+        45.8477,
+        80.8997,
+        -88.0
+      ],
+      "CAD_volume": 120.103,
+      "mesh_volume": 119.8271,
+      "fractional_volume_difference": -0.002297
+    },
+    {
+      "ref": "WS5",
+      "model": "wood_screw",
+      "bodies": [
+        31
+      ],
+      "worst_axis_delta_mm": 0.00228,
+      "cad_bbox": [
+        77.6,
+        -68.9,
+        -104.0,
+        83.4,
+        -63.1,
+        -88.0
+      ],
+      "mesh_bbox": [
+        77.6002,
+        -68.8982,
+        -104.0,
+        83.3977,
+        -63.1003,
+        -88.0
+      ],
+      "CAD_volume": 120.103,
+      "mesh_volume": 119.8271,
+      "fractional_volume_difference": -0.002297
+    },
+    {
+      "ref": "WS6",
+      "model": "wood_screw",
+      "bodies": [
+        32
+      ],
+      "worst_axis_delta_mm": 0.00228,
+      "cad_bbox": [
+        110.6,
+        -68.9,
+        -104.0,
+        116.4,
+        -63.1,
+        -88.0
+      ],
+      "mesh_bbox": [
+        110.6002,
+        -68.8982,
+        -104.0,
+        116.3977,
+        -63.1003,
+        -88.0
+      ],
+      "CAD_volume": 120.103,
+      "mesh_volume": 119.8271,
+      "fractional_volume_difference": -0.002297
+    },
+    {
+      "ref": "BRIDGE",
+      "model": "motor_plate",
+      "bodies": [
+        33
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -133.8,
+        -62.0,
+        -47.0,
+        -125.8,
+        62.0,
+        47.0
+      ],
+      "mesh_bbox": [
+        -133.8,
+        -62.0,
+        -47.0,
+        -125.8,
+        62.0,
+        47.0
+      ],
+      "CAD_volume": 65183.393,
+      "mesh_volume": 65193.0955,
+      "fractional_volume_difference": 0.000149
+    },
+    {
+      "ref": "MOTOR",
+      "model": "stepper",
+      "bodies": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "worst_axis_delta_mm": 0.01368,
+      "cad_bbox": [
+        -152.8,
+        -21.0,
+        -26.4,
+        -132.3,
+        21.0,
+        6.15
+      ],
+      "mesh_bbox": [
+        -152.8,
+        -21.0,
+        -26.4,
+        -132.3,
+        20.9995,
+        6.1363
+      ],
+      "CAD_volume": 12675.824,
+      "mesh_volume": 12661.4202,
+      "fractional_volume_difference": -0.001136
+    },
+    {
+      "ref": "MB1",
+      "model": "nylon_12",
+      "bodies": [
+        40
+      ],
+      "worst_axis_delta_mm": 0.00053,
+      "cad_bbox": [
+        -136.6,
+        -20.25,
+        -10.75,
+        -122.5,
+        -14.75,
+        -5.25
+      ],
+      "mesh_bbox": [
+        -136.6,
+        -20.25,
+        -10.75,
+        -122.5,
+        -14.75,
+        -5.2505
+      ],
+      "CAD_volume": 128.569,
+      "mesh_volume": 128.3629,
+      "fractional_volume_difference": -0.001603
+    },
+    {
+      "ref": "MN1",
+      "model": "m3_nut",
+      "bodies": [
+        41
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -125.8,
+        -20.67543,
+        -10.75,
+        -123.4,
+        -14.32457,
+        -5.25
+      ],
+      "mesh_bbox": [
+        -125.8,
+        -20.6754,
+        -10.75,
+        -123.4,
+        -14.3246,
+        -5.25
+      ],
+      "CAD_volume": 45.515,
+      "mesh_volume": 45.5439,
+      "fractional_volume_difference": 0.000634
+    },
+    {
+      "ref": "MB2",
+      "model": "nylon_12",
+      "bodies": [
+        42
+      ],
+      "worst_axis_delta_mm": 0.00053,
+      "cad_bbox": [
+        -136.6,
+        14.75,
+        -10.75,
+        -122.5,
+        20.25,
+        -5.25
+      ],
+      "mesh_bbox": [
+        -136.6,
+        14.75,
+        -10.75,
+        -122.5,
+        20.25,
+        -5.2505
+      ],
+      "CAD_volume": 128.569,
+      "mesh_volume": 128.3629,
+      "fractional_volume_difference": -0.001603
+    },
+    {
+      "ref": "MN2",
+      "model": "m3_nut",
+      "bodies": [
+        43
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        -125.8,
+        14.32457,
+        -10.75,
+        -123.4,
+        20.67543,
+        -5.25
+      ],
+      "mesh_bbox": [
+        -125.8,
+        14.3246,
+        -10.75,
+        -123.4,
+        20.6754,
+        -5.25
+      ],
+      "CAD_volume": 45.515,
+      "mesh_volume": 45.5439,
+      "fractional_volume_difference": 0.000634
+    },
+    {
+      "ref": "SHAFT",
+      "model": "spindle",
+      "bodies": [
+        44
+      ],
+      "worst_axis_delta_mm": 0.00196,
+      "cad_bbox": [
+        -133.8,
+        -2.5,
+        -2.5,
+        -123.8,
+        2.5,
+        2.5
+      ],
+      "mesh_bbox": [
+        -133.8,
+        -2.4985,
+        -2.4999,
+        -123.8,
+        2.4997,
+        2.498
+      ],
+      "CAD_volume": 162.802,
+      "mesh_volume": 162.6261,
+      "fractional_volume_difference": -0.00108
+    },
+    {
+      "ref": "DRIVE",
+      "model": "drive",
+      "bodies": [
+        45
+      ],
+      "worst_axis_delta_mm": 0.00272,
+      "cad_bbox": [
+        -130.0,
+        -11.9,
+        -11.9,
+        -59.0,
+        11.9,
+        11.87939
+      ],
+      "mesh_bbox": [
+        -130.0,
+        -11.8973,
+        -11.9,
+        -59.0,
+        11.8983,
+        11.8794
+      ],
+      "CAD_volume": 11484.973,
+      "mesh_volume": 11464.797,
+      "fractional_volume_difference": -0.001757
+    },
+    {
+      "ref": "TUBE",
+      "model": "rotor",
+      "bodies": [
+        46
+      ],
+      "worst_axis_delta_mm": 0.01323,
+      "cad_bbox": [
+        -64.0,
+        -16.0,
+        -16.0,
+        65.0,
+        16.0,
+        15.90969
+      ],
+      "mesh_bbox": [
+        -64.0,
+        -15.9992,
+        -15.9868,
+        65.0,
+        15.9984,
+        15.9097
+      ],
+      "CAD_volume": 18897.551,
+      "mesh_volume": 18868.8352,
+      "fractional_volume_difference": -0.00152
+    },
+    {
+      "ref": "CAP",
+      "model": "cap",
+      "bodies": [
+        47
+      ],
+      "worst_axis_delta_mm": 0.00479,
+      "cad_bbox": [
+        57.9,
+        -14.92703,
+        -15.0,
+        68.0,
+        14.92703,
+        15.0
+      ],
+      "mesh_bbox": [
+        57.9,
+        -14.927,
+        -14.9952,
+        68.0,
+        14.927,
+        14.9952
+      ],
+      "CAD_volume": 3327.436,
+      "mesh_volume": 3332.4342,
+      "fractional_volume_difference": 0.001502
+    },
+    {
+      "ref": "INSERT1",
+      "model": "caddy",
+      "bodies": [
+        48
+      ],
+      "worst_axis_delta_mm": 0.00057,
+      "cad_bbox": [
+        -56.0,
+        -9.74949,
+        0.1,
+        64.4,
+        9.74949,
+        9.75
+      ],
+      "mesh_bbox": [
+        -56.0,
+        -9.7495,
+        0.1,
+        64.4,
+        9.7495,
+        9.7494
+      ],
+      "CAD_volume": 6291.721,
+      "mesh_volume": 6282.7846,
+      "fractional_volume_difference": -0.00142
+    },
+    {
+      "ref": "INSERT2",
+      "model": "caddy",
+      "bodies": [
+        49
+      ],
+      "worst_axis_delta_mm": 0.00057,
+      "cad_bbox": [
+        -56.0,
+        -9.74949,
+        -9.75,
+        64.4,
+        9.74949,
+        -0.1
+      ],
+      "mesh_bbox": [
+        -56.0,
+        -9.7495,
+        -9.7494,
+        64.4,
+        9.7495,
+        -0.1
+      ],
+      "CAD_volume": 6291.721,
+      "mesh_volume": 6282.7846,
+      "fractional_volume_difference": -0.00142
+    },
+    {
+      "ref": "FORMER",
+      "model": "former",
+      "bodies": [
+        50
+      ],
+      "worst_axis_delta_mm": 0.0082,
+      "cad_bbox": [
+        -51.0,
+        -15.8,
+        -15.8,
+        51.2,
+        15.8,
+        15.8
+      ],
+      "mesh_bbox": [
+        -51.0,
+        -15.7918,
+        -15.7918,
+        51.2,
+        15.7991,
+        15.7991
+      ],
+      "CAD_volume": 17292.427,
+      "mesh_volume": 17287.2762,
+      "fractional_volume_difference": -0.000298
+    },
+    {
+      "ref": "L1",
+      "model": "solenoid",
+      "bodies": [
+        51
+      ],
+      "worst_axis_delta_mm": 0.00037,
+      "cad_bbox": [
+        -13.2,
+        -15.8,
+        -15.8,
+        13.2,
+        15.8,
+        15.8
+      ],
+      "mesh_bbox": [
+        -13.1999,
+        -15.8,
+        -15.8,
+        13.1998,
+        15.8,
+        15.7996
+      ],
+      "CAD_volume": 778.199,
+      "mesh_volume": 768.8621,
+      "fractional_volume_difference": -0.011998
+    },
+    {
+      "ref": "POST1",
+      "model": "board_post",
+      "bodies": [
+        52
+      ],
+      "worst_axis_delta_mm": 0.00393,
+      "cad_bbox": [
+        75,
+        -57,
+        -96,
+        85,
+        -47,
+        -88
+      ],
+      "mesh_bbox": [
+        75.0003,
+        -56.9969,
+        -96.0,
+        84.9961,
+        -47.0005,
+        -88.0
+      ],
+      "CAD_volume": 547.679,
+      "mesh_volume": 546.7856,
+      "fractional_volume_difference": -0.001631
+    },
+    {
+      "ref": "CB1",
+      "model": "nylon_20",
+      "bodies": [
+        53
+      ],
+      "worst_axis_delta_mm": 0.00053,
+      "cad_bbox": [
+        77.25,
+        -54.75,
+        -106.4,
+        82.75,
+        -49.25,
+        -84.3
+      ],
+      "mesh_bbox": [
+        77.25,
+        -54.75,
+        -106.4,
+        82.7495,
+        -49.25,
+        -84.3
+      ],
+      "CAD_volume": 185.118,
+      "mesh_volume": 184.8179,
+      "fractional_volume_difference": -0.001621
+    },
+    {
+      "ref": "CN1",
+      "model": "m3_nut",
+      "bodies": [
+        54
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        77.25,
+        -55.17543,
+        -104.8,
+        82.75,
+        -48.82457,
+        -102.4
+      ],
+      "mesh_bbox": [
+        77.25,
+        -55.1754,
+        -104.8,
+        82.75,
+        -48.8246,
+        -102.4
+      ],
+      "CAD_volume": 45.515,
+      "mesh_volume": 45.5439,
+      "fractional_volume_difference": 0.000634
+    },
+    {
+      "ref": "POST2",
+      "model": "board_post",
+      "bodies": [
+        55
+      ],
+      "worst_axis_delta_mm": 0.00393,
+      "cad_bbox": [
+        75,
+        83,
+        -96,
+        85,
+        93,
+        -88
+      ],
+      "mesh_bbox": [
+        75.0003,
+        83.0031,
+        -96.0,
+        84.9961,
+        92.9995,
+        -88.0
+      ],
+      "CAD_volume": 547.679,
+      "mesh_volume": 546.7856,
+      "fractional_volume_difference": -0.001631
+    },
+    {
+      "ref": "CB2",
+      "model": "nylon_20",
+      "bodies": [
+        56
+      ],
+      "worst_axis_delta_mm": 0.00053,
+      "cad_bbox": [
+        77.25,
+        85.25,
+        -106.4,
+        82.75,
+        90.75,
+        -84.3
+      ],
+      "mesh_bbox": [
+        77.25,
+        85.25,
+        -106.4,
+        82.7495,
+        90.75,
+        -84.3
+      ],
+      "CAD_volume": 185.118,
+      "mesh_volume": 184.8179,
+      "fractional_volume_difference": -0.001621
+    },
+    {
+      "ref": "CN2",
+      "model": "m3_nut",
+      "bodies": [
+        57
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        77.25,
+        84.82457,
+        -104.8,
+        82.75,
+        91.17543,
+        -102.4
+      ],
+      "mesh_bbox": [
+        77.25,
+        84.8246,
+        -104.8,
+        82.75,
+        91.1754,
+        -102.4
+      ],
+      "CAD_volume": 45.515,
+      "mesh_volume": 45.5439,
+      "fractional_volume_difference": 0.000634
+    },
+    {
+      "ref": "POST3",
+      "model": "board_post",
+      "bodies": [
+        58
+      ],
+      "worst_axis_delta_mm": 0.00393,
+      "cad_bbox": [
+        155,
+        83,
+        -96,
+        165,
+        93,
+        -88
+      ],
+      "mesh_bbox": [
+        155.0003,
+        83.0031,
+        -96.0,
+        164.9961,
+        92.9995,
+        -88.0
+      ],
+      "CAD_volume": 547.679,
+      "mesh_volume": 546.7856,
+      "fractional_volume_difference": -0.001631
+    },
+    {
+      "ref": "CB3",
+      "model": "nylon_20",
+      "bodies": [
+        59
+      ],
+      "worst_axis_delta_mm": 0.00053,
+      "cad_bbox": [
+        157.25,
+        85.25,
+        -106.4,
+        162.75,
+        90.75,
+        -84.3
+      ],
+      "mesh_bbox": [
+        157.25,
+        85.25,
+        -106.4,
+        162.7495,
+        90.75,
+        -84.3
+      ],
+      "CAD_volume": 185.118,
+      "mesh_volume": 184.8179,
+      "fractional_volume_difference": -0.001621
+    },
+    {
+      "ref": "CN3",
+      "model": "m3_nut",
+      "bodies": [
+        60
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        157.25,
+        84.82457,
+        -104.8,
+        162.75,
+        91.17543,
+        -102.4
+      ],
+      "mesh_bbox": [
+        157.25,
+        84.8246,
+        -104.8,
+        162.75,
+        91.1754,
+        -102.4
+      ],
+      "CAD_volume": 45.515,
+      "mesh_volume": 45.5439,
+      "fractional_volume_difference": 0.000634
+    },
+    {
+      "ref": "POST4",
+      "model": "board_post",
+      "bodies": [
+        61
+      ],
+      "worst_axis_delta_mm": 0.00393,
+      "cad_bbox": [
+        155,
+        -57,
+        -96,
+        165,
+        -47,
+        -88
+      ],
+      "mesh_bbox": [
+        155.0003,
+        -56.9969,
+        -96.0,
+        164.9961,
+        -47.0005,
+        -88.0
+      ],
+      "CAD_volume": 547.679,
+      "mesh_volume": 546.7856,
+      "fractional_volume_difference": -0.001631
+    },
+    {
+      "ref": "CB4",
+      "model": "nylon_20",
+      "bodies": [
+        62
+      ],
+      "worst_axis_delta_mm": 0.00053,
+      "cad_bbox": [
+        157.25,
+        -54.75,
+        -106.4,
+        162.75,
+        -49.25,
+        -84.3
+      ],
+      "mesh_bbox": [
+        157.25,
+        -54.75,
+        -106.4,
+        162.7495,
+        -49.25,
+        -84.3
+      ],
+      "CAD_volume": 185.118,
+      "mesh_volume": 184.8179,
+      "fractional_volume_difference": -0.001621
+    },
+    {
+      "ref": "CN4",
+      "model": "m3_nut",
+      "bodies": [
+        63
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        157.25,
+        -55.17543,
+        -104.8,
+        162.75,
+        -48.82457,
+        -102.4
+      ],
+      "mesh_bbox": [
+        157.25,
+        -55.1754,
+        -104.8,
+        162.75,
+        -48.8246,
+        -102.4
+      ],
+      "CAD_volume": 45.515,
+      "mesh_volume": 45.5439,
+      "fractional_volume_difference": 0.000634
+    },
+    {
+      "ref": "GUARD",
+      "model": "rf_guard",
+      "bodies": [
+        64
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        72,
+        -74,
+        -96,
+        122,
+        -10,
+        -68
+      ],
+      "mesh_bbox": [
+        72.0,
+        -74.0,
+        -96.0,
+        122.0,
+        -10.0,
+        -68.0
+      ],
+      "CAD_volume": 27857.735,
+      "mesh_volume": 27860.3803,
+      "fractional_volume_difference": 9.5e-05
+    },
+    {
+      "ref": "CTRL",
+      "model": "console",
+      "bodies": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268
+      ],
+      "worst_axis_delta_mm": 0.0,
+      "cad_bbox": [
+        75.0,
+        -57.0,
+        -89.905,
+        165.0,
+        93.575,
+        -72.605
+      ],
+      "mesh_bbox": [
+        75.0,
+        -57.0,
+        -89.905,
+        165.0,
+        93.575,
+        -72.605
+      ]
+    },
+    {
+      "ref": "G1",
+      "model": "gradient",
+      "bodies": [
+        65,
+        66
+      ],
+      "worst_axis_delta_mm": 1e-05,
+      "cad_bbox": [
+        -65.0,
+        17.395,
+        -31.0,
+        65.0,
+        27.795,
+        31.0
+      ],
+      "mesh_bbox": [
+        -65.0,
+        17.395,
+        -31.0,
+        65.0,
+        27.795,
+        31.0
+      ]
+    },
+    {
+      "ref": "G2",
+      "model": "gradient",
+      "bodies": [
+        67,
+        68
+      ],
+      "worst_axis_delta_mm": 1e-05,
+      "cad_bbox": [
+        -65.0,
+        -27.795,
+        -31.0,
+        65.0,
+        -17.395,
+        31.0
+      ],
+      "mesh_bbox": [
+        -65.0,
+        -27.795,
+        -31.0,
+        65.0,
+        -17.395,
+        31.0
+      ]
+    }
+  ]
+}

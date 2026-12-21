@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Desktop MRI • Simulated scans</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#152e30;--b:#d2ded9;--a:#146c5e;--mute:#536766;--paper:#f3f5f1;--panel:#fff;--line:#dce4e0;--mono:'SFMono-Regular','Consolas','Liberation Mono',monospace}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.5 system-ui,sans-serif}
+main{width:min(1360px,94%);margin:0 auto;padding:24px 0 64px}header,.pair,.toolbar,.brand,.plate-head,.line,.status,.hero,.row{display:flex;align-items:center;gap:12px}
+header,.plate-head,.hero,.toolbar,.line{justify-content:space-between}
+header{border-bottom:1px solid var(--b);padding-bottom:17px}
+.logo{width:37px;height:37px;color:var(--a)}
+.brand{font-size:19px;font-weight:650;letter-spacing:-.7px}.brand span{color:var(--mute);font-weight:430}
+.tag,.number,.kicker,small,code{font:12px/1.45 var(--mono);letter-spacing:.04em}
+.tag,.kicker,.number{font-weight:bold;text-transform:uppercase;letter-spacing:.115em}
+.tag{color:#106350;background:#e1eee8;padding:7px 12px;border-radius:4px}
+h1,h2,h3,p,figure,dl,dd{margin:0}h1{font-size:clamp(28px,3.8vw,48px);font-weight:590;line-height:1.13;letter-spacing:-.05em}
+.kicker{color:var(--a);margin:0 0 8px}h2{font-size:20px;letter-spacing:-.5px;font-weight:600}
+h3{font-size:15px;line-height:1.25;font-weight:650}
+.hero{margin:25px 0 20px;align-items:flex-end;gap:24px}
+.hero p{margin:8px 0 0;color:var(--mute);max-width:740px;font-size:15px}
+.chosen{min-width:288px}.chosen label{display:block;color:var(--mute);font-size:13px;font-weight:550;margin-bottom:6px}
+button,input,select{font:inherit;color:inherit;cursor:pointer}
+select{max-width:100%;width:100%;background:white;border:1px solid #aebfba;padding:10px 12px;border-radius:8px;outline-offset:3px}
+button{border:0;background:transparent;padding:7px 11px;font-size:13px;line-height:1.45;white-space:nowrap;border-radius:5px;font-weight:550}
+button:focus-visible,select:focus-visible,input:focus-visible,canvas:focus-visible,summary:focus-visible{outline:3px solid #cf8326;outline-offset:3px}
+button:hover{background:#e2eee8}button[aria-pressed=true]{background:var(--ink);color:#fff}
+.seg{display:inline-flex;padding:3px;gap:2px;background:#e6ede8;border-radius:7px}
+.toolbar{font-size:14px;color:#294a44;font-weight:550;flex-wrap:wrap;border-top:1px solid var(--line);padding:16px 0}
+.board{background:var(--panel);border:1px solid var(--b);border-radius:16px;padding:22px}
+.plots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.plate-head{align-items:center;margin-bottom:12px;justify-content:flex-start;gap:10px;min-height:31px}
+.number{color:#287866;border:1px solid #adccc0;border-radius:50px;padding:5px 7px;font-size:11px}
+.img{background:#0b1c21;aspect-ratio:1;border-radius:9px;overflow:hidden}
+canvas{display:block;width:100%;height:auto}.img canvas{cursor:crosshair}
+figcaption{color:var(--mute);font-size:13px;margin:10px 0 0;min-height:2.9em}
+.depth{display:grid;grid-template-columns:170px 1fr 92px;align-items:center;gap:18px;margin:19px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.depth strong{font-size:14px;font-weight:600}.depth strong span{color:var(--a)}
+input[type=range]{width:100%;accent-color:var(--a);min-height:26px;margin:0}
+#framepos{font:14px var(--mono);text-align:right}
+.notes{margin-top:14px;display:grid;grid-template-columns:1.5fr .96fr;gap:16px}
+.box{padding:21px;border:1px solid var(--b);border-radius:14px;background:white}
+#label,#units{color:var(--mute);font-size:13px}
+#profiles{margin:10px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--mute);font-size:12px;align-items:center;margin-top:3px}
+.legend span:before{content:'';display:inline-block;width:15px;height:3px;border-radius:3px;vertical-align:middle;background:var(--p);margin-right:5px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:12px 6px;margin-top:15px}
+dt{font-size:12px;color:var(--mute)}
+dd{font-size:22px;letter-spacing:-.04em;font-weight:610;font-variant-numeric:tabular-nums}
+.status{background:#e8f3ec;color:#155745;border-radius:7px;line-height:1.42;padding:10px 14px;font-size:13px;margin-top:13px}
+.status.weak{background:#fbf0dc;color:#824f15}
+.foot{font-size:13px;color:var(--mute);margin:17px 0 0}
+details{border-top:1px solid var(--b);margin:20px 0;padding:16px 0}summary{cursor:pointer;color:var(--a);font-weight:600}details p{max-width:950px;margin-top:12px;font-size:14px;line-height:1.65}
+#viewnote{margin-top:14px;color:var(--mute);font-size:13px}#method{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:980px){.hero{align-items:flex-start;flex-direction:column;gap:14px}
+.plots{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px}.notes{grid-template-columns:1fr}.badge{display:none}.chosen{width:100%}.board{padding:16px}}
+@media(max-width:600px){main{width:94%;padding-top:12px}.brand{font-size:16px;gap:6px}.brand span{display:none}.tag{font-size:10px;letter-spacing:.06em}.pair{justify-content:space-between;width:100%}
+.hero p{font-size:14px}.hero{margin:17px 0}.chosen{min-width:0}.toolbar{gap:9px}.board{padding:12px}.plots{gap:14px 11px}.number{font-size:10px;padding:3px}.plate-head{gap:5px;margin-bottom:6px}h3{font-size:13px}.depth{grid-template-columns:1fr auto;gap:7px}.depth input{grid-row:2;grid-column:span 2}figcaption{font-size:12px}.box{padding:14px}.line{flex-wrap:wrap;gap:3px}.img{border-radius:6px}#framepos{font-size:13px}button{padding:6px 8px}h2{font-size:18px}dd{font-size:19px}}
+</style></head>
+<body><main>
+<header><div class="brand"><svg class="logo" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><g transform="rotate(24 20 20)"><ellipse cx="12" cy="20" rx="8" ry="15"/><ellipse cx="20" cy="20" rx="8" ry="15"/><ellipse cx="28" cy="20" rx="8" ry="15"/></g></svg>Desktop MRI <span> / &nbsp; Scan lab</span></div><div class="tag">Simulated data</div></header>
+<section class="hero"><div><div class="kicker" id="sample"></div><h1 id="headline"></h1><p id="subtitle"></p></div>
+<div class="chosen"><label for="preset">Experiment</label><select id="preset" aria-label="Experiment"></select></div></section>
+<div class="toolbar"><div class="pair"><span>View</span><div class="seg" id="plane" role="group" aria-label="Viewing plane"></div></div>
+<div class="pair"><span>Signal</span><div class="seg" id="channel" role="group" aria-label="Signal component"></div></div>
+<div class="pair"><span>Noise</span><div class="seg" id="noise" role="group" aria-label="Noise multiplier"></div></div></div>
+<section class="board"><div class="plots" id="plots"></div>
+<div class="depth" id="depth"><strong id="depthlabel"></strong><input id="frame" aria-label="Section position" type="range" min="0" max="6" step="1" value="3"><output id="framepos" for="frame"></output></div><div id="viewnote"></div></section>
+<section class="notes"><div class="box"><div class="line"><h2>Signal across a row</h2><span id="label"></span></div><canvas id="profiles" width="1300" height="304" role="img" aria-label="Signal profiles for the selected row of all four images"></canvas><div class="legend" id="legend"></div></div>
+<div class="box"><div class="line"><h2>Acquisition</h2><small id="units"></small></div>
+<dl><div><dt>Minimum time</dt><dd id="duration"></dd></div><div><dt>RF shots</dt><dd id="shots"></dd></div><div><dt>Grid pitch</dt><dd id="pitch"></dd></div><div><dt>Central echo SNR</dt><dd id="snr"></dd></div></dl>
+<div class="status" id="warning"></div></div></section>
+<p class="foot" id="scale"></p>
+<details><summary>How to read this simulation</summary>
+<p>The scanner measures the combined RF signal from the sensitive volume. One transverse field gradient changes the encoded direction as the specimen turns. A second gradient adds phase along the bore. A single axial sample integrates depth. Multiple axial samples allow separate axial bins to be reconstructed.</p>
+<p>The first panel uses exact Fourier samples of an analytic object on the same limited grid. The second models the transmit pulses, stationary coil, imperfect gradients and relaxation with ideal magnet placement. The third adds a representative magnet set, small placement errors, a 155 Hz offset after tuning and a simulated indexing error. The fourth adds Gaussian receiver noise. The same noise pattern is scaled in all three noise settings.</p>
+<p id="method"></p>
+<p>The estimate uses assumed sample water content and relaxation (3 s longitudinal recovery time for water), a noiseless reference carrier, a constant temperature, no nearby interference and a working receiver. A real device could produce a weaker signal or no detectable echo. The leaf film uses a much denser, noiseless calculation. This page shows the coarser demo scenarios. Physical validation starts with water and an empty reference.</p>
+<p>Offline only. The page has no hardware access. Open the saved complex arrays under <code>engineering/results/virtual</code> to inspect the data independently.</p></details>
+</main><script>
+'use strict';
+const data=/*DATA*/{};
+const $=id=>document.getElementById(id);
+const set=(key,txt)=>$(key).textContent=txt;
+const presets=[
+ ['volume','Leaf · seven depths','Thick leaf','Seven depths through a leaf','Each image uses the same coarse grid. Switch planes or move through the sections to see which structures survive.'],
+ ['side','Leaf · long projection','Thick leaf','Along the length of the leaf','One angle and eleven axial samples give a side projection. The dimension across the viewing direction remains integrated.'],
+ ['cross','Leaf · cross projection','Thick leaf','A projected leaf cross-section','Twelve views constrain the outline. All depths contribute to the same image.'],
+ ['quick_leaf','Leaf · quick projection','Thick leaf','A shorter leaf scan','Short listening windows and fewer repetitions leave a weaker central echo. Look for an unstable outline as noise increases.'],
+ ['profile','Water · first profile','Water','The first water test','Seven transverse samples at a single angle. A real test should show a repeatable profile that vanishes in the empty holder.'],
+ ['tube','Water · tapered tube','Water tube','A 1.5 mL test shape','A single view across a filled tube. The water is modeled as a 31 mm column with a tapered end. The receive coil and field errors reduce signal at the ends. Actual tube dimensions will vary.'],
+ ['disk','Water · cross projection','Water','A uniform water column','Twelve angles around a round water sample give a simple test of symmetry and centring. Depth is integrated.'],
+ ['quick_water','Water · quick projection','Water','A shorter water scan','Two repetitions of the phase pair reduce the acquisition time. The central signal is weaker than in the longer water experiment.'],
+ ['control','Water · seven depths','Water','Water across seven depths','A short ideal water cylinder is the control for the three-dimensional leaf experiment.'],
+ ['twin','Two channels · projection','Two water channels','Can two channels be separated?','An asymmetric pair of ideal water columns tests separation and handedness. A real test requires a sealed sample with a known orientation.']
+];
+const stages=['Linear reference','Coils and pulses','Magnet variation','With noise'];
+const notes=['The same sampling grid with ideal fields.','Finite pulses, coil sensitivity and real trace geometry.','One simulated set near the median of 300 field spreads.','Assumed receiver noise added before reconstruction.'];
+const tones=['#5f748b','#25845d','#ba6614','#212647'];
+const bits=['Reference','Coils','Magnets','Noisy'];
+let p,plane=0,mode=0,noise=0,depth=0,row=0,g;
+presets.forEach(([id,label])=>$('preset').add(new Option(label,id)));
+for(let i=0;i<4;i++){
+ let fig=document.createElement('figure');
+ fig.innerHTML='<div class="plate-head"><span class="number">0'+(i+1)+'</span><h3>'+stages[i]+'</h3></div><div class="img"><canvas width="600" height="600" id="img'+i+'" role="img" tabindex="0" aria-label="'+stages[i]+'. Select a row with the arrow keys."></canvas></div><figcaption>'+notes[i]+'</figcaption>';
+ $('plots').appendChild(fig);
+ let item=document.createElement('span'); item.textContent=bits[i];item.style.setProperty('--p',tones[i]);$('legend').appendChild(item);
+ $('img'+i).onclick=e=>{let b=e.target.getBoundingClientRect();row=Math.max(0,Math.min(g.h-1,Math.floor((1-(e.clientY-b.top)/b.height)*g.h)));render()};
+ $('img'+i).onkeydown=e=>{if(['ArrowUp','ArrowDown'].includes(e.key)){e.preventDefault();row=Math.min(g.h-1,Math.max(0,row+(e.key==='ArrowUp'?1:-1)));render()}}
+}
+function choices(id,items,sel,f){
+ const node=$(id);node.replaceChildren();
+ items.forEach((s,i)=>{const a=document.createElement('button');a.type='button';a.textContent=s;
+ a.setAttribute('aria-pressed',String(i===sel));a.onclick=()=>{Array.from(node.children).forEach((el,j)=>el.setAttribute('aria-pressed',String(i===j)));f(i)};node.appendChild(a)})
+}
+function dimensions(){
+ if(p.na===1)return {w:p.n,h:p.nz,d:1,name:p.nz===1?'Profile':'Side',ax:'T',ay:'Z',fixed:'',pitch:p.span/p.n,step:p.zspan/p.nz,rows:p.zspan};
+ if(plane===0)return {w:p.n,h:p.n,d:p.nz,name:'Transverse',ax:'X',ay:'Y',fixed:'Z',pitch:p.span/p.n,step:p.zspan/p.nz,rows:p.span};
+ return {w:p.n,h:p.nz,d:p.n,name:'Lengthwise',ax:plane===1?'X':'Y',ay:'Z',fixed:plane===1?'Y':'X',pitch:p.span/p.n,step:p.span/p.n,rows:p.zspan};
+}
+function channel(v){return mode===0?Math.hypot(...v):v[0]}
+function sample(i,x,y){
+ const m=i<3?i:3+noise;
+ let ix;
+ if(p.na===1)ix=y*p.n+x;
+ else if(plane===0)ix=(depth*p.n+y)*p.n+x;
+ else if(plane===1)ix=(y*p.n+depth)*p.n+x;
+ else ix=(y*p.n+x)*p.n+depth;
+ return channel(p.maps[m][ix]);
+}
+function shade(t){
+ let v=Math.max(0,Math.min(1,Math.abs(t)));
+ const stops=t<0?[[10,25,30],[106,62,41],[243,149,69],[255,205,107]]:[[10,25,30],[56,84,92],[157,189,193],[252,250,231]];
+ const u=3*v,a=Math.min(2,Math.floor(u));
+ const col=stops[a].map((c,k)=>Math.round(c+(stops[a+1][k]-c)*(u-a)));
+ return 'rgb('+col.join(',')+')';
+}
+function plate(i){
+ let c=$('img'+i).getContext('2d');const L=600;
+ c.fillStyle=shade(0);c.fillRect(0,0,L,L);
+ if(g.h===1){
+   let y0=mode===0?.85:.58,H=mode===0?.66:.43;
+   c.strokeStyle='#466069';c.lineWidth=2;c.beginPath();c.moveTo(20,y0*L);c.lineTo(580,y0*L);c.stroke();
+   c.strokeStyle='#bfebe0';c.lineWidth=5;c.fillStyle='#eff7e6';c.beginPath();
+   for(let x=0;x<g.w;x++){let u=(x+.5)/g.w*L,v=L*(y0-H*sample(i,x,0));c.lineTo(u,v)}
+   c.stroke();
+   for(let x=0;x<g.w;x++){c.beginPath();c.arc((x+.5)/g.w*L,L*(y0-H*sample(i,x,0)),8,0,Math.PI*2);c.fill()}
+ }else{
+   const width=Math.min(L,L*p.span/g.rows),X=(L-width)*.5;
+   if(width<L){c.fillStyle='#061116';c.fillRect(0,0,L,L)}
+   for(let y=0;y<g.h;y++)for(let x=0;x<g.w;x++){
+    let left=Math.round(X+x*width/g.w),top=Math.round((g.h-1-y)*L/g.h);
+    c.fillStyle=shade(sample(i,x,y));
+    c.fillRect(left,top,Math.round(X+(x+1)*width/g.w)-left,Math.round((g.h-y)*L/g.h)-top)
+   }
+   let v=L*(g.h-.5-row)/g.h;c.fillStyle='#eff1d5';
+   for(let [x,j] of [[X+5,1],[595-X,-1]]){c.beginPath();c.moveTo(x,v-10);c.lineTo(x+15*j,v);c.lineTo(x,v+10);c.fill()}
+ }
+}
+function profile(){
+ let a=$('profiles'),b=a.getBoundingClientRect(),width=Math.max(240,Math.round(b.width)),height=Math.max(150,Math.round(width*.225));
+ a.width=width*2;a.height=height*2;let c=a.getContext('2d');c.scale(2,2);
+ let values=Array.from({length:4},(_,i)=>Array.from({length:g.w},(_,x)=>sample(i,x,row)));
+ let l=38,r=width-18,t=16,d=height-26,low=mode===0?0:Math.min(-.2,...values.flat()),high=Math.max(1,...values.flat());
+ const xx=u=>l+u*(r-l),yy=v=>d-(v-low)/(high-low)*(d-t);
+ c.font='11px system-ui';c.fillStyle='#435d5c';c.textAlign='right';
+ for(let v of [0,.5,1]){c.beginPath();c.strokeStyle=v===0?'#abbbb5':'#e5e9e5';c.lineWidth=1;c.moveTo(l,yy(v));c.lineTo(r,yy(v));c.stroke();c.fillText(v.toFixed(1),l-8,yy(v)+4)}
+ for(let i=0;i<4;i++){c.lineWidth=i===3?2.45:1.85;c.strokeStyle=tones[i];c.fillStyle=tones[i];
+ c.beginPath();c.setLineDash(i===0?[5,4]:[]);values[i].forEach((v,x)=>c.lineTo(xx((x+.5)/g.w),yy(v)));c.stroke();c.setLineDash([]);
+ values[i].forEach((v,x)=>{c.beginPath();c.arc(xx((x+.5)/g.w),yy(v),2.65,0,7);c.fill()})}
+ c.textAlign='left';c.fillStyle='#435d5c';c.fillText('−'+(p.span/2)+' mm',l,height-4);
+ c.textAlign='center';c.fillText(g.ax+' · 0',xx(.5),height-4);c.textAlign='right';c.fillText('+'+(p.span/2)+' mm',r,height-4);
+}
+const signed=v=>(v>0?'+':'')+v.toFixed(1)+' mm';
+function render(){
+ g=dimensions();
+ set('framepos',signed((depth-Math.floor(g.d/2))*g.step));
+ set('depthlabel',g.fixed+' section  '+(depth+1)+' / '+g.d);
+ $('depth').hidden=g.d===1;
+ for(let i=0;i<4;i++)plate(i);
+ set('units',p.na+' view'+(p.na>1?'s':'')+' · '+p.n+' × '+p.nz);
+ set('duration',p.minute+' min');set('pitch',g.pitch.toFixed(2)+((g.h>1&&Math.abs(g.pitch-g.rows/g.h)>.001)?' × '+(g.rows/g.h).toFixed(2):'')+' mm');set('shots',p.shot.toLocaleString('en-US'));
+ set('snr',(p.snr/2**noise).toFixed(1));let count=p.risk[noise];
+ set('warning',count+' of '+p.trials+' noise trials had at least one weak phase reference. '+(count>=p.trials*.25?'Expect unreliable contrast.':'Physical signal strength is unknown.'));
+ $('warning').className='status'+(count>=p.trials*.25?' weak':'');
+ set('viewnote',g.h===1?'The points are the seven reconstructed bins.':g.ax+' points right and '+g.ay+' points up. Select a row in any image to compare profiles. '+(mode?'Amber marks negative signal.':'Brightness represents magnitude.'));
+ set('label',g.h===1?'Relative amplitude':g.ay+' = '+signed((row-Math.floor(g.h/2))*g.rows/g.h));
+ set('scale','Images use the native bins without smoothing. One brightness scale spans the last three panels, every depth and every noise level. The linear reference has its own scale. The displayed pitch is a sampling interval. Physical resolution can be worse.');
+ const e=p.experiment;
+ set('method','The minimum time excludes index motion and USB transfers. '+p.pair+' phase pairs per point at '+p.tr+' s between shots. Nominal echo time '+(e.tau*.002).toFixed(2)+' ms. Listening window '+e.span+' μs. The central echo signal-to-noise ratio divides the median noiseless centre amplitude by one quadrature’s noise deviation after averaging. A weak reference falls below four such deviations. The trial count comes from 160 independent noise draws on one field realization.');
+ profile()
+}
+function reset(){
+ g=dimensions();depth=Math.floor(g.d/2);row=Math.floor(g.h/2);
+ $('frame').max=g.d-1;$('frame').value=depth;render()
+}
+function choose(){
+ p=data[$('preset').value];let spec=presets.find(x=>x[0]===$('preset').value);
+ plane=0;set('sample',spec[2]+'  /  '+p.span+((p.na===1&&p.nz>1&&p.zspan!==p.span)?' × '+p.zspan:'')+' mm field');set('headline',spec[3]);set('subtitle',spec[4]);
+ const multi=p.na>1&&p.nz>1;
+ choices('plane',multi?['XY','XZ','YZ']:[p.na===1?(p.nz===1?'Profile':'Side projection'):'Integrated depth'],0,i=>{plane=i;reset()});
+ reset()
+}
+choices('channel',['Magnitude','Signed'],0,i=>{mode=i;render()});
+choices('noise',['1×','2×','4×'],0,i=>{noise=i;render()});
+$('frame').oninput=e=>{depth=+e.target.value;render()};
+$('preset').onchange=choose;
+if(Object.hasOwn(data,location.hash.slice(1)))$('preset').value=location.hash.slice(1);
+choose();window.addEventListener('resize',profile);
+</script></body></html>
+

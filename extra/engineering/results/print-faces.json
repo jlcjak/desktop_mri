@@ -1,0 +1,553 @@
+{
+  "rf_guard": {
+    "name": "Coil terminal guard",
+    "point": [
+      0,
+      12,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Coil terminal guard",
+        "face": "F13:-z",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Coil terminal guard",
+            "face": "F13:-z",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Coil terminal guard"
+    ],
+    "bytes": 632884
+  },
+  "stand": {
+    "name": "Bore frame",
+    "point": [
+      0,
+      30,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Bore frame",
+        "face": "F23:-z",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Bore frame",
+            "face": "F23:-z",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Bore frame"
+    ],
+    "warning": [
+      "Bore frame: face 14: reaches the 25\u00b0 asked (smallest angle 25.01\u00b0); its shaping stopped at a bound (Points), for information only",
+      "Bore frame: face 63: smallest angle 6.85\u00b0, short of the 25\u00b0 asked (stopped by: Corner, Crowded)",
+      "Bore frame: face 77: reaches the 25\u00b0 asked (smallest angle 25.25\u00b0); its shaping stopped at a bound (Rounds), for information only",
+      "Bore frame: face 78: smallest angle 13.28\u00b0, short of the 25\u00b0 asked (stopped by: Rounds)"
+    ],
+    "bytes": 1044884
+  },
+  "carrier_centre": {
+    "name": "Centre carrier",
+    "point": [
+      45,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Centre carrier",
+        "face": "F11:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Centre carrier",
+            "face": "F11:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Centre carrier"
+    ],
+    "warning": [
+      "Centre carrier: face 88: reaches the 25\u00b0 asked (smallest angle 25.03\u00b0); its shaping stopped at a bound (Points), for information only"
+    ],
+    "bytes": 940284
+  },
+  "carrier_end": {
+    "name": "End carrier",
+    "point": [
+      45,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "End carrier",
+        "face": "F11:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "End carrier",
+            "face": "F11:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "End carrier"
+    ],
+    "warning": [
+      "End carrier: face 88: reaches the 25\u00b0 asked (smallest angle 25.03\u00b0); its shaping stopped at a bound (Points), for information only"
+    ],
+    "bytes": 948284
+  },
+  "retainer": {
+    "name": "Retainer",
+    "point": [
+      45,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Retainer",
+        "face": "F17:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Retainer",
+            "face": "F17:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Retainer"
+    ],
+    "bytes": 380384
+  },
+  "cap": {
+    "name": "Front stop",
+    "point": [
+      7,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Front stop",
+        "face": "F47:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Front stop",
+            "face": "F47:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Front stop"
+    ],
+    "bytes": 535384
+  },
+  "caddy": {
+    "name": "Split insert",
+    "point": [
+      0,
+      5,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Split insert",
+        "face": "F9:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Split insert",
+            "face": "F9:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Split insert"
+    ],
+    "bytes": 639984
+  },
+  "fit_plug": {
+    "name": "Journal coupon",
+    "point": [
+      0,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Journal coupon",
+        "face": "F5:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Journal coupon",
+            "face": "F5:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Journal coupon"
+    ],
+    "bytes": 164984
+  },
+  "fit_tile": {
+    "name": "Fit coupon",
+    "point": [
+      -30,
+      13,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Fit coupon",
+        "face": "F12:-z",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Fit coupon",
+            "face": "F12:-z",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Fit coupon"
+    ],
+    "warning": [
+      "Fit coupon: face 10: reaches the 25\u00b0 asked (smallest angle 25.05\u00b0); its shaping stopped at a bound (Points), for information only"
+    ],
+    "bytes": 291784
+  },
+  "drive": {
+    "name": "Floating drive",
+    "point": [
+      5,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Floating drive",
+        "face": "F12:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Floating drive",
+            "face": "F12:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Floating drive"
+    ],
+    "bytes": 947784
+  },
+  "bridge_sleeve": {
+    "name": "bridge sleeve",
+    "point": [
+      4,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "bridge sleeve",
+        "face": "F4:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "bridge sleeve",
+            "face": "F4:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "bridge sleeve"
+    ],
+    "bytes": 618284
+  },
+  "middle_spacer": {
+    "name": "middle spacer",
+    "point": [
+      4,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "middle spacer",
+        "face": "F4:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "middle spacer",
+            "face": "F4:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "middle spacer"
+    ],
+    "bytes": 130884
+  },
+  "outer_spacer": {
+    "name": "outer spacer",
+    "point": [
+      4,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "outer spacer",
+        "face": "F4:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "outer spacer",
+            "face": "F4:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "outer spacer"
+    ],
+    "bytes": 146384
+  },
+  "board_post": {
+    "name": "board post",
+    "point": [
+      3,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "board post",
+        "face": "F4:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "board post",
+            "face": "F4:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "board post"
+    ],
+    "bytes": 104484
+  },
+  "motor_plate": {
+    "name": "Motor bridge",
+    "point": [
+      0,
+      -15,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Motor bridge",
+        "face": "F18:-z",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Motor bridge",
+            "face": "F18:-z",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Motor bridge"
+    ],
+    "bytes": 888284
+  },
+  "rotor": {
+    "name": "Specimen barrel",
+    "point": [
+      0,
+      -7,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Specimen barrel",
+        "face": "F17:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Specimen barrel",
+            "face": "F17:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Specimen barrel"
+    ],
+    "warning": [
+      "Specimen barrel: face 19: reaches the 25\u00b0 asked (smallest angle 25.27\u00b0); its shaping stopped at a bound (Points), for information only"
+    ],
+    "bytes": 1299584
+  },
+  "former": {
+    "name": "RF former",
+    "point": [
+      14,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "RF former",
+        "face": "F11:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "RF former",
+            "face": "F11:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "RF former"
+    ],
+    "warning": [
+      "RF former: face 0: smallest angle 11.35\u00b0, short of the 25\u00b0 asked (stopped by: Narrow, Corner)",
+      "RF former: face 14: smallest angle 11.36\u00b0, short of the 25\u00b0 asked (stopped by: Corner, Narrow)",
+      "RF former: face 15: smallest angle 8.16\u00b0, short of the 25\u00b0 asked (stopped by: Corner)",
+      "RF former: face 16: smallest angle 21.21\u00b0, short of the 25\u00b0 asked (stopped by: Rounds)",
+      "RF former: face 17: smallest angle 15.96\u00b0, short of the 25\u00b0 asked (stopped by: Rounds)",
+      "RF former: face 19: smallest angle 6.75\u00b0, short of the 25\u00b0 asked (stopped by: Corner)",
+      "RF former: face 20: smallest angle 5.89\u00b0, short of the 25\u00b0 asked (stopped by: Corner, Rounds)",
+      "RF former: face 21: smallest angle 24.95\u00b0, short of the 25\u00b0 asked (stopped by: Rounds)",
+      "RF former: face 22: smallest angle 5.45\u00b0, short of the 25\u00b0 asked (stopped by: Corner, Rounds)"
+    ],
+    "bytes": 2330484
+  },
+  "loading_mask": {
+    "name": "Loading shutter",
+    "point": [
+      -48,
+      0,
+      0
+    ],
+    "report": {
+      "bodySet": {
+        "body": "Loading shutter",
+        "face": "F8:bottom",
+        "saved_with_design": false
+      },
+      "faces": {
+        "all_set": true,
+        "bodies": [
+          {
+            "body": "Loading shutter",
+            "face": "F8:bottom",
+            "status": "set"
+          }
+        ]
+      }
+    },
+    "orientation": [
+      "Loading shutter"
+    ],
+    "bytes": 335084
+  }
+}

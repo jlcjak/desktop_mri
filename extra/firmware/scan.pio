@@ -1,0 +1,43 @@
+; GP0 conversion clock. Rising edge launches the 8-bit bus.
+; Falling edge acquires the analog input. Each clock phase is 3 system ticks.
+; One leading period makes IN read the PREVIOUS rising edge, at rise+8.
+; Four clocks are budgeted for the output and input mapping registers and
+; synchronisers. This leaves 4 clocks for pads, traces and converter delay.
+; X is set to the number of input bytes minus one.
+.program converter
+.side_set 1
+.wrap_target
+    nop         side 1 [2]
+    nop         side 0 [2]
+read_bus:
+    nop         side 1 [1]
+    in pins, 8  side 1
+    jmp x-- read_bus side 0 [2]
+halt:
+    jmp halt    side 0
+.wrap
+
+; GP9. DMA sends LSB first, one sample per 132 MHz cycle. End with zero.
+.program carrier
+.wrap_target
+    out pins, 1
+.wrap
+
+; GP10/11/12 = RF enable, T and A. Divider 12, 11 ticks per microsecond.
+; Each 32-bit word holds ten 3-bit states followed by two ignored bits.
+; X is preloaded as zero. PULL NOBLOCK reads X whenever a frame is missing.
+; Thus a stalled control DMA cannot leave any enable on indefinitely.
+.program gates
+.wrap_target
+    pull noblock
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [10]
+    out pins, 3 [9]
+.wrap

@@ -1,0 +1,14 @@
+{
+  "f_Hz": 1536509,
+  "NA_m2": 0.011920961819605686,
+  "air_emf_V_per_Vm": 0.0003838889141989847,
+  "peak_1ml_coil_uV": 0.5737178344906845,
+  "peak_1ml_ADC_mV": 25.278910395830525,
+  "receive_gain_VV": 44061.57326148274,
+  "mV_m_for_1ml_ideal": 1.4944891953647403,
+  "mV_m_for_0p75V_adc_peak": 44.340000378672556,
+  "approx_tank_impedance_ohm": 1029.3135234862987,
+  "induced_tank_uV_per_10mV_1pF": 99.37168534848648,
+  "cap_injection_equiv_ml": 10.040591657555698,
+  "caveat": "Single far-field CW and one arbitrary capacitive path at resonance. No field or emissions assumed to exist. Ignore saturation above available ADC range. Near-field magnetic pickup follows a different law. Peak water values assume full recovery."
+}

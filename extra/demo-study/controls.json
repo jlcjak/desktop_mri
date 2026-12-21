@@ -1,0 +1,242 @@
+[
+  {
+    "plan": "quick",
+    "name": "raspberry",
+    "noise": 1,
+    "count": 120,
+    "dark": 120,
+    "p05_med_p95": [
+      0.225,
+      0.321,
+      0.431
+    ]
+  },
+  {
+    "plan": "quick",
+    "name": "raspberry",
+    "noise": 2,
+    "count": 120,
+    "dark": 110,
+    "p05_med_p95": [
+      0.133,
+      0.317,
+      0.543
+    ]
+  },
+  {
+    "plan": "quick",
+    "name": "olive",
+    "noise": 1,
+    "count": 120,
+    "dark": 17,
+    "p05_med_p95": [
+      0.469,
+      0.562,
+      0.667
+    ]
+  },
+  {
+    "plan": "quick",
+    "name": "olive",
+    "noise": 2,
+    "count": 120,
+    "dark": 31,
+    "p05_med_p95": [
+      0.377,
+      0.555,
+      0.77
+    ]
+  },
+  {
+    "plan": "quick",
+    "name": "pepper",
+    "noise": 1,
+    "count": 120,
+    "dark": 19,
+    "p05_med_p95": [
+      0.449,
+      0.575,
+      0.72
+    ]
+  },
+  {
+    "plan": "quick",
+    "name": "pepper",
+    "noise": 2,
+    "count": 120,
+    "dark": 35,
+    "p05_med_p95": [
+      0.327,
+      0.563,
+      0.858
+    ]
+  },
+  {
+    "plan": "quick",
+    "name": "solid",
+    "noise": 1,
+    "count": 120,
+    "dark": 0,
+    "p05_med_p95": [
+      1.095,
+      1.182,
+      1.286
+    ]
+  },
+  {
+    "plan": "quick",
+    "name": "solid",
+    "noise": 2,
+    "count": 120,
+    "dark": 0,
+    "p05_med_p95": [
+      0.997,
+      1.174,
+      1.39
+    ]
+  },
+  {
+    "plan": "quick",
+    "name": "cucumber",
+    "noise": 1,
+    "count": 120,
+    "dark": 120,
+    "p05_med_p95": [
+      0.226,
+      0.289,
+      0.359
+    ]
+  },
+  {
+    "plan": "quick",
+    "name": "cucumber",
+    "noise": 2,
+    "count": 120,
+    "dark": 120,
+    "p05_med_p95": [
+      0.164,
+      0.286,
+      0.428
+    ]
+  },
+  {
+    "plan": "overnight",
+    "name": "raspberry",
+    "noise": 1,
+    "count": 120,
+    "dark": 120,
+    "p05_med_p95": [
+      0.003,
+      0.029,
+      0.098
+    ]
+  },
+  {
+    "plan": "overnight",
+    "name": "raspberry",
+    "noise": 2,
+    "count": 120,
+    "dark": 120,
+    "p05_med_p95": [
+      0.007,
+      0.061,
+      0.203
+    ]
+  },
+  {
+    "plan": "overnight",
+    "name": "olive",
+    "noise": 1,
+    "count": 40,
+    "dark": 40,
+    "p05_med_p95": [
+      0.134,
+      0.191,
+      0.255
+    ]
+  },
+  {
+    "plan": "overnight",
+    "name": "olive",
+    "noise": 2,
+    "count": 40,
+    "dark": 40,
+    "p05_med_p95": [
+      0.118,
+      0.206,
+      0.335
+    ]
+  },
+  {
+    "plan": "overnight",
+    "name": "pepper",
+    "noise": 1,
+    "count": 40,
+    "dark": 40,
+    "p05_med_p95": [
+      0.155,
+      0.214,
+      0.311
+    ]
+  },
+  {
+    "plan": "overnight",
+    "name": "pepper",
+    "noise": 2,
+    "count": 40,
+    "dark": 39,
+    "p05_med_p95": [
+      0.13,
+      0.245,
+      0.463
+    ]
+  },
+  {
+    "plan": "overnight",
+    "name": "solid",
+    "noise": 1,
+    "count": 120,
+    "dark": 0,
+    "p05_med_p95": [
+      0.97,
+      1.047,
+      1.127
+    ]
+  },
+  {
+    "plan": "overnight",
+    "name": "solid",
+    "noise": 2,
+    "count": 120,
+    "dark": 0,
+    "p05_med_p95": [
+      0.895,
+      1.057,
+      1.221
+    ]
+  },
+  {
+    "plan": "overnight",
+    "name": "cucumber",
+    "noise": 1,
+    "count": 40,
+    "dark": 40,
+    "p05_med_p95": [
+      0.024,
+      0.051,
+      0.095
+    ]
+  },
+  {
+    "plan": "overnight",
+    "name": "cucumber",
+    "noise": 2,
+    "count": 40,
+    "dark": 40,
+    "p05_med_p95": [
+      0.022,
+      0.075,
+      0.177
+    ]
+  }
+]

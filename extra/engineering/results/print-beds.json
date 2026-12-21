@@ -1,0 +1,1654 @@
+{
+  "note": "Model-only 3MF layouts. No printer profile. Centres in mm, nominal footprint 220 mm square.",
+  "total_parts": 41,
+  "runs": 20,
+  "hours": 109.49444444444444,
+  "grams": {
+    "natural": 703.34,
+    "green": 291.6
+  },
+  "beds": [
+    {
+      "row": {
+        "file": "01-gauges.3mf",
+        "runs": 1,
+        "parts_per_run": 2,
+        "color": "natural",
+        "fill_pct": 35,
+        "brim_mm": 0,
+        "support": "off",
+        "bed_edge_mm": 54.206,
+        "between_parts_mm": 15.206,
+        "g_per_run": 12.23,
+        "minutes_per_run": 82.8,
+        "height_mm": 9.4
+      },
+      "sha256": "20dbbd577a5637c694197182d2572122604344a5a2f62456f050dc933177ddf0",
+      "source_digests": {
+        "fit_tile": "b0831965d2691a155c9f41533579130a3ba36cefb8661e3c8f68adb647beb18c",
+        "fit_plug": "945feb6eff4c4fa8d37924d717b59e4f4d7f9139d724ef5467cabe546eda18ad"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "35%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "0"
+      ],
+      "objects": [
+        {
+          "name": "fit_tile",
+          "lo": [
+            55.0,
+            91.0,
+            0.0
+          ],
+          "hi": [
+            127.0,
+            129.0,
+            5.0
+          ],
+          "triangles": 5834
+        },
+        {
+          "name": "fit_plug",
+          "lo": [
+            142.205567,
+            98.200881,
+            -1.9000000062163735e-07
+          ],
+          "hi": [
+            165.794434,
+            121.79911899999999,
+            9.39999981
+          ],
+          "triangles": 3298
+        }
+      ],
+      "seconds": 4967,
+      "toolpath_min": [
+        55.21,
+        91.21,
+        0.2
+      ],
+      "toolpath_max": [
+        165.584,
+        128.79,
+        9.4
+      ]
+    },
+    {
+      "row": {
+        "file": "02-stand.3mf",
+        "runs": 2,
+        "parts_per_run": 1,
+        "color": "natural",
+        "fill_pct": 35,
+        "brim_mm": 0,
+        "support": "off",
+        "bed_edge_mm": 25.0,
+        "between_parts_mm": null,
+        "g_per_run": 116.2,
+        "minutes_per_run": 689.4,
+        "height_mm": 26.0
+      },
+      "sha256": "04876d108cc97fec779780a28e3a5658a04b80e7cf46e11ecff1ba26034b0be7",
+      "source_digests": {
+        "stand": "69068857f98db2933af6c0cfc18925f7b89cd55c06343ef54c989228f9a5ffa8"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "35%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "0"
+      ],
+      "objects": [
+        {
+          "name": "stand",
+          "lo": [
+            25.0,
+            37.5,
+            0.0
+          ],
+          "hi": [
+            195.0,
+            182.5,
+            26.0
+          ],
+          "triangles": 20896
+        }
+      ],
+      "seconds": 41364,
+      "toolpath_min": [
+        25.21,
+        37.71,
+        0.2
+      ],
+      "toolpath_max": [
+        194.79,
+        182.29,
+        26.0
+      ]
+    },
+    {
+      "row": {
+        "file": "03-end-tray.3mf",
+        "runs": 2,
+        "parts_per_run": 1,
+        "color": "natural",
+        "fill_pct": 35,
+        "brim_mm": 0,
+        "support": "off",
+        "bed_edge_mm": 40.0,
+        "between_parts_mm": null,
+        "g_per_run": 91.9,
+        "minutes_per_run": 555.0,
+        "height_mm": 12.6
+      },
+      "sha256": "072aa14c5644bebb0e7302ddac234b6a86b5820d8976d29ef8f27873587292b5",
+      "source_digests": {
+        "carrier_end": "8b2a5a4a76736c80ee81687373cb30b39439afb0f325b47ab50465132b2ebef7"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "35%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "0"
+      ],
+      "objects": [
+        {
+          "name": "carrier_end",
+          "lo": [
+            40.00008799999999,
+            40.022400000000005,
+            1.9000000062163735e-07
+          ],
+          "hi": [
+            179.999905,
+            179.9776,
+            12.60000019
+          ],
+          "triangles": 18964
+        }
+      ],
+      "seconds": 33303,
+      "toolpath_min": [
+        40.21,
+        40.233,
+        0.2
+      ],
+      "toolpath_max": [
+        179.79,
+        179.76,
+        12.6
+      ]
+    },
+    {
+      "row": {
+        "file": "04-centre-tray.3mf",
+        "runs": 2,
+        "parts_per_run": 1,
+        "color": "natural",
+        "fill_pct": 35,
+        "brim_mm": 0,
+        "support": "off",
+        "bed_edge_mm": 40.0,
+        "between_parts_mm": null,
+        "g_per_run": 92.63,
+        "minutes_per_run": 551.9,
+        "height_mm": 12.6
+      },
+      "sha256": "786e6ec6029a32ff53985c38078ae76e7ee7a1e8c42404e306c04f71cfe4fc6a",
+      "source_digests": {
+        "carrier_centre": "474e9c15e3f69e4df1cd20e302c67e4cd0ef50bf4e0fa9eda40dc8d4117e1a3a"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "35%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "0"
+      ],
+      "objects": [
+        {
+          "name": "carrier_centre",
+          "lo": [
+            40.00008799999999,
+            40.022400000000005,
+            1.9000000062163735e-07
+          ],
+          "hi": [
+            179.999905,
+            179.9776,
+            12.60000019
+          ],
+          "triangles": 18804
+        }
+      ],
+      "seconds": 33115,
+      "toolpath_min": [
+        40.21,
+        40.233,
+        0.2
+      ],
+      "toolpath_max": [
+        179.79,
+        179.76,
+        12.6
+      ]
+    },
+    {
+      "row": {
+        "file": "05-motor-plate.3mf",
+        "runs": 1,
+        "parts_per_run": 1,
+        "color": "natural",
+        "fill_pct": 35,
+        "brim_mm": 0,
+        "support": "off",
+        "bed_edge_mm": 48.0,
+        "between_parts_mm": null,
+        "g_per_run": 51.98,
+        "minutes_per_run": 319.0,
+        "height_mm": 8.0
+      },
+      "sha256": "c235d7a4c03853a7d4c3ea20057f4691f3ca805908a27f3670918dfbffca7221",
+      "source_digests": {
+        "motor_plate": "6ec87690d294d5ae740fcde3af295767159c0152e3273ccf5c9d2d98c9e1dd74"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "35%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "0"
+      ],
+      "objects": [
+        {
+          "name": "motor_plate",
+          "lo": [
+            48.0,
+            63.0,
+            0.0
+          ],
+          "hi": [
+            172.0,
+            157.0,
+            8.0
+          ],
+          "triangles": 17764
+        }
+      ],
+      "seconds": 19139,
+      "toolpath_min": [
+        48.21,
+        63.21,
+        0.2
+      ],
+      "toolpath_max": [
+        171.79,
+        156.79,
+        8.0
+      ]
+    },
+    {
+      "row": {
+        "file": "06-former.3mf",
+        "runs": 1,
+        "parts_per_run": 1,
+        "color": "natural",
+        "fill_pct": 35,
+        "brim_mm": 6,
+        "support": "off",
+        "bed_edge_mm": 88.2,
+        "between_parts_mm": null,
+        "g_per_run": 21.74,
+        "minutes_per_run": 104.0,
+        "height_mm": 102.2
+      },
+      "sha256": "184374b858a50408a55ddc5fe9c776a9cd5b33efdf8dc95d61b985c9c14b2286",
+      "source_digests": {
+        "former": "74cdb07b1842d021ab9c9f76562c9ed65477bd647971c25b7ea5d41bca849e13"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "35%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "6"
+      ],
+      "objects": [
+        {
+          "name": "former",
+          "lo": [
+            94.200407,
+            94.200561,
+            4.999999987376214e-07
+          ],
+          "hi": [
+            125.799593,
+            125.79943999999999,
+            102.1999975
+          ],
+          "triangles": 46608
+        }
+      ],
+      "seconds": 6237,
+      "toolpath_min": [
+        89.883,
+        89.884,
+        0.2
+      ],
+      "toolpath_max": [
+        130.116,
+        130.116,
+        102.2
+      ]
+    },
+    {
+      "row": {
+        "file": "07-insert-pair.3mf",
+        "runs": 1,
+        "parts_per_run": 2,
+        "color": "natural",
+        "fill_pct": 35,
+        "brim_mm": 8,
+        "support": "off",
+        "bed_edge_mm": 75.175,
+        "between_parts_mm": 18.35,
+        "g_per_run": 15.93,
+        "minutes_per_run": 92.8,
+        "height_mm": 120.4
+      },
+      "sha256": "bd47b885d4b05ceb85a981185bc27624a673ae0422526cc04c902d0c543215d3",
+      "source_digests": {
+        "caddy": "b273866256561e133f9542bcbb640bd5d610eaa306db67a145ce5bf21a9b09fa"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "35%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "8"
+      ],
+      "objects": [
+        {
+          "name": "caddy",
+          "lo": [
+            100.250513,
+            83.17500079999999,
+            -2.0000000233721948e-07
+          ],
+          "hi": [
+            119.749487,
+            92.82499879999999,
+            120.4000018
+          ],
+          "triangles": 12798
+        },
+        {
+          "name": "caddy",
+          "lo": [
+            100.250513,
+            127.175001,
+            -2.0000000233721948e-07
+          ],
+          "hi": [
+            119.749487,
+            136.824999,
+            120.4000018
+          ],
+          "triangles": 12798
+        }
+      ],
+      "seconds": 5569,
+      "toolpath_min": [
+        93.133,
+        75.786,
+        0.2
+      ],
+      "toolpath_max": [
+        126.866,
+        143.936,
+        120.4
+      ]
+    },
+    {
+      "row": {
+        "file": "08-lid.3mf",
+        "runs": 4,
+        "parts_per_run": 1,
+        "color": "green",
+        "fill_pct": 35,
+        "brim_mm": 0,
+        "support": "off",
+        "bed_edge_mm": 40.0,
+        "between_parts_mm": null,
+        "g_per_run": 26.79,
+        "minutes_per_run": 211.1,
+        "height_mm": 2.0
+      },
+      "sha256": "b52a74bc0b415c08e46e40b8b5b625c74395ddd3307514e2faf81daff81a49f0",
+      "source_digests": {
+        "retainer": "c20a600a96e4a1a31d5bc2094d667bb199ecbe3676b4f72a9e614a4bdedc6b5c"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "35%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "0"
+      ],
+      "objects": [
+        {
+          "name": "retainer",
+          "lo": [
+            40.000420000000005,
+            40.022397,
+            0.0
+          ],
+          "hi": [
+            179.99958099999998,
+            179.977597,
+            2.0
+          ],
+          "triangles": 7606
+        }
+      ],
+      "seconds": 12664,
+      "toolpath_min": [
+        40.211,
+        40.234,
+        0.2
+      ],
+      "toolpath_max": [
+        179.788,
+        179.76,
+        2.0
+      ]
+    },
+    {
+      "row": {
+        "file": "09-spacers.3mf",
+        "runs": 1,
+        "parts_per_run": 16,
+        "color": "green",
+        "fill_pct": 85,
+        "brim_mm": 3,
+        "support": "off",
+        "bed_edge_mm": 56.0,
+        "between_parts_mm": 12.0,
+        "g_per_run": 23.26,
+        "minutes_per_run": 251.1,
+        "height_mm": 14.4
+      },
+      "sha256": "d0d87e75fc85551521a22de51962c4bfe5378ef1e8fca1ca2af94f2bbdbc9812",
+      "source_digests": {
+        "outer_spacer": "41ce539e5fc41e3e1e0eec8ad997f6cb57afc4c29de3739d9b5cff37a269a1e3",
+        "middle_spacer": "e3b8a760c3bddbdaa25a169a0df7c5e6d4dba0f68e197bebf4e3bead0b8151fc",
+        "board_post": "9bb651175172d456aa03833fdf8724cafa0e786856bb06156b27b82d483e6e60"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "85%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "3"
+      ],
+      "objects": [
+        {
+          "name": "outer_spacer",
+          "lo": [
+            59.0000838,
+            59.0008578,
+            -1.9000000062163735e-07
+          ],
+          "hi": [
+            70.9999158,
+            70.99914079999999,
+            14.39999981
+          ],
+          "triangles": 2926
+        },
+        {
+          "name": "outer_spacer",
+          "lo": [
+            89.0000838,
+            59.0008578,
+            -1.9000000062163735e-07
+          ],
+          "hi": [
+            100.9999158,
+            70.99914079999999,
+            14.39999981
+          ],
+          "triangles": 2926
+        },
+        {
+          "name": "outer_spacer",
+          "lo": [
+            119.000084,
+            59.0008578,
+            -1.9000000062163735e-07
+          ],
+          "hi": [
+            130.999916,
+            70.99914079999999,
+            14.39999981
+          ],
+          "triangles": 2926
+        },
+        {
+          "name": "outer_spacer",
+          "lo": [
+            149.000084,
+            59.0008578,
+            -1.9000000062163735e-07
+          ],
+          "hi": [
+            160.99991599999998,
+            70.99914079999999,
+            14.39999981
+          ],
+          "triangles": 2926
+        },
+        {
+          "name": "outer_spacer",
+          "lo": [
+            59.0000838,
+            89.00085779999999,
+            -1.9000000062163735e-07
+          ],
+          "hi": [
+            70.9999158,
+            100.99914079999999,
+            14.39999981
+          ],
+          "triangles": 2926
+        },
+        {
+          "name": "outer_spacer",
+          "lo": [
+            89.0000838,
+            89.00085779999999,
+            -1.9000000062163735e-07
+          ],
+          "hi": [
+            100.9999158,
+            100.99914079999999,
+            14.39999981
+          ],
+          "triangles": 2926
+        },
+        {
+          "name": "outer_spacer",
+          "lo": [
+            119.000084,
+            89.00085779999999,
+            -1.9000000062163735e-07
+          ],
+          "hi": [
+            130.999916,
+            100.99914079999999,
+            14.39999981
+          ],
+          "triangles": 2926
+        },
+        {
+          "name": "outer_spacer",
+          "lo": [
+            149.000084,
+            89.00085779999999,
+            -1.9000000062163735e-07
+          ],
+          "hi": [
+            160.99991599999998,
+            100.99914079999999,
+            14.39999981
+          ],
+          "triangles": 2926
+        },
+        {
+          "name": "middle_spacer",
+          "lo": [
+            59.0000838,
+            119.000239,
+            0.0
+          ],
+          "hi": [
+            70.9999158,
+            130.99975999999998,
+            11.0
+          ],
+          "triangles": 2616
+        },
+        {
+          "name": "middle_spacer",
+          "lo": [
+            89.0000838,
+            119.000239,
+            0.0
+          ],
+          "hi": [
+            100.9999158,
+            130.99975999999998,
+            11.0
+          ],
+          "triangles": 2616
+        },
+        {
+          "name": "middle_spacer",
+          "lo": [
+            119.000084,
+            119.000239,
+            0.0
+          ],
+          "hi": [
+            130.999916,
+            130.99975999999998,
+            11.0
+          ],
+          "triangles": 2616
+        },
+        {
+          "name": "middle_spacer",
+          "lo": [
+            149.000084,
+            119.000239,
+            0.0
+          ],
+          "hi": [
+            160.99991599999998,
+            130.99975999999998,
+            11.0
+          ],
+          "triangles": 2616
+        },
+        {
+          "name": "board_post",
+          "lo": [
+            60.0000103,
+            150.000057,
+            0.0
+          ],
+          "hi": [
+            69.9999913,
+            159.999943,
+            8.0
+          ],
+          "triangles": 2088
+        },
+        {
+          "name": "board_post",
+          "lo": [
+            90.0000103,
+            150.000057,
+            0.0
+          ],
+          "hi": [
+            99.9999913,
+            159.999943,
+            8.0
+          ],
+          "triangles": 2088
+        },
+        {
+          "name": "board_post",
+          "lo": [
+            120.000011,
+            150.000057,
+            0.0
+          ],
+          "hi": [
+            129.999992,
+            159.999943,
+            8.0
+          ],
+          "triangles": 2088
+        },
+        {
+          "name": "board_post",
+          "lo": [
+            150.000011,
+            150.000057,
+            0.0
+          ],
+          "hi": [
+            159.999992,
+            159.999943,
+            8.0
+          ],
+          "triangles": 2088
+        }
+      ],
+      "seconds": 15066,
+      "toolpath_min": [
+        56.488,
+        56.494,
+        0.2
+      ],
+      "toolpath_max": [
+        163.514,
+        162.516,
+        14.4
+      ]
+    },
+    {
+      "row": {
+        "file": "10-barrel-and-sleeves.3mf",
+        "runs": 1,
+        "parts_per_run": 5,
+        "color": "green",
+        "fill_pct": 85,
+        "brim_mm": 6,
+        "support": "off",
+        "bed_edge_mm": 57.0,
+        "between_parts_mm": 12.075,
+        "g_per_run": 72.9,
+        "minutes_per_run": 674.8,
+        "height_mm": 129.0
+      },
+      "sha256": "4bbb82e2dc2b6d4c4e6b18b079d470183f9846698bc01c0b1a2286122177a7f7",
+      "source_digests": {
+        "rotor": "ca06779ee28113b517cb1cc3d311c43980b7ca3d9285c02f3882e078340a80c9",
+        "bridge_sleeve": "7c41dc8fa9c6574758293d099d04731253e1517d089da402a5bf54425c316d96"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "85%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "6"
+      ],
+      "objects": [
+        {
+          "name": "rotor",
+          "lo": [
+            94.000354,
+            94.045297,
+            0.0
+          ],
+          "hi": [
+            125.99964800000001,
+            125.954706,
+            129.0
+          ],
+          "triangles": 25990
+        },
+        {
+          "name": "bridge_sleeve",
+          "lo": [
+            63.000599799999996,
+            63.000224,
+            -4.999999987376214e-07
+          ],
+          "hi": [
+            76.99939979999999,
+            76.99977700000001,
+            68.8000025
+          ],
+          "triangles": 12364
+        },
+        {
+          "name": "bridge_sleeve",
+          "lo": [
+            143.000599,
+            63.000224,
+            -4.999999987376214e-07
+          ],
+          "hi": [
+            156.99939899999998,
+            76.99977700000001,
+            68.8000025
+          ],
+          "triangles": 12364
+        },
+        {
+          "name": "bridge_sleeve",
+          "lo": [
+            63.000599799999996,
+            143.000224,
+            -4.999999987376214e-07
+          ],
+          "hi": [
+            76.99939979999999,
+            156.999777,
+            68.8000025
+          ],
+          "triangles": 12364
+        },
+        {
+          "name": "bridge_sleeve",
+          "lo": [
+            143.000599,
+            143.000224,
+            -4.999999987376214e-07
+          ],
+          "hi": [
+            156.99939899999998,
+            156.999777,
+            68.8000025
+          ],
+          "triangles": 12364
+        }
+      ],
+      "seconds": 40486,
+      "toolpath_min": [
+        57.636,
+        57.644,
+        0.2
+      ],
+      "toolpath_max": [
+        162.361,
+        162.362,
+        129.0
+      ]
+    },
+    {
+      "row": {
+        "file": "11-drive.3mf",
+        "runs": 1,
+        "parts_per_run": 1,
+        "color": "green",
+        "fill_pct": 85,
+        "brim_mm": 8,
+        "support": "off",
+        "bed_edge_mm": 90.1,
+        "between_parts_mm": null,
+        "g_per_run": 13.35,
+        "minutes_per_run": 112.4,
+        "height_mm": 71.0
+      },
+      "sha256": "cf2874b7e5951cbde46c8b31f202042771156ecd07c824a68b085e188f393c1d",
+      "source_digests": {
+        "drive": "82b347eefd01004a9bbe81d40e99d31a4fd587e026e1f9d14dd3688bda0e0d42"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "85%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "8"
+      ],
+      "objects": [
+        {
+          "name": "drive",
+          "lo": [
+            98.100407,
+            98.110454,
+            0.0
+          ],
+          "hi": [
+            121.89959400000001,
+            121.889549,
+            71.0
+          ],
+          "triangles": 18954
+        }
+      ],
+      "seconds": 6743,
+      "toolpath_min": [
+        95.608,
+        95.619,
+        0.2
+      ],
+      "toolpath_max": [
+        124.393,
+        124.403,
+        71.0
+      ]
+    },
+    {
+      "row": {
+        "file": "12-cap.3mf",
+        "runs": 1,
+        "parts_per_run": 1,
+        "color": "green",
+        "fill_pct": 85,
+        "brim_mm": 0,
+        "support": "off",
+        "bed_edge_mm": 95.0,
+        "between_parts_mm": null,
+        "g_per_run": 4.2,
+        "minutes_per_run": 36.8,
+        "height_mm": 10.1
+      },
+      "sha256": "9ee40abb8864a3cbc58d36246d9377da6beed6f3c6a7228c83f02f542ccc0a9a",
+      "source_digests": {
+        "cap": "b88ea2f422fc87d765cdd14e879aeb094e6581670b4aaaf9a1e577f94f0329aa"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "85%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "0"
+      ],
+      "objects": [
+        {
+          "name": "cap",
+          "lo": [
+            95.07297,
+            95.0,
+            1.9000000062163735e-07
+          ],
+          "hi": [
+            124.927029,
+            125.0,
+            10.10000019
+          ],
+          "triangles": 10706
+        }
+      ],
+      "seconds": 2209,
+      "toolpath_min": [
+        95.293,
+        95.21,
+        0.2
+      ],
+      "toolpath_max": [
+        124.707,
+        124.79,
+        10.2
+      ]
+    },
+    {
+      "row": {
+        "file": "13-guard.3mf",
+        "runs": 1,
+        "parts_per_run": 1,
+        "color": "green",
+        "fill_pct": 35,
+        "brim_mm": 0,
+        "support": "snug, bed only",
+        "bed_edge_mm": 78.0,
+        "between_parts_mm": null,
+        "g_per_run": 28.17,
+        "minutes_per_run": 184.2,
+        "height_mm": 28.0
+      },
+      "sha256": "199b77f59894ae1e9132b911fea94f01f253c1340bd285780ef10420d3a68002",
+      "source_digests": {
+        "rf_guard": "2e0cbd9f59b68f9b5dde621357a9191845f3ff3c504c767ced3814d68eb61e0d"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "35%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "0",
+        "--support-material",
+        "--support-material-buildplate-only",
+        "--support-material-style",
+        "snug",
+        "--support-material-threshold",
+        "25",
+        "--support-material-xy-spacing",
+        ".35",
+        "--support-material-contact-distance",
+        ".2",
+        "--support-material-interface-layers",
+        "3",
+        "--support-material-interface-spacing",
+        ".15"
+      ],
+      "objects": [
+        {
+          "name": "rf_guard",
+          "lo": [
+            77.999999,
+            85.0,
+            0.0
+          ],
+          "hi": [
+            141.999999,
+            135.0,
+            28.0
+          ],
+          "triangles": 12656
+        }
+      ],
+      "seconds": 11052,
+      "toolpath_min": [
+        78.21,
+        85.21,
+        0.2
+      ],
+      "toolpath_max": [
+        141.79,
+        134.79,
+        28.0
+      ]
+    },
+    {
+      "row": {
+        "file": "14-loading-mask.3mf",
+        "runs": 1,
+        "parts_per_run": 1,
+        "color": "green",
+        "fill_pct": 35,
+        "brim_mm": 0,
+        "support": "off",
+        "bed_edge_mm": 41.006,
+        "between_parts_mm": null,
+        "g_per_run": 42.56,
+        "minutes_per_run": 274.9,
+        "height_mm": 6.6
+      },
+      "sha256": "049e992894696a15ba77bac32e4fcdd68d04651d0483ceed433854f8f270ac24",
+      "source_digests": {
+        "loading_mask": "e5769d1638099f4ed1cc98f42a2683515f884b0d0ecc6a1fd60c0e19280fde8e"
+      },
+      "preview_only": [
+        "--threads",
+        "4",
+        "--nozzle-diameter",
+        "0.4",
+        "--filament-diameter",
+        "1.75",
+        "--filament-density",
+        "1.27",
+        "--layer-height",
+        "0.2",
+        "--first-layer-height",
+        "0.2",
+        "--perimeters",
+        "4",
+        "--top-solid-layers",
+        "5",
+        "--bottom-solid-layers",
+        "5",
+        "--fill-density",
+        "35%",
+        "--fill-pattern",
+        "gyroid",
+        "--elefant-foot-compensation",
+        "0.12",
+        "--extrusion-width",
+        "0.45",
+        "--external-perimeter-extrusion-width",
+        "0.42",
+        "--first-layer-extrusion-width",
+        "0.45",
+        "--perimeter-generator",
+        "arachne",
+        "--skirts",
+        "0",
+        "--bed-shape",
+        "0x0,220x0,220x220,0x220",
+        "--perimeter-speed",
+        "38",
+        "--external-perimeter-speed",
+        "26",
+        "--infill-speed",
+        "64",
+        "--filament-max-volumetric-speed",
+        "8",
+        "--brim-width",
+        "0"
+      ],
+      "objects": [
+        {
+          "name": "loading_mask",
+          "lo": [
+            41.026450999999994,
+            41.006214,
+            -4.999999969612645e-08
+          ],
+          "hi": [
+            178.973549,
+            178.993793,
+            6.59999995
+          ],
+          "triangles": 6700
+        }
+      ],
+      "seconds": 16492,
+      "toolpath_min": [
+        41.236,
+        41.216,
+        0.2
+      ],
+      "toolpath_max": [
+        178.756,
+        178.784,
+        6.6
+      ]
+    }
+  ]
+}

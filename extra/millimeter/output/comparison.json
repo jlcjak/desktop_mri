@@ -1,0 +1,67 @@
+{
+  "origin": "simulated",
+  "note": "Same object, same analytic magnet pack. Compare the archived overnight\nsequence with the new one. The earlier solver uses transverse spoiling\nbetween shots and a single echo. These are model comparisons only.\n",
+  "v1_overnight": {
+    "name": "three channels",
+    "T1_range_s": [
+      0.041,
+      0.152
+    ],
+    "T2_range_s": [
+      0.04,
+      0.14
+    ],
+    "pitch_mm": 0.26,
+    "spins": 12672,
+    "equiv_ml": 0.01743583922742335,
+    "envelope_ml": 0.22272307200000002,
+    "g": {
+      "angles": 16,
+      "radial": 13,
+      "axial": 15,
+      "fov": 20,
+      "fovz": 24.0,
+      "gt": -6.17,
+      "ga": 7.85,
+      "transverse_x": 0.36,
+      "axial_origin": 0.992,
+      "steps": 4075.77,
+      "direction": 1
+    },
+    "tau": 1800,
+    "pairs": 6,
+    "tr": 0.75,
+    "width": 41,
+    "span": 170,
+    "rough": true,
+    "noise_seed": 626,
+    "centre_Hz": 1539558.9901804992,
+    "linewidth_span_Hz": [
+      2239.6529585612006,
+      2334.005514823599
+    ],
+    "B1": [
+      0.9636748898449522,
+      1.0082153952856445
+    ],
+    "adc_mV_ml": 26.623335652704466,
+    "sigma_mV_one_axis": 0.6101833365566717,
+    "peak_mV": 0.42397430249234075,
+    "central_SNR_median": 0.6944519949771882,
+    "angular_error_deg_max": 0.5156659397144749,
+    "min_minutes": 468.0
+  },
+  "angular_window": 0.73,
+  "unsmoothed_FWHM_mm": [
+    2.5112551271592576,
+    2.5110920207195657,
+    2.4220591218374894
+  ],
+  "blur_sigma_0p55_FWHM_mm": [
+    2.7003324966352493,
+    2.700154525011159,
+    2.6517054707847207
+  ],
+  "projection": "Central z plane, signed and no Gaussian smoothing. Noise-free plot uses exact simulated references.",
+  "median_reference_snr": 0.6944519949771882
+}

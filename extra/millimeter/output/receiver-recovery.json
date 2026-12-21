@@ -1,0 +1,201 @@
+{
+  "overview": "Receiver recovery only. Two 120 us saturation challenges spaced by 1.4 ms with another 20 us and an assumed 6 us exponential tail at CLIP. At the second recording, add 1 microvolt peak at CLIP. This is an imposed boundary, not a radio driver test. No semiconductor substitutes. Saved TI OPA356 models, inherited supplies, 5 pF ADC load and excluded parts as listed. The digital open-node warnings persist. No measured electronics.",
+  "source": "https://www.ti.com/lit/zip/sbom848",
+  "schematic": "boards/console/console.kicad_sch",
+  "raw_sha256": "cc530e5fefb311e77f9e5e90d7ab69932a2b97a06a003504a62b8e71807860ed",
+  "tool": "kicad_sim",
+  "ops": [
+    {
+      "exclude": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "F1",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7",
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "SW1",
+        "SW2",
+        "TP1",
+        "TP2",
+        "TP3",
+        "TP4",
+        "TP5",
+        "U1",
+        "U2",
+        "U3",
+        "U4",
+        "U5",
+        "U9",
+        "U10",
+        "Y1"
+      ]
+    },
+    {
+      "options": {
+        "save_all_currents": false
+      },
+      "show": false,
+      "run": ".tran 12n 2370u",
+      "directives": [
+        ".options rshunt=1e11",
+        "Vanalogue +3V3A 0 3.3",
+        "Vmain +5V 0 5",
+        "Vdigital +3V3 0 3.3",
+        "Vbus VBUS 0 5",
+        "Vcore +1V1 0 1.1",
+        "Rrefload VRT VRB 220",
+        "Cadc /VIN 0 5p",
+        "Vwin1 ontime1 0 PWL(0 0 39u 0 40u 1 660u 1 664u 0)",
+        "Vwin2 ontime2 0 PWL(0 0 1439u 0 1440u 1)",
+        "Vtrain probevol 0 PWL(0 0 2000u 0 2004u 1)",
+        "Bstim CLIP 0 V=(0.74*(V(ontime1)*exp(-max(time-180u,0)/6u)+V(ontime2)*exp(-max(time-1580u,0)/6u))+1u*V(probevol))*sin(6.28318530718*1536509*time)",
+        ".save V(/VIN)"
+      ],
+      "signals": [
+        "V(/VIN)"
+      ],
+      "measures": {
+        "overload": {
+          "pp": "V(/VIN)",
+          "from": 0.000059999999999999995,
+          "to": 0.00015999999999999999
+        },
+        "first_90us": {
+          "pp": "V(/VIN)",
+          "from": 0.000245,
+          "to": 0.00025499999999999996
+        },
+        "first_140us": {
+          "pp": "V(/VIN)",
+          "from": 0.00029499999999999996,
+          "to": 0.000305
+        },
+        "first_ADC": {
+          "pp": "V(/VIN)",
+          "from": 0.00066,
+          "to": 0.00094
+        },
+        "baseline": {
+          "pp": "V(/VIN)",
+          "from": 0.0010999999999999998,
+          "to": 0.00137
+        },
+        "second_overload": {
+          "pp": "V(/VIN)",
+          "from": 0.00145,
+          "to": 0.00156
+        },
+        "second_tail": {
+          "pp": "V(/VIN)",
+          "from": 0.0017,
+          "to": 0.00179
+        },
+        "probe_1uV_ADC": {
+          "pp": "V(/VIN)",
+          "from": 0.0020599999999999998,
+          "to": 0.00234
+        }
+      },
+      "timeout": 145,
+      "log": false,
+      "max_run_points": 120000000
+    }
+  ],
+  "result": [
+    {
+      "excluded": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "F1",
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6",
+        "J7",
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "SW1",
+        "SW2",
+        "TP1",
+        "TP2",
+        "TP3",
+        "TP4",
+        "TP5",
+        "U1",
+        "U2",
+        "U3",
+        "U4",
+        "U5",
+        "U9",
+        "U10",
+        "Y1"
+      ]
+    },
+    {
+      "run": {
+        "analysis": "TRAN",
+        "points": 217671,
+        "signals": {
+          "V(/VIN)": {
+            "n": 199990,
+            "from": 0,
+            "to": 0.00237,
+            "min": 0.00523,
+            "max": 3.222,
+            "mean": 1.329,
+            "final": 1.32
+          }
+        },
+        "measures": {
+          "overload": 3.19764,
+          "first_90us": 0.0870452,
+          "first_140us": 0.0000216736,
+          "first_ADC": 8.75667e-10,
+          "baseline": 7.9236e-10,
+          "second_overload": 3.20219,
+          "second_tail": 0.00000921506,
+          "probe_1uV_ADC": 0.00614441
+        },
+        "thinned": "199990 of 217671 points were read (of each stretch of the run the points where a signal read is lowest and highest: no peak or dip is lost, the points are not evenly spaced; summaries and measures are of those). Read fewer: start the data later (tstart) or shorten the run; or more: max_points, up to 2000000",
+        "warnings": [
+          "node +1V1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+          "node +3V3 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+          "node /BOOT floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+          "node /CSEL0 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there",
+          "node /CSEL1 floats: nothing sets its DC level. Give it a path to ground (a resistor, a source), or exclude what hangs there"
+        ],
+        "ms": 22598
+      }
+    }
+  ]
+}

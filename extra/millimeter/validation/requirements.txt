@@ -1,0 +1,7 @@
+-r ../host/requirements.txt
+magpylib>=5.2
+shapely>=2.0
+playwright>=1.50
+reportlab>=4.2
+# Optional for GPU replays only. Use the CuPy build matching your installed CUDA.
+# The reference run used cupy-cuda13x 14.3.0.

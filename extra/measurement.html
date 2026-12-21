@@ -1,0 +1,64 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside the probe • Desktop MRI</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:32px;max-width:1510px;background:#0d1929;color:#eff6fc;font:18px/1.41 system-ui}h1{font-size:38px;margin:6px 0 18px}header,output{font:bold 17px monospace;color:#69e0c7}header{letter-spacing:1.6px}section{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}article,aside{background:#1b2c41;border-radius:14px;overflow:hidden}p{margin:12px 18px 18px;color:#cbd8e8}b{display:block;color:white;font-size:20px;margin-bottom:4px}aside{height:410px;position:relative;background:#e6edf7 center center/716px auto no-repeat}aside span{position:absolute;top:10px;left:12px;background:#102234;color:#fff;padding:6px 12px;border-radius:7px;font-size:15px}aside.end{background-size:1030px auto}summary{cursor:pointer}strong{color:#61e4cf}article.legend{padding:5px 0}article.legend p{margin:12px 17px 16px;font-size:17px}label{display:flex;align-items:center;gap:10px;font-weight:600}input{flex:1;min-width:40px;accent-color:#69e0c7}section.controls{margin:21px 0}canvas{width:100%;display:block;background:#060f1c}footer{margin-top:17px;color:#a8bed0;font-size:16px}details{margin-top:20px} @media(max-width:950px){section{grid-template-columns:1fr}body{padding:15px}aside.end{background-size:880px auto}h1{font-size:28px}label{margin-bottom:5px}}
+</style>
+<header>DESKTOP MRI &nbsp; / &nbsp; 03 &nbsp; &nbsp; • &nbsp; &nbsp; PROBE AND SIGNAL PATH</header>
+<h1>Five coil assemblies, one listening channel</h1>
+<section>
+<aside style="background-image:url(stack.iso.png)"><span>Exploded view · upper pole removed</span></aside>
+<article class="legend">
+<p><b style="color:#ffad66">Copper · RF transmit and receive</b>The 13-turn helix surrounds the cartridge. A pulse tips the water’s magnetization. The same winding then picks up a tiny voltage.</p>
+<p><b style="color:#62e2d0">Teal pair · horizontal readout</b>During reception the two boards vary the vertical field across X. Water farther right has a higher pitch for this gradient polarity.</p>
+<p><b style="color:#c4acff">Purple pair · depth selection</b>During excitation the field varies along the shaft, CAD Y. A narrow band of radio frequencies excites one slab of water.</p>
+</article>
+<aside class="end" style="background-image:url(detail.right.png)"><span>Assembled · 42 mm between pole faces</span><span style="top:auto;bottom:10px">Depth runs left to right in this view</span></aside>
+</section>
+<section class="controls">
+<label>Slice center <input type="range" min="-12" max="12" value="0" step=".5" id="pos"><output id="depth"></output></label>
+<label>Slice width <input type="range" min="1" max="24" value="2" step="1" id="thick"><output id="widthval"></output></label>
+<label>Rotation <input type="range" min="0" max="175" value="0" step="5" id="angle"><output id="degrees"></output></label>
+</section>
+<section>
+<article><canvas id="sample" width="600" height="270"></canvas><p><b>1 &nbsp; Select water</b>Side view and end view. Brighter circles mean more of that channel falls inside the yellow slab.</p></article>
+<article><canvas id="signal" width="600" height="270"></canvas><p><b>2 &nbsp; Record the echo</b>One receiver samples a changing voltage. The two traces show its in-phase and quadrature components after demodulation.</p></article>
+<article><canvas id="profile" width="600" height="270"></canvas><p><b>3 &nbsp; Separate the pitches</b>A Fourier transform gives this horizontal profile. Water at the same X adds together. At 65°, the two largest channels nearly align.</p></article>
+</section>
+<footer>Ideal simulation • Each plot uses a relative scale. The echo is calculated from the water profile. No field errors, relaxation, motion or noise. Copper patterns, tuning parts and slice widths are illustrative.</footer>
+<details><summary>Follow the electronics and repeat the scan</summary>
+<p><strong>Transmit</strong> &nbsp; Pulse controller → RF power amplifier → transmit/receive switch → matching network → helix. The slice driver pulses the purple pair during selective excitation.</p>
+<p><strong>Receive</strong> &nbsp; After the transmit pulse and receiver recovery, listen during the readout gradient. Helix → matching network → receive switch → low-noise amplifier and filtering → digitizer → digital demodulation and reconstruction. The order of demodulation and digitization depends on the receiver.</p>
+<p><strong>Repeat</strong> &nbsp; Stop the motion for each acquisition. At each depth, collect projections from 0° through 175° in 5° steps and reconstruct one cross-section. Positive sample depth corresponds to negative carriage travel with the slice stationary at isocenter. The width slider models an ideal rectangular slice. The mechanical encoder marks in the CAD are schematic.</p>
+</details>
+<script>
+const $=id=>document.getElementById(id),g=id=>$(id).getContext('2d')
+function draw(){
+let y=+$('pos').value,w=+$('thick').value,a=+$('angle').value,c=Math.cos(a*Math.PI/180),s=Math.sin(a*Math.PI/180)
+$('depth').value=y+' mm';$('widthval').value=w+' mm';$('degrees').value=a+'°'
+let q=g('sample'),u=g('signal'),v=g('profile')
+for(let k of [q,u,v]){k.clearRect(0,0,600,270);k.font='19px system-ui';k.fillStyle='#b8ccdf'}
+q.fillText('Along shaft',40,36);q.fillText('End view',417,36)
+q.fillStyle='#283c53';q.fillRect(31,68,280,143)
+function circle(x,z,r,col){q.fillStyle=col;q.beginPath();q.arc(460+11*x,140-11*z,11*r,0,Math.PI*2);q.fill()}
+circle(0,0,7.8,'#283c53')
+let points=[[-3,-1,2.4,-12,12],[3,2,1.65,-9,7],[2,-3,1.15,-3,5]].map(([x,z,r,l,h],i)=>{
+let m=Math.max(0,Math.min(h,y+w/2)-Math.max(l,y-w/2))/w,X=x*c-z*s
+q.fillStyle='#4cc2ef';q.fillRect(171+l*10,86+i*42,(h-l)*10,20)
+circle(X,z*c+x*s,r,'rgb('+[16+180*m,29+220*m,49+206*m].join(',')+')')
+return [X,r,m]})
+let left=Math.max(30,171+10*(y-w/2)),right=Math.min(312,171+10*(y+w/2))
+q.fillStyle='#ffc35142';q.fillRect(left,56,right-left,166);q.strokeStyle='#ffbc50';q.lineWidth=3;q.strokeRect(left,56,right-left,166)
+q.fillStyle='#b8ccdf';q.fillText('−12',30,250);q.fillText('+12 mm',240,250);q.fillText('X →',440,253)
+let N=128,p=Array.from({length:N},(_,j)=>points.reduce((sum,[X,r,m])=>sum+2*m*Math.sqrt(Math.max(0,r*r-((j-N/2)*20/N-X)**2)),0))
+let I=[],Q=[]
+for(let k=-N/2;k<N/2;k++){let i=0,t=0;p.forEach((v,j)=>{let b=2*Math.PI*k*(j-N/2)/N;i+=v*Math.cos(b);t+=v*Math.sin(b)});I.push(i);Q.push(t)}
+function line(k,data,col,y0,scale,start=0,end=N-1){k.strokeStyle=col;k.lineWidth=3;k.beginPath();for(let j=start;j<=end;j++)k.lineTo(32+536*(j-start)/(end-start+(k===v?1:0)),y0-data[j]*scale);k.stroke()}
+for(let k of [u,v]){k.strokeStyle='#21334b';k.lineWidth=1;for(let i=0;i<9;i++)k.strokeRect(32+67*i,42,0,175);k.strokeRect(32,k===u?135:217,536,0)}
+let scale=90/Math.max(...I,1e-8)
+line(u,Q,'#cb9aff',135,scale,44,84);line(u,I,'#faab65',135,scale,44,84)
+u.fillStyle='#faab65';u.fillText('I',35,31);u.fillStyle='#cb9aff';u.fillText('Q',56,31);u.fillStyle='#b8ccdf';u.fillText('Time around echo center →',175,252)
+line(v,p,'#62e2d0',217,163/Math.max(...p,1e-8))
+v.fillText('−10 mm',25,251);v.fillText('0',293,251);v.fillText('+10 mm',490,251);v.fillText('Frequency increases →',34,30)
+}
+document.querySelectorAll('input').forEach(el=>el.oninput=draw);draw()
+</script>

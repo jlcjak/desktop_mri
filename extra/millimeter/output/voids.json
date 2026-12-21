@@ -1,0 +1,755 @@
+{
+  "assumption": "Alternative test using one sealed oil cell around 1 mm nonmetallic rods.\nDark columns represent completely displaced oil. The surrounding liquid is\na real part of each synthetic acquisition, never a subtracted reference scan.\n",
+  "origin": "simulated",
+  "test": "Check a signed line at five surveyed locations from -2 to +2 mm. Each of the two oil locations must exceed 5 sigma and its two neighbouring rod locations by at least 3 sqrt(2) sigma. Rod signals below 75 percent of adjacent oil signal. Fixed location test specific to the setup.",
+  "cases": {
+    "detail-rods": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 32,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.003231579128868795,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 256,
+        "clear_reference": 256,
+        "all_three_with_reference": 256,
+        "mean_in_noise_units": [
+          11.926859199387199,
+          31.41986363432679,
+          13.439360984817611,
+          33.09800191153918,
+          13.858702346704463
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "oil_displacement": 1.0,
+      "seed": 626
+    },
+    "detail-missing": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 32,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.003231579128868795,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 0,
+        "clear_reference": 256,
+        "all_three_with_reference": 0,
+        "mean_in_noise_units": [
+          12.27521810339171,
+          31.751545495258082,
+          34.538046541776964,
+          33.7699236952541,
+          14.324035298909731
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        2.0
+      ],
+      "oil_displacement": 1.0,
+      "seed": 626
+    },
+    "detail-weak": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 32,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.003231579128868795,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 256,
+        "clear_reference": 256,
+        "all_three_with_reference": 236,
+        "mean_in_noise_units": [
+          18.7500394997168,
+          32.21332070510186,
+          21.236764599697402,
+          33.8209166687036,
+          20.72480344348041
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "oil_displacement": 0.65,
+      "seed": 626
+    },
+    "detail-blank": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 1,
+        "nr": 15,
+        "nz": 15,
+        "fov": 10.4,
+        "fovz": 10.4,
+        "tau": 3300,
+        "pairs": 32,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.003231579128868795,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 0,
+        "clear_reference": 256,
+        "all_three_with_reference": 0,
+        "mean_in_noise_units": [
+          31.421666855193102,
+          33.686881972074566,
+          35.71766299983306,
+          35.16347343107232,
+          33.476140814837244
+        ]
+      },
+      "rod_centres_mm": [],
+      "oil_displacement": 0.0,
+      "seed": 626
+    },
+    "end-rods": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 22,
+        "nr": 17,
+        "nz": 1,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 18,
+        "ref": 96,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0033889570059541275,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 256,
+        "clear_reference": 256,
+        "all_three_with_reference": 256,
+        "mean_in_noise_units": [
+          9.575924166216549,
+          26.51597160057349,
+          6.763578548992464,
+          26.44918120012112,
+          10.529456287346358
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "oil_displacement": 1.0,
+      "seed": 626
+    },
+    "end-missing": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 22,
+        "nr": 17,
+        "nz": 1,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 18,
+        "ref": 96,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0033889570059541275,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 0,
+        "clear_reference": 256,
+        "all_three_with_reference": 0,
+        "mean_in_noise_units": [
+          10.126695118754958,
+          28.293673737768962,
+          24.855694285443413,
+          25.72717237283416,
+          10.221318430538435
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        2.0
+      ],
+      "oil_displacement": 1.0,
+      "seed": 626
+    },
+    "end-weak": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 22,
+        "nr": 17,
+        "nz": 1,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 18,
+        "ref": 96,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0033889570059541275,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 256,
+        "clear_reference": 256,
+        "all_three_with_reference": 240,
+        "mean_in_noise_units": [
+          16.136460320238548,
+          27.02204092599607,
+          13.18469251399463,
+          26.848837462887893,
+          16.786209815579795
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "oil_displacement": 0.65,
+      "seed": 626
+    },
+    "end-blank": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 22,
+        "nr": 17,
+        "nz": 1,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 18,
+        "ref": 96,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0033889570059541275,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 0,
+        "clear_reference": 256,
+        "all_three_with_reference": 0,
+        "mean_in_noise_units": [
+          28.320320868146336,
+          27.96188412325969,
+          25.10962564778164,
+          27.591055984563567,
+          28.405901577176063
+        ]
+      },
+      "rod_centres_mm": [],
+      "oil_displacement": 0.0,
+      "seed": 626
+    },
+    "volume-rods": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0013558336355509843,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 137,
+        "clear_reference": 256,
+        "all_three_with_reference": 6,
+        "mean_in_noise_units": [
+          3.208363615985132,
+          8.642368993125706,
+          2.1938610548514648,
+          8.634233429661597,
+          3.3546792375028445
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "oil_displacement": 1.0,
+      "seed": 626
+    },
+    "volume-missing": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0013558336355509843,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 1,
+        "clear_reference": 256,
+        "all_three_with_reference": 0,
+        "mean_in_noise_units": [
+          3.3788396583020104,
+          9.207526859506965,
+          7.99855955932073,
+          8.4093064489099,
+          3.2676211435448876
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        2.0
+      ],
+      "oil_displacement": 1.0,
+      "seed": 626
+    },
+    "volume-weak": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0013558336355509843,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 21,
+        "clear_reference": 256,
+        "all_three_with_reference": 0,
+        "mean_in_noise_units": [
+          5.331427140246077,
+          8.800633067040222,
+          4.257990470215114,
+          8.776360188250356,
+          5.395277680179249
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "oil_displacement": 0.65,
+      "seed": 626
+    },
+    "volume-blank": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 7,
+        "ref": 80,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0013558336355509843,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 0,
+        "clear_reference": 256,
+        "all_three_with_reference": 0,
+        "mean_in_noise_units": [
+          9.274262993937972,
+          9.094551950563494,
+          8.091376769239785,
+          9.040309288744673,
+          9.184963348514371
+        ]
+      },
+      "rod_centres_mm": [],
+      "oil_displacement": 0.0,
+      "seed": 626
+    },
+    "deep-rods": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0009587192441960554,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 250,
+        "clear_reference": 256,
+        "all_three_with_reference": 82,
+        "mean_in_noise_units": [
+          4.494557687176457,
+          12.185310353927614,
+          3.1209727380573646,
+          12.171478229785087,
+          4.741858191218836
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "oil_displacement": 1.0,
+      "seed": 626
+    },
+    "deep-missing": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0009587192441960554,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 2,
+        "clear_reference": 256,
+        "all_three_with_reference": 0,
+        "mean_in_noise_units": [
+          4.73586448666306,
+          12.98477799411055,
+          11.33043328359605,
+          11.852828663546036,
+          4.618647202689811
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        2.0
+      ],
+      "oil_displacement": 1.0,
+      "seed": 626
+    },
+    "deep-weak": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0009587192441960554,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 106,
+        "clear_reference": 256,
+        "all_three_with_reference": 2,
+        "mean_in_noise_units": [
+          7.49714943384006,
+          12.408979490014662,
+          6.040334724007056,
+          12.37235321148018,
+          7.627649116840937
+        ]
+      },
+      "rod_centres_mm": [
+        -2.0,
+        0.0,
+        2.0
+      ],
+      "oil_displacement": 0.65,
+      "seed": 626
+    },
+    "deep-blank": {
+      "origin": "simulated",
+      "plan": {
+        "angles": 18,
+        "nr": 17,
+        "nz": 21,
+        "fov": 10.4,
+        "fovz": 14.4,
+        "tau": 3700,
+        "pairs": 14,
+        "ref": 144,
+        "tr": 0.3,
+        "echoes": 24,
+        "taper": 0.56
+      },
+      "cal": {
+        "gt": -6.343178449287099,
+        "gx": 0.340724910511242,
+        "ga": 8.045371532510476,
+        "off_t": -0.18659731361499046,
+        "off_a": 1.1716332409030037,
+        "steps": 4075.77,
+        "direction": 1
+      },
+      "noise_mV": 0.0009587192441960554,
+      "single_echo_mV": 1.778974841249076,
+      "test": {
+        "seed": 619283,
+        "n": 256,
+        "passed_full": 0,
+        "clear_reference": 256,
+        "all_three_with_reference": 0,
+        "mean_in_noise_units": [
+          13.073393879509037,
+          12.824364813870796,
+          11.462009099275493,
+          12.745406203258387,
+          12.986977183237387
+        ]
+      },
+      "rod_centres_mm": [],
+      "oil_displacement": 0.0,
+      "seed": 626
+    }
+  }
+}

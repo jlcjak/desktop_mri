@@ -1,0 +1,73 @@
+{
+  "method": "Evaluated stored Blender animation for all 450 video frame times in three scenes. Machine coordinates compared to design and dynamics. Loading trajectory is scripted. Matrices mix rotation coefficients and position in metres. Compositing, sensors, magnet handling, elastic deformation and the post-print pin are outside this comparison.",
+  "tool": "5.3.0",
+  "hashes": {
+    "extra/design/placements.json": "5dee81e3084880cee04a2e93e9e960a367eebd80bec34096d48117dd4414e1eb",
+    "extra/engineering/results/movement.npz": "0eeb82edd412cd4b0672ca33935be6cb105fd124c61c1f982e674f0129ca8cd5",
+    "extra/studio/motion_audit.py": "861718988a76b701fe51433ef641a1f245bfde0e8098b2857fe9504601188c11",
+    "extra/studio/indexer.blend": "c0f27fd9d11d628da6fa4c112118c7d1fb03d2797ced2ba2a06c680f4672179b",
+    "extra/studio/cutaway.blend": "6df673bdd10e7da72357a407a8d2aa09e45a3f496bc179e4b849338e99002d89",
+    "extra/studio/loading.blend": "fee5bcccaa7772432971b2281f1affb6c4593de38ff697580616b8613dfdcfa6",
+    "extra/media/desktop-mri.mp4": "2f91ffd5cd16dd91b240824a7d0d1f82e3d15518bdcef09fb0365315e7f720eb",
+    "extra/media/inside.mp4": "a1e1fa104f6ee30b131543d405204ee2eb7f9dcf1be93ce22b1e659bd092c93c",
+    "extra/media/loading.mp4": "0995f90e026c4a548c2269b91b95f5ed67813dc461fa3e98dce0e6ebddd3460f"
+  },
+  "cases": {
+    "indexer": {
+      "checked_frames": 450,
+      "placements": 147,
+      "fixed_meshes_and_leads": 356,
+      "moving_meshes": 9,
+      "object_checks": 164250,
+      "max_fixed_error": 2.7812299663310114e-07,
+      "max_moving_error": {
+        "SHAFT": 4.172325134277344e-07,
+        "DRIVE": 4.172325134277344e-07,
+        "TUBE": 4.172325134277344e-07,
+        "CAP": 4.172325134277344e-07,
+        "INSERT1": 4.172325134277344e-07,
+        "INSERT2": 4.172325134277344e-07
+      },
+      "max_moving_translation_error_mm": 0.0,
+      "camera_static": true
+    },
+    "cutaway": {
+      "checked_frames": 450,
+      "placements": 147,
+      "fixed_meshes_and_leads": 350,
+      "moving_meshes": 10,
+      "object_checks": 162000,
+      "max_fixed_error": 5.514571626008546e-07,
+      "max_moving_error": {
+        "Specimen": 4.3213367462158203e-07,
+        "SHAFT": 4.172325134277344e-07,
+        "DRIVE": 4.172325134277344e-07,
+        "TUBE": 4.172325134277344e-07,
+        "CAP": 4.172325134277344e-07,
+        "INSERT1": 4.172325134277344e-07,
+        "INSERT2": 4.172325134277344e-07
+      },
+      "max_moving_translation_error_mm": 0.0,
+      "camera_static": false
+    },
+    "loading": {
+      "checked_frames": 450,
+      "placements": 147,
+      "fixed_meshes_and_leads": 356,
+      "moving_meshes": 10,
+      "object_checks": 164700,
+      "max_fixed_error": 2.7812299663310114e-07,
+      "max_moving_error": {
+        "LEAF": 3.8743019104003906e-07,
+        "SHAFT": 3.5123636621392507e-07,
+        "DRIVE": 4.172325134277344e-07,
+        "TUBE": 3.0414739171646943e-07,
+        "CAP": 3.0414739171646943e-07,
+        "INSERT1": 3.0414739171646943e-07,
+        "INSERT2": 3.8743019104003906e-07
+      },
+      "max_moving_translation_error_mm": 0.0,
+      "camera_static": false
+    }
+  }
+}

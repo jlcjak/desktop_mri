@@ -1,0 +1,185 @@
+{
+  "method": "An independent check of left/right, up/down and motor/cap in the data.\n\nReads the plotted current paths and the two plate transforms. Follows the\nphysical current from each header, integrates its field numerically, uses\nreal 3-vectors for spin rotation in the laboratory, and produces ADC bytes\nusing the derivative of flux. The waveform generator never reads k-space,\nthe inverse coordinates, or the complex field model. No real data or USB.\nRF rotations are ideal at pulse centres. The gradient areas are rectangular.\nMain field is uniform +X. Assumes labelled straight cables and the measured\nmotor sign, no other sources of field. Position checks need a real phantom.\n",
+  "input_sha256": {
+    "mfg/gradient/gerbers/gradient-B_Cu.gbr": "e1af30954c37308813dd5952f9309721455ac93e95d0f070869cf0767dfdd3b2",
+    "mfg/gradient/gerbers/gradient-F_Cu.gbr": "41feb701a4d167013e91337f7432aeaff5c7d52d59f459be14922e3a3210f104",
+    "mfg/gradient/gerbers/gradient-PTH.drl": "b29840ee884fe4b4b9bdff530926eb42e064d4edfe51dc0801c7f44bb5109977",
+    "extra/design/placements.json": "5dee81e3084880cee04a2e93e9e960a367eebd80bec34096d48117dd4414e1eb",
+    "extra/console/leaf.py": "ff050eb85ae8a2f080d7b586641ac75a797b6f3eacfbe4628e42f1b333262f67",
+    "extra/console/instrument.py": "30af3cd57cdf14ff2834a2e1f94f4d153668db7f3218e203837e54a1c82353f8",
+    "extra/console/imaging.py": "3b55f8fcbf208849b7c61f126712ee1460cd8093f2e758aa2f746f189b9e8766",
+    "extra/firmware/sequence.c": "275d83a137e36d0ae8e73932cdb8043c287ea91fa46e0f4ee33309d7510ce583",
+    "extra/engineering/data/console-pads.json": "98db8cd0eb6137372a672e00bbfbb459a35e92ea55b345abb488cbbf95f29507",
+    "extra/engineering/axis_check.py": "f3bfc775564faed6a6b7eacabb5731b9ce202184f6b355e9ff4b62641573ae20"
+  },
+  "T_A_offsets_uT_per_A_and_slopes_xyz_mTm_per_A": [
+    [
+      -1.1820410953382765e-15,
+      0.5693248778611938,
+      -10.412914468311257,
+      -6.611241045830074e-14
+    ],
+    [
+      12.083803520357574,
+      -1.2705494208814505e-13,
+      8.470329472543003e-14,
+      11.325260958971342
+    ]
+  ],
+  "quadrature_delta": 2.433608869978343e-13,
+  "tests": [
+    {
+      "direction": 1,
+      "point_xyz_mm": [
+        3.4285714285714284,
+        -3.4285714285714284,
+        3.4285714285714284
+      ],
+      "peak_xyz_mm": [
+        3.4285714285714284,
+        -3.4285714285714284,
+        3.4285714285714284
+      ],
+      "deliberately_unconverted_peak_xyz_mm": [
+        -3.4285714285714284,
+        3.4285714285714284,
+        -6.857142857142857
+      ],
+      "frames": 980
+    },
+    {
+      "direction": 1,
+      "point_xyz_mm": [
+        -3.4285714285714284,
+        3.4285714285714284,
+        -3.4285714285714284
+      ],
+      "peak_xyz_mm": [
+        -3.4285714285714284,
+        3.4285714285714284,
+        -3.4285714285714284
+      ],
+      "deliberately_unconverted_peak_xyz_mm": [
+        3.4285714285714284,
+        -3.4285714285714284,
+        0.0
+      ],
+      "frames": 980
+    },
+    {
+      "direction": 1,
+      "point_xyz_mm": [
+        0.0,
+        3.4285714285714284,
+        -3.4285714285714284
+      ],
+      "peak_xyz_mm": [
+        0.0,
+        3.4285714285714284,
+        -3.4285714285714284
+      ],
+      "deliberately_unconverted_peak_xyz_mm": [
+        0.0,
+        -3.4285714285714284,
+        0.0
+      ],
+      "frames": 980
+    },
+    {
+      "direction": 1,
+      "point_xyz_mm": [
+        3.4285714285714284,
+        0.0,
+        0.0
+      ],
+      "peak_xyz_mm": [
+        3.4285714285714284,
+        0.0,
+        0.0
+      ],
+      "deliberately_unconverted_peak_xyz_mm": [
+        -3.4285714285714284,
+        0.0,
+        -3.4285714285714284
+      ],
+      "frames": 980
+    },
+    {
+      "direction": -1,
+      "point_xyz_mm": [
+        3.4285714285714284,
+        -3.4285714285714284,
+        3.4285714285714284
+      ],
+      "peak_xyz_mm": [
+        3.4285714285714284,
+        -3.4285714285714284,
+        3.4285714285714284
+      ],
+      "deliberately_unconverted_peak_xyz_mm": [
+        -3.4285714285714284,
+        3.4285714285714284,
+        -6.857142857142857
+      ],
+      "frames": 980
+    },
+    {
+      "direction": -1,
+      "point_xyz_mm": [
+        -3.4285714285714284,
+        3.4285714285714284,
+        -3.4285714285714284
+      ],
+      "peak_xyz_mm": [
+        -3.4285714285714284,
+        3.4285714285714284,
+        -3.4285714285714284
+      ],
+      "deliberately_unconverted_peak_xyz_mm": [
+        3.4285714285714284,
+        -3.4285714285714284,
+        0.0
+      ],
+      "frames": 980
+    },
+    {
+      "direction": -1,
+      "point_xyz_mm": [
+        0.0,
+        3.4285714285714284,
+        -3.4285714285714284
+      ],
+      "peak_xyz_mm": [
+        0.0,
+        3.4285714285714284,
+        -3.4285714285714284
+      ],
+      "deliberately_unconverted_peak_xyz_mm": [
+        0.0,
+        -3.4285714285714284,
+        0.0
+      ],
+      "frames": 980
+    },
+    {
+      "direction": -1,
+      "point_xyz_mm": [
+        3.4285714285714284,
+        0.0,
+        0.0
+      ],
+      "peak_xyz_mm": [
+        3.4285714285714284,
+        0.0,
+        0.0
+      ],
+      "deliberately_unconverted_peak_xyz_mm": [
+        -3.4285714285714284,
+        0.0,
+        -3.4285714285714284
+      ],
+      "frames": 980
+    }
+  ],
+  "frames": 7840
+}

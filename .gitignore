@@ -1,0 +1,27 @@
+# Backplane: KiCad's scratch, local history and build outputs (added when Backplane made this a git repository)
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+*.lck
+~*.lck
+*-bak
+*.bak
+fp-info-cache
+*.kicad_prl
+.history/
+build/
+target/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# These are the printable bench instructions, not compiler output.
+!extra/build/
+!extra/build/**
+
+# Local archive, regenerated from extra/engineering/release.py
+/extra/desktop-mri-prototype.zip
+/extra/archive/*.zip
+/extra/desktop-mri-millimeter.zip

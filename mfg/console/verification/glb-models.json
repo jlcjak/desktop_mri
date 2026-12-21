@@ -1,0 +1,1307 @@
+{
+  "board": "boards/console/console.kicad_pcb",
+  "missing_required_refs": [],
+  "models": [
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R18",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "03959fa9-2aa6-4523-b393-c0c62a3f380a"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R29",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "03c043fc-96d2-4997-91a9-f8faddd19b4b"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C51",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "0446d7da-8ece-4f20-9ff8-0c476a9f4b81"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.step",
+      "ref": "J3",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Connector_JST.3dshapes/JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.step",
+      "status": "included",
+      "uuid": "0505a4c5-b8a9-4e77-8c4d-dcf172056938"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KIPRJMOD}/../../mech/pushbutton.step",
+      "ref": "SW2",
+      "resolved_path": "mech/pushbutton.step",
+      "status": "included",
+      "uuid": "05f7e589-e925-4e47-a28d-a08e383c9d8c"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+      "ref": "D1",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+      "status": "included",
+      "uuid": "061237c2-c37e-4877-845d-12d6e1d092ff"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_2512_6332Metric.step",
+      "ref": "R51",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_2512_6332Metric.step",
+      "status": "included",
+      "uuid": "0739c2c0-0320-4b68-9fbe-32aa6ff62aae"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C61",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "0ae02a45-84e8-4984-bbf9-fac69d935d44"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R27",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "0f598933-ecdb-4475-bee2-fe336ada6d5f"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R4",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "0fa42fda-a839-499b-b891-973cfc8d47ac"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R13",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "10004ef1-b05e-45d8-9bba-78b957052118"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C4",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "119c6df9-b7c2-480c-98b3-31c2e558953f"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C26",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "1490c3ba-7206-4a6c-b493-e5dac6c32660"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R24",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "16c33d81-72c0-4023-a05b-e2af299c71e2"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "ref": "C22",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "status": "included",
+      "uuid": "1803e4f5-12c8-4c05-a3a4-04e83f879272"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_2512_6332Metric.step",
+      "ref": "R54",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_2512_6332Metric.step",
+      "status": "included",
+      "uuid": "180f9c7f-d1a3-4b46-b7c3-49cf3ba983ca"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C59",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "185cf2bc-b5e2-4933-aed7-50fdb64f7cf0"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R39",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "1887a5d6-d579-417c-9cfd-4aa99da2d58f"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C25",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "19cc90ab-c80f-4cad-8f51-f46a1d78812f"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R19",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "1b65ddcc-8f50-47f1-9c9e-d6e0f906a4f7"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "ref": "Q2",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "status": "included",
+      "uuid": "1da30b90-e2c6-4388-8d1d-aab455e50cdf"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step",
+      "ref": "D7",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+      "status": "included",
+      "uuid": "1ec7d224-bc40-4420-b2ea-4a639e20a2a0"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "ref": "Q4",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "status": "included",
+      "uuid": "1f456e58-f781-4cfb-ac70-02823a606269"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C55",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "20fdeade-b8c4-4358-80e8-b94181ac4b74"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C64",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "22a83c52-0e51-4482-89ad-96e22e6e660c"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C32",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "2885ce64-efdc-42a5-a310-7a82365b887d"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R31",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "308721af-4ed7-4ea3-901c-12bc9a4ec9e6"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C34",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "31cd0231-6a1f-470d-b9b3-227de650ec96"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C19",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "32e51723-3df4-4279-810e-00192f3c942f"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C7",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "33a7f967-e92b-4886-b6c8-8be974d3f2aa"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C30",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "367d9125-5583-4da5-8418-ae04c1aa0c05"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step",
+      "ref": "Y1",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step",
+      "status": "included",
+      "uuid": "38130348-a7ae-4d86-bc7e-ef5fa118d4ed"
+    },
+    {
+      "model_index": -1,
+      "model_path": "",
+      "ref": "TP5",
+      "resolved_path": "",
+      "status": "no_model",
+      "uuid": "38c5f8e5-6179-4e6a-9e58-8f4408a31a7f"
+    },
+    {
+      "model_index": -1,
+      "model_path": "",
+      "ref": "H3",
+      "resolved_path": "",
+      "status": "no_model",
+      "uuid": "38fa578f-528b-4f3a-965f-871eff7c843a"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C24",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "39f537db-8fd2-4bea-9efd-a9f48646d09a"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C9",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "3ab9f1d3-316e-442f-97cf-05b3b75d0a70"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C10",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "3f779fe3-9b8a-49f6-943d-b09a63f1c8b0"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C1",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "411b8e8f-2058-4abe-91ad-5703201733e9"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R42",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "4152261b-1e81-4edc-8f34-1bdce88dc9cd"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R32",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "42e02741-c732-4a66-b49b-8303c8aedc15"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C54",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "4b097fb0-56c0-4508-bffd-1fd650c798ac"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R21",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "4d3e0ddf-d302-465a-bbed-88e37fded411"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "ref": "Q1",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "status": "included",
+      "uuid": "4d7dde8a-645c-4357-a92f-9fa03e763a16"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R26",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "4e6c3647-1722-46cd-9c62-c56fb6a64ce3"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C47",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "4ff2a018-39b3-47a7-b60b-a1bcc8ea7e55"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C17",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "51745938-02e1-4326-963e-bd17ee9f5f0d"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C39",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "59063f91-bb94-468c-941e-b727c82b8741"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical.step",
+      "ref": "J5",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Connector_JST.3dshapes/JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical.step",
+      "status": "included",
+      "uuid": "5c242c19-87b6-4eeb-8ebf-c9ffd6082a34"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C5",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "5c5dd297-5b01-4e5b-8341-66382c6d9202"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C31",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "5d276f00-cd78-4141-8e19-683098a13228"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R12",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "5e676112-d073-4921-beee-b3c91559ccdf"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R8",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "60261de3-7362-4197-8cf7-7a3bf9f0b1d2"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C38",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "6150f664-2173-4de6-809c-bd2eca53bb20"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "ref": "U8",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "status": "included",
+      "uuid": "61de1ece-e1d0-4e95-9ed6-636b052d6808"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R37",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "645e302d-8d89-41c2-8924-c26d5edefc2b"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R30",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "64e998f7-e0ee-475c-83a6-7cd6a6a789b5"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "ref": "C23",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "status": "included",
+      "uuid": "682c0b55-b702-473c-b98d-b1f5e4c04416"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step",
+      "ref": "U10",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_SO.3dshapes/SOIC-16_3.9x9.9mm_P1.27mm.step",
+      "status": "included",
+      "uuid": "694d2090-ee75-4b94-86ac-82a51a7735ac"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C18",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "6ce70884-407d-44d7-a21d-f32365285821"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C46",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "6f96e878-8d19-4de4-8f49-9d237fa7248b"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R38",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "6fedad80-6df6-48d7-9cad-7a894237c5fe"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "ref": "U2",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "status": "included",
+      "uuid": "71e5ce74-4bc5-4028-a0e3-256394395716"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C3",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "7226665e-c71c-4992-a35f-5f22efc2a671"
+    },
+    {
+      "model_index": -1,
+      "model_path": "",
+      "ref": "TP2",
+      "resolved_path": "",
+      "status": "no_model",
+      "uuid": "744a31fd-47d7-45b9-8819-15ca3c236f8c"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C14",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "751ecfd5-c029-4211-93d5-d12cb117b1a5"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "ref": "C62",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "status": "included",
+      "uuid": "75acf77e-c9ac-43ee-ac04-6b187f3977a4"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R40",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "760c634f-2999-4f3a-8dbe-22d6a1f6515b"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R1",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "78dd5f2e-d480-4333-bfe6-1d3d1978c977"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "ref": "U6",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "status": "included",
+      "uuid": "79111a08-199d-47fb-ad76-232f81cfedaa"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step",
+      "ref": "U5",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step",
+      "status": "included",
+      "uuid": "7cc3e247-9b7a-4487-ad20-2caa6c9dfdc7"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C11",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "7ec08291-b0fd-4ff4-b28d-b64a07b88406"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step",
+      "ref": "D5",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Diode_SMD.3dshapes/D_SMA.step",
+      "status": "included",
+      "uuid": "7eeca155-a479-478a-9d1a-5286cc7143cf"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C28",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "7f4a5bd1-22e0-480d-8eb0-71425e57e23b"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C27",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "7f54ed8b-1194-4306-9ffd-0bb73b1310be"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R52",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "7f77a06b-5eed-487e-889f-66ff654ad350"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C13",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "856adacb-8440-474f-9f33-d37384d00470"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R5",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "88a52de6-372c-4701-ab9c-b7dcfed9bcbe"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R33",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "8c9bb434-0d05-46a1-9da3-59b5ee41fadf"
+    },
+    {
+      "model_index": -1,
+      "model_path": "",
+      "ref": "H4",
+      "resolved_path": "",
+      "status": "no_model",
+      "uuid": "8cd1aee4-8262-44bc-9432-307d6da7863b"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R25",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "8ede2c81-70b1-4a1a-8c17-f53286b488d0"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R35",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "906e3b7e-7817-4746-a0f4-836e87877c51"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R55",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "91dba8ed-79af-4cfa-a2f5-0bb0ad22d9ec"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step",
+      "ref": "D3",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+      "status": "included",
+      "uuid": "92d69460-a2f9-42c4-9e52-77e27ef57aef"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R28",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "92fed584-53f0-49bc-b585-c2f2558b76a4"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R9",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "96df4418-92b5-4c74-b416-b9412d570e8a"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R20",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "98cdc760-0c33-43b3-acb2-87a944ded117"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/TSSOP-24_4.4x7.8mm_P0.65mm.step",
+      "ref": "U9",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_SO.3dshapes/TSSOP-24_4.4x7.8mm_P0.65mm.step",
+      "status": "included",
+      "uuid": "9904203d-8a0e-4299-adea-bb70a0209f8e"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R7",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "991289f3-dec0-4556-8d51-91f1d73e8a98"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C49",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "99c5f3b6-f0a7-4aee-a620-6e343a45b071"
+    },
+    {
+      "model_index": -1,
+      "model_path": "",
+      "ref": "TP4",
+      "resolved_path": "",
+      "status": "no_model",
+      "uuid": "9d9690b9-1241-42c2-85ea-8e6cbed1e5a8"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C8",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "9eecac09-4c0c-4508-8e3e-f7369965dfce"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R3",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "a04e436d-ad82-48bd-8a87-39ca782b13f8"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KIPRJMOD}/../../mech/pushbutton.step",
+      "ref": "SW1",
+      "resolved_path": "mech/pushbutton.step",
+      "status": "included",
+      "uuid": "a285627c-2612-4966-aebd-5e6e1ba03c9a"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step",
+      "ref": "U3",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step",
+      "status": "included",
+      "uuid": "a459e186-f5f7-4793-b3a5-39b585631504"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C43",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "a570dc77-e839-4b73-b10b-15928e0281a7"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C33",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "a5db1a98-ed01-43a5-b04c-804a377876f9"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R44",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "a6715465-2fba-4c92-af76-2d891a29d4b2"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R47",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "a750f505-b081-4a82-9016-8d3ed11e35a0"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C48",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "a77e7e7f-0aaf-400e-b6cc-c69ff232faff"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C12",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "a94586c5-c9cc-4b07-b707-e42bc65c63cd"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step",
+      "ref": "R22",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_1206_3216Metric.step",
+      "status": "included",
+      "uuid": "aa0c8d01-f721-46ab-920f-a512d426ee9d"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R48",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "ab4279a6-1d57-4e5f-bf93-74f36f0842fe"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R14",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "abe2e565-6ba4-41ea-a768-6d115cdacfd3"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C50",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "acafc001-32d2-4ee8-b6f1-1c833ff38e09"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C29",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "afd4e7c6-02e4-44d1-81bd-763147ca91d7"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R34",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "b05da20a-8735-46cf-90fb-db4db4696009"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R45",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "b1b39526-55c4-4c04-8e1a-23436169abe6"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R16",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "b259e5f8-0ec4-451a-8042-0f61d5c7e8d3"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C15",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "b45cb2cb-0273-4720-94c7-d7694445bc7e"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R43",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "b5861c81-bb96-4ad4-a8cf-1a7f35f94963"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R11",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "b5baadca-341f-4424-8401-c1401c14cb4d"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C57",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "ba7dd885-0724-4c3e-bfc6-ae6f31dbdd24"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C41",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "baabedb2-0719-487f-aa77-ea9bef3d9fae"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KIPRJMOD}/../../mech/dc_jack.step",
+      "ref": "J2",
+      "resolved_path": "mech/dc_jack.step",
+      "status": "included",
+      "uuid": "baeaac2b-12ef-443e-9570-2f8b2d374b69"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R56",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "bbd18882-237d-4cce-9467-8091a86f2090"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KIPRJMOD}/../../mech/ptc1812.step",
+      "ref": "F1",
+      "resolved_path": "mech/ptc1812.step",
+      "status": "included",
+      "uuid": "bd68f72f-ee2a-4b20-9c0a-4ca87ce92799"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C56",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "be0d14a7-f386-4463-9914-1342147459c5"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "ref": "U7",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "status": "included",
+      "uuid": "be544985-8abe-467e-8aa4-fca21d18bae2"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R53",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "bfc6af2d-6e73-4496-8b27-f064c0e05c1d"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R6",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "c03eeff6-b051-477c-a8fb-85ba845a33c8"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "ref": "Q3",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step",
+      "status": "included",
+      "uuid": "c0514aa7-8665-4ee6-ab5d-617c6d781f7f"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C20",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "c1d23cc5-5718-4520-8891-0d94cd2d457d"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R41",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "c28defb7-a6fa-462e-9cb5-0266abe3a18e"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C2",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "c42cf245-b741-4002-9a46-d94f680f004e"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C63",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "c440e3ac-5cb6-47f6-9cea-838b87501112"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R46",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "c82464f4-ed02-4114-b922-317ef6a7736c"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C44",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "c991cdb8-51fc-4da5-83a4-f58b5b254629"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R15",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "cb117f81-b1ab-4bdf-80cf-869fc86788e5"
+    },
+    {
+      "model_index": -1,
+      "model_path": "",
+      "ref": "H1",
+      "resolved_path": "",
+      "status": "no_model",
+      "uuid": "cc6acefd-5e1c-4efd-aa96-948cd7529349"
+    },
+    {
+      "model_index": -1,
+      "model_path": "",
+      "ref": "TP1",
+      "resolved_path": "",
+      "status": "no_model",
+      "uuid": "d137221a-0caa-401a-bf61-da8e8c111566"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "ref": "U1",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+      "status": "included",
+      "uuid": "d1dbd3e4-87d4-4d33-aae7-179f7f436c2d"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R49",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "d2fd81da-5d06-4d39-8afe-ef836f4a5672"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal.step",
+      "ref": "J6",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal.step",
+      "status": "included",
+      "uuid": "d45310c4-bc33-4f4e-b7ff-ff9402c18ed7"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C6",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "d7781081-13b8-4d5a-a897-eeddf5acdd21"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C35",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "d7935d2a-b776-41f8-a5f3-1ec732ee5e92"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_1206_3216Metric.step",
+      "ref": "R23",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_1206_3216Metric.step",
+      "status": "included",
+      "uuid": "d8f2332c-3e69-49f5-a590-3548f788855b"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C45",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "d9ee774a-929f-4dea-b69f-a708f7bc8019"
+    },
+    {
+      "model_index": -1,
+      "model_path": "",
+      "ref": "TP3",
+      "resolved_path": "",
+      "status": "no_model",
+      "uuid": "da353ae7-95f3-4ac1-8261-6ac382c0dd1f"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KIPRJMOD}/../../mech/usb_c.step",
+      "ref": "J1",
+      "resolved_path": "mech/usb_c.step",
+      "status": "included",
+      "uuid": "de0a351f-794d-4a02-a765-6ad81d39205a"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C40",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "de16527d-673d-4c83-bf38-65eff43a0663"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C53",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "de2bf28b-bf34-4201-a008-7fb38552d22d"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C60",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "de9d301b-f306-47ac-822f-da3fc35b3794"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "ref": "C52",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step",
+      "status": "included",
+      "uuid": "e02fbd35-799f-441e-8274-6fb625b3703b"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step",
+      "ref": "D4",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+      "status": "included",
+      "uuid": "e0dd8e35-adc4-42fa-adac-a54908df41a4"
+    },
+    {
+      "model_index": -1,
+      "model_path": "",
+      "ref": "H2",
+      "resolved_path": "",
+      "status": "no_model",
+      "uuid": "e185ed1d-a918-4fb3-8c72-f1ec83c434df"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C58",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "e2b0c585-3272-45ef-80f4-8a148bc5ffd8"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0603_1608Metric.step",
+      "ref": "D2",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/LED_SMD.3dshapes/LED_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "e30e846f-2736-4e0d-9826-9b419a9c96e7"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "ref": "C21",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_1206_3216Metric.step",
+      "status": "included",
+      "uuid": "e64ff9a2-c5e4-4961-930d-4da60a6cefa9"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R50",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "e8068e13-2ad4-48f7-a4cf-295dd08a4763"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step",
+      "ref": "D6",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Diode_SMD.3dshapes/D_SMA.step",
+      "status": "included",
+      "uuid": "e91ca262-868b-4ab1-a33c-b0384922017b"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C36",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "e9e04b08-7feb-4cb9-bb01-071556a8d1d3"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C42",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "eaa7f665-9759-4c93-a301-4a254b7dcbfc"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R36",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "eaee4e3a-25d2-4da9-a534-dea768ccc4e4"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x06_P2.54mm_Vertical.step",
+      "ref": "J7",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x06_P2.54mm_Vertical.step",
+      "status": "included",
+      "uuid": "eb7e87d8-1a15-4878-88e2-6aa1558ff933"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R10",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "eeea8acb-6027-49af-a938-012c98586a26"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C16",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "f0833445-3214-4767-be92-b520f3e188c1"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "ref": "R2",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "f0fc4345-cbd1-492d-b9c0-b7cef8b1c24e"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "ref": "C37",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+      "status": "included",
+      "uuid": "f237edab-1674-4b19-beae-6f4567fa0145"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_2512_6332Metric.step",
+      "ref": "R17",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_2512_6332Metric.step",
+      "status": "included",
+      "uuid": "fb6af650-2511-4011-960f-98834ec859f9"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.step",
+      "ref": "J4",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Connector_JST.3dshapes/JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.step",
+      "status": "included",
+      "uuid": "fb854440-795b-47c0-8c7b-42be79e7c53f"
+    },
+    {
+      "model_index": 0,
+      "model_path": "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step",
+      "ref": "U4",
+      "resolved_path": "~/.backplane/hub/kicad/10.99.0-bp.17.3/share/kicad/3dmodels/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step",
+      "status": "included",
+      "uuid": "ff58b2d9-4735-4fdb-8a30-d8e50d61a445"
+    }
+  ],
+  "output": "mfg/console/console.glb",
+  "required_refs": [],
+  "schema_version": 1,
+  "summary": {
+    "filtered_dnp": 0,
+    "hidden": 0,
+    "included": 152,
+    "load_failed": 0,
+    "no_model": 9,
+    "substituted": 0,
+    "total_footprints": 161,
+    "unresolved_path": 0
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "method": "What if wing flex and print error both act in the unfavourable direction?\n\nReuse the same synthetic prints as fit.py. Offset the two journal centres by\nthe full calculated flex in addition to the assembly mismatch distribution.\nThis deliberately counts both errors together. It is not a failure rate.\nNo allowance for local burrs, wear, thermal cycling, humidity or time creep.\n",
+  "hashes": {
+    "extra/engineering/fit.py": "d7df8a3a169f61fc83e0cb916e884bdcc4cdec31d614f046894dd2ca788f0aef",
+    "extra/engineering/loaded_fit.py": "d14d5d063330e5ba274763f65954a85a96109b3c2c1da8799337439fdb2b49c4",
+    "extra/engineering/paired_frame.py": "f5d1d59a49370cf33d3e4c27cdb9edb67eb0e4fc6ffb6c29b5e0d738b5dd15b9",
+    "extra/engineering/results/fit.json": "b2ea41aa5dbd8eb2a44c92b554da544193d5bcf42ce6b302ca8461fbc57e1e0a",
+    "extra/engineering/results/grade.json": "debf3f50bb7062929701312fd9e8d78aba9147af4f6e37fe6ca93383155120c4",
+    "extra/engineering/results/paired-frame.json": "75dd9d1c4bd87d4b28d412abe19c96f2ddf25db259f9dd0a63c013fcbd2936a8"
+  },
+  "cases": [
+    {
+      "edge_mm": 10.0,
+      "br_T": 1.24,
+      "force_N": 12.858554751857783,
+      "condition": "restrained",
+      "additional_mismatch_mm": 0.001709905525924978,
+      "journal": {
+        "min_p01_p50_p99_max_mm": [
+          -0.00239,
+          0.1095,
+          0.25308,
+          0.38192,
+          0.47165
+        ],
+        "boundary_mm": 0.06,
+        "fail": 43,
+        "total": 50000
+      },
+      "pocket": {
+        "min_p01_p50_p99_max_mm": [
+          0.12096,
+          0.2301,
+          0.35936,
+          0.485,
+          0.59286
+        ],
+        "boundary_mm": 0.06,
+        "fail": 0,
+        "total": 50000
+      },
+      "all_screened": 49943
+    },
+    {
+      "edge_mm": 10.0,
+      "br_T": 1.24,
+      "force_N": 12.858554751857783,
+      "condition": "compliant with additional external load",
+      "additional_mismatch_mm": 0.22629796213933462,
+      "journal": {
+        "min_p01_p50_p99_max_mm": [
+          -0.11469,
+          -0.00279,
+          0.14078,
+          0.26962,
+          0.35936
+        ],
+        "boundary_mm": 0.06,
+        "fail": 4442,
+        "total": 50000
+      },
+      "pocket": {
+        "min_p01_p50_p99_max_mm": [
+          0.12096,
+          0.2301,
+          0.35936,
+          0.485,
+          0.59286
+        ],
+        "boundary_mm": 0.06,
+        "fail": 0,
+        "total": 50000
+      },
+      "all_screened": 45553
+    },
+    {
+      "edge_mm": 10.0,
+      "br_T": 1.305,
+      "force_N": 14.241961632597949,
+      "condition": "restrained",
+      "additional_mismatch_mm": 0.00170990606690747,
+      "journal": {
+        "min_p01_p50_p99_max_mm": [
+          -0.00239,
+          0.1095,
+          0.25308,
+          0.38192,
+          0.47165
+        ],
+        "boundary_mm": 0.06,
+        "fail": 43,
+        "total": 50000
+      },
+      "pocket": {
+        "min_p01_p50_p99_max_mm": [
+          0.12096,
+          0.2301,
+          0.35936,
+          0.485,
+          0.59286
+        ],
+        "boundary_mm": 0.06,
+        "fail": 0,
+        "total": 50000
+      },
+      "all_screened": 49943
+    },
+    {
+      "edge_mm": 10.0,
+      "br_T": 1.305,
+      "force_N": 14.241961632597949,
+      "condition": "compliant with additional external load",
+      "additional_mismatch_mm": 0.2510093489387817,
+      "journal": {
+        "min_p01_p50_p99_max_mm": [
+          -0.12704,
+          -0.01515,
+          0.12843,
+          0.25727,
+          0.347
+        ],
+        "boundary_mm": 0.06,
+        "fail": 6274,
+        "total": 50000
+      },
+      "pocket": {
+        "min_p01_p50_p99_max_mm": [
+          0.12096,
+          0.2301,
+          0.35936,
+          0.485,
+          0.59286
+        ],
+        "boundary_mm": 0.06,
+        "fail": 0,
+        "total": 50000
+      },
+      "all_screened": 43722
+    },
+    {
+      "edge_mm": 10.1,
+      "br_T": 1.32,
+      "force_N": 15.45730905927579,
+      "condition": "restrained",
+      "additional_mismatch_mm": 0.0017099065422705633,
+      "journal": {
+        "min_p01_p50_p99_max_mm": [
+          -0.00239,
+          0.1095,
+          0.25308,
+          0.38192,
+          0.47165
+        ],
+        "boundary_mm": 0.06,
+        "fail": 43,
+        "total": 50000
+      },
+      "pocket": {
+        "min_p01_p50_p99_max_mm": [
+          0.02096,
+          0.1301,
+          0.25936,
+          0.385,
+          0.49286
+        ],
+        "boundary_mm": 0.06,
+        "fail": 12,
+        "total": 50000
+      },
+      "all_screened": 49933
+    },
+    {
+      "edge_mm": 10.1,
+      "br_T": 1.32,
+      "force_N": 15.45730905927579,
+      "condition": "compliant with additional external load",
+      "additional_mismatch_mm": 0.27271874037484006,
+      "journal": {
+        "min_p01_p50_p99_max_mm": [
+          -0.1379,
+          -0.026,
+          0.11757,
+          0.24641,
+          0.33615
+        ],
+        "boundary_mm": 0.06,
+        "fail": 8338,
+        "total": 50000
+      },
+      "pocket": {
+        "min_p01_p50_p99_max_mm": [
+          0.02096,
+          0.1301,
+          0.25936,
+          0.385,
+          0.49286
+        ],
+        "boundary_mm": 0.06,
+        "fail": 12,
+        "total": 50000
+      },
+      "all_screened": 41657
+    }
+  ]
+}

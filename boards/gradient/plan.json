@@ -1,0 +1,131 @@
+{
+  "paper": "A4",
+  "title": "Gradient plate   /   transverse and axial",
+  "company": "Desktop MRI",
+  "rev": "A",
+  "comments": [
+    "Two identical plates per probe. Fit J1 only."
+  ],
+  "blocks": [
+    {
+      "title": "J1   /   outward face",
+      "color": "blue",
+      "parts": [
+        {
+          "ref": "J1",
+          "lib": "Connector_Generic:Conn_01x04",
+          "at": [
+            0,
+            0
+          ],
+          "value": "XH 4P",
+          "mpn": "B4B-XH-A(LF)(SN)",
+          "fp": "Probe:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+          "fields": {
+            "Manufacturer": "JST",
+            "LCSC": "C144395"
+          }
+        }
+      ],
+      "labels": {
+        "J1.1": "T_IN",
+        "J1.2": "T_OUT",
+        "J1.3": "A_IN",
+        "J1.4": "A_OUT"
+      }
+    },
+    {
+      "title": "T   /   transverse",
+      "color": "teal",
+      "parts": [
+        {
+          "ref": "L1",
+          "lib": "Device:L_Small",
+          "value": "Front winding",
+          "mpn": "PCB-COPPER",
+          "at": [
+            0,
+            0
+          ],
+          "rot": 90,
+          "fp": "NetTie:NetTie-2_SMD_Pad0.5mm"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "L1.1",
+          "net": "T_IN",
+          "stub": 6
+        },
+        {
+          "pin": "L1.2",
+          "net": "T_OUT",
+          "stub": 6
+        }
+      ]
+    },
+    {
+      "title": "A   /   axial",
+      "color": "purple",
+      "parts": [
+        {
+          "ref": "L2",
+          "lib": "Device:L_Small",
+          "value": "Back winding",
+          "mpn": "PCB-COPPER",
+          "at": [
+            0,
+            0
+          ],
+          "rot": 90,
+          "fp": "NetTie:NetTie-2_SMD_Pad0.5mm"
+        }
+      ],
+      "labels": [
+        {
+          "pin": "L2.1",
+          "net": "A_IN",
+          "stub": 6
+        },
+        {
+          "pin": "L2.2",
+          "net": "A_OUT",
+          "stub": 6
+        }
+      ]
+    }
+  ],
+  "netclasses": [
+    {
+      "name": "Transverse",
+      "color": "teal",
+      "nets": [
+        "T_*"
+      ]
+    },
+    {
+      "name": "Axial",
+      "color": "purple",
+      "nets": [
+        "A_*"
+      ]
+    }
+  ],
+  "notes": [
+    "1. L1 and L2 are printed windings. Their net ties mark the copper ends. Do not populate them.",
+    "2. Keep the two headers at the same end of the bore. Both face outward.",
+    "3. Wire T in the same sense and reverse A on the opposite plate.",
+    "4. Use short, current-limited pulses. Check resistance and isolation before connecting."
+  ],
+  "rows": [
+    [
+      "J1   /   outward face",
+      "T   /   transverse",
+      "A   /   axial"
+    ],
+    [
+      "notes",
+      "legend"
+    ]
+  ]
+}

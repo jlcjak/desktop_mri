@@ -1,0 +1,66 @@
+[
+  {
+    "name": "raspberry",
+    "noise": 1,
+    "med": 0.7098614503241968,
+    "dark": 48,
+    "total": 120,
+    "minutes": 29.25
+  },
+  {
+    "name": "raspberry",
+    "noise": 2,
+    "med": 0.7098875925319976,
+    "dark": 53,
+    "total": 120,
+    "minutes": 29.25
+  },
+  {
+    "name": "solid",
+    "noise": 1,
+    "med": 1.3000377075236293,
+    "dark": 0,
+    "total": 120,
+    "minutes": 29.25
+  },
+  {
+    "name": "solid",
+    "noise": 2,
+    "med": 1.3043806643530902,
+    "dark": 0,
+    "total": 120,
+    "minutes": 29.25
+  },
+  {
+    "name": "cucumber",
+    "noise": 1,
+    "med": 0.746429214006209,
+    "dark": 24,
+    "total": 120,
+    "minutes": 29.25
+  },
+  {
+    "name": "cucumber",
+    "noise": 2,
+    "med": 0.7462949352076449,
+    "dark": 40,
+    "total": 120,
+    "minutes": 29.25
+  },
+  {
+    "name": "olive",
+    "noise": 1,
+    "med": 0.8490906154691037,
+    "dark": 3,
+    "total": 120,
+    "minutes": 29.25
+  },
+  {
+    "name": "olive",
+    "noise": 2,
+    "med": 0.8505115807296393,
+    "dark": 15,
+    "total": 120,
+    "minutes": 29.25
+  }
+]

@@ -1,0 +1,255 @@
+{
+  "assumption": "Dry screening of 200 mm CAD ties and 205 mm shop cut. Washer variation assumed +/-0.05 mm. Liner is an exact layer. Other assumptions match tie_stack.py and fit.py. Reference CAD fixed.",
+  "washer_trials": [
+    {
+      "rod_mm": 200,
+      "washer_mm": 0.5,
+      "tip_mm": 0.8,
+      "lead_clearance_mm": 28.03211573080455,
+      "raw": {
+        "trials": 50000,
+        "insufficient_full_nut_height": 3,
+        "under_one_full_pitch": 23577,
+        "under_pitch_with_measurement_guard": 33448
+      },
+      "calibrated": {
+        "trials": 50000,
+        "insufficient_full_nut_height": 0,
+        "under_one_full_pitch": 19090,
+        "under_pitch_with_measurement_guard": 32308
+      }
+    },
+    {
+      "rod_mm": 200,
+      "washer_mm": 0.8,
+      "tip_mm": 0.5,
+      "lead_clearance_mm": 28.03211573080455,
+      "raw": {
+        "trials": 50000,
+        "insufficient_full_nut_height": 775,
+        "under_one_full_pitch": 46322,
+        "under_pitch_with_measurement_guard": 48815
+      },
+      "calibrated": {
+        "trials": 50000,
+        "insufficient_full_nut_height": 8,
+        "under_one_full_pitch": 48531,
+        "under_pitch_with_measurement_guard": 49863
+      }
+    },
+    {
+      "rod_mm": 205,
+      "washer_mm": 0.5,
+      "tip_mm": 3.3,
+      "lead_clearance_mm": 26.59066680117375,
+      "raw": {
+        "trials": 50000,
+        "insufficient_full_nut_height": 0,
+        "under_one_full_pitch": 0,
+        "under_pitch_with_measurement_guard": 0
+      },
+      "calibrated": {
+        "trials": 50000,
+        "insufficient_full_nut_height": 0,
+        "under_one_full_pitch": 0,
+        "under_pitch_with_measurement_guard": 0
+      }
+    },
+    {
+      "rod_mm": 205,
+      "washer_mm": 0.8,
+      "tip_mm": 3.0,
+      "lead_clearance_mm": 26.59066680117375,
+      "raw": {
+        "trials": 50000,
+        "insufficient_full_nut_height": 0,
+        "under_one_full_pitch": 0,
+        "under_pitch_with_measurement_guard": 0
+      },
+      "calibrated": {
+        "trials": 50000,
+        "insufficient_full_nut_height": 0,
+        "under_one_full_pitch": 0,
+        "under_pitch_with_measurement_guard": 0
+      }
+    }
+  ],
+  "journal_trials": [
+    {
+      "film_mm": 0.08,
+      "nominal_gap_mm": 0.74,
+      "raw": {
+        "min_p01_p50_p99_max_mm": [
+          -0.53475,
+          -0.2792,
+          0.05432,
+          0.33895,
+          0.54637
+        ],
+        "boundary_mm": 0.06,
+        "fail": 25887,
+        "total": 50000
+      },
+      "calibrated": {
+        "min_p01_p50_p99_max_mm": [
+          -0.00154,
+          0.11036,
+          0.25393,
+          0.38277,
+          0.4725
+        ],
+        "boundary_mm": 0.06,
+        "fail": 42,
+        "total": 50000
+      }
+    },
+    {
+      "film_mm": 0.09,
+      "nominal_gap_mm": 0.72,
+      "raw": {
+        "min_p01_p50_p99_max_mm": [
+          -0.54475,
+          -0.2892,
+          0.04432,
+          0.32895,
+          0.53637
+        ],
+        "boundary_mm": 0.06,
+        "fail": 27438,
+        "total": 50000
+      },
+      "calibrated": {
+        "min_p01_p50_p99_max_mm": [
+          -0.01154,
+          0.10036,
+          0.24393,
+          0.37277,
+          0.4625
+        ],
+        "boundary_mm": 0.06,
+        "fail": 72,
+        "total": 50000
+      }
+    },
+    {
+      "film_mm": 0.1,
+      "nominal_gap_mm": 0.7,
+      "raw": {
+        "min_p01_p50_p99_max_mm": [
+          -0.55475,
+          -0.2992,
+          0.03432,
+          0.31895,
+          0.52637
+        ],
+        "boundary_mm": 0.06,
+        "fail": 28991,
+        "total": 50000
+      },
+      "calibrated": {
+        "min_p01_p50_p99_max_mm": [
+          -0.02154,
+          0.09036,
+          0.23393,
+          0.36277,
+          0.4525
+        ],
+        "boundary_mm": 0.06,
+        "fail": 129,
+        "total": 50000
+      }
+    }
+  ],
+  "field": [
+    {
+      "Br_T": 1.24,
+      "centre_mT": 36.08735850559048,
+      "f0_Hz": 1536508.7128498915,
+      "mid_section_force_N": 12.858554751900872,
+      "illustrative_tank_V": 34.350985499800025,
+      "idealised_pulse_us": 40.73301959588725
+    },
+    {
+      "Br_T": 1.29,
+      "centre_mT": 37.542493929203005,
+      "f0_Hz": 1598464.7093357744,
+      "mid_section_force_N": 13.916441833141414,
+      "illustrative_tank_V": 34.665887123158925,
+      "idealised_pulse_us": 41.68901318404329
+    },
+    {
+      "Br_T": 1.32,
+      "centre_mT": 38.415575183370514,
+      "f0_Hz": 1635638.307227304,
+      "mid_section_force_N": 14.571244666826278,
+      "illustrative_tank_V": 34.747689774296596,
+      "idealised_pulse_us": 43.33546354638652
+    }
+  ],
+  "long_stock": {
+    "stock_mm": 250,
+    "finish_mm": 205,
+    "max_envelope_test_mm": 206,
+    "gap_to_new_cable_route_at_max_mm": 26.305875432017892,
+    "gap_to_old_cable_route_at_max_mm": 6.588280058203819,
+    "box_checks_at_max": [
+      {
+        "stud": 1,
+        "end": -1,
+        "nearest": "Brass nut",
+        "clearance_mm": 0.8
+      },
+      {
+        "stud": 1,
+        "end": 1,
+        "nearest": "Brass nut (m4 nut:2)",
+        "clearance_mm": 0.8
+      },
+      {
+        "stud": 2,
+        "end": -1,
+        "nearest": "Brass nut (m4 nut:3)",
+        "clearance_mm": 0.8
+      },
+      {
+        "stud": 2,
+        "end": 1,
+        "nearest": "Brass nut (m4 nut:4)",
+        "clearance_mm": 0.8
+      },
+      {
+        "stud": 3,
+        "end": -1,
+        "nearest": "Brass nut (m4 nut:5)",
+        "clearance_mm": 0.8
+      },
+      {
+        "stud": 3,
+        "end": 1,
+        "nearest": "Brass nut (m4 nut:6)",
+        "clearance_mm": 0.8
+      },
+      {
+        "stud": 4,
+        "end": -1,
+        "nearest": "Brass nut (m4 nut:7)",
+        "clearance_mm": 0.8
+      },
+      {
+        "stud": 4,
+        "end": 1,
+        "nearest": "Brass nut (m4 nut:8)",
+        "clearance_mm": 0.8
+      }
+    ]
+  },
+  "hashes": {
+    "substitutions.py": "c1118e751acc876ac7e12c11e5af56dcb5114fe218295995a887468c58cf1511",
+    "tie_stack.py": "e9b199772be02fa1e61a8ea2211cb4e6cd675597f0147ad02ef8174f8274468e",
+    "fit.py": "d7df8a3a169f61fc83e0cb916e884bdcc4cdec31d614f046894dd2ca788f0aef",
+    "radio.py": "35887c8391de0d429ba6480a7d3e9db092bb8b35c1518606258fc7a0aaa58523",
+    "results/magnetic-loads.json": "261416b89f3b8b2aecbdbe731101557d2205c4b5aa80e0a8ee97b10b6f585118",
+    "results/paths-short.json": "441ff570f8938dd9dfbfe190eaabe493284bd5ae2a866b9719349e7aa1b63ae6",
+    "data/assembly.json": "6380caf3ede77a3dc7b8c7088770b62361556eca1fb06d3fc0196a5523666da5"
+  }
+}

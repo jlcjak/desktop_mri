@@ -1,0 +1,197 @@
+{
+  "method": "Simulation only. In-memory transport using the firmware C sequence planner.",
+  "limits": "Exercise the console protocol, real sequence planner, ADC framing and host.\n\nNo instrument, hardware access, USB timing or untestable input is required.\nUses the actual C sequence planner, decodes the control words and RF bit waveform,\nthen emits synthetic ADC records from the existing forward model. The forward\nmodel already incorporates excitation, relaxation and a finite receive window.\nAveraged complex voltage is held over that window in this protocol test.\nThermal noise is filtered with a first-order small-signal chain. There is no\nRF switching model, local interference, connector model or physical USB PHY.\nAll temporary records are private, labelled simulation and removed on exit.\n",
+  "tests": {
+    "profile": {
+      "target_source": "profile.npz",
+      "noise": true,
+      "seed": 8102,
+      "shape": [
+        1,
+        1,
+        7
+      ],
+      "frames": 84,
+      "adc_bytes": 554400,
+      "off_commands": 3,
+      "steps_with_takeup": 0,
+      "range_counts": [
+        91,
+        162
+      ],
+      "max_RF_phase_error_deg": 0.21863772120365826,
+      "normalized_k_error": 0.18311013675566437,
+      "error_over_noise_prediction": 0.9944904557258173,
+      "correlation_to_noiseless_signal": 0.9881057333554383,
+      "max_clipped_fraction": 0.0,
+      "reference_flags": []
+    },
+    "tube": {
+      "target_source": "tube.npz",
+      "noise": true,
+      "seed": 8103,
+      "shape": [
+        9,
+        1,
+        9
+      ],
+      "frames": 648,
+      "adc_bytes": 4276800,
+      "off_commands": 3,
+      "steps_with_takeup": 0,
+      "range_counts": [
+        88,
+        159
+      ],
+      "max_RF_phase_error_deg": 0.0165701965797169,
+      "normalized_k_error": 0.49479871522714725,
+      "error_over_noise_prediction": 0.956916541159042,
+      "correlation_to_noiseless_signal": 0.9841852817367632,
+      "max_clipped_fraction": 0.0,
+      "reference_flags": []
+    },
+    "disk": {
+      "target_source": "disk.npz",
+      "noise": true,
+      "seed": 8104,
+      "shape": [
+        1,
+        9,
+        9
+      ],
+      "frames": 864,
+      "adc_bytes": 5702400,
+      "off_commands": 3,
+      "steps_with_takeup": 2124,
+      "range_counts": [
+        87,
+        163
+      ],
+      "max_RF_phase_error_deg": 0.0165701965797169,
+      "normalized_k_error": 0.30196056055016385,
+      "error_over_noise_prediction": 1.0761769874647469,
+      "correlation_to_noiseless_signal": 0.9775839891694218,
+      "max_clipped_fraction": 0.0,
+      "reference_flags": []
+    },
+    "cross": {
+      "target_source": "cross.npz",
+      "noise": true,
+      "seed": 8105,
+      "shape": [
+        1,
+        9,
+        9
+      ],
+      "frames": 1080,
+      "adc_bytes": 7128000,
+      "off_commands": 3,
+      "steps_with_takeup": 2124,
+      "range_counts": [
+        86,
+        165
+      ],
+      "max_RF_phase_error_deg": 0.0165701965797169,
+      "normalized_k_error": 0.3496228299538758,
+      "error_over_noise_prediction": 0.9964659732932628,
+      "correlation_to_noiseless_signal": 0.976269771299242,
+      "max_clipped_fraction": 0.0,
+      "reference_flags": [
+        2,
+        9
+      ]
+    },
+    "volume": {
+      "target_source": "volume.npz",
+      "noise": true,
+      "seed": 8106,
+      "shape": [
+        7,
+        7,
+        7
+      ],
+      "frames": 5880,
+      "adc_bytes": 38808000,
+      "off_commands": 3,
+      "steps_with_takeup": 2090,
+      "range_counts": [
+        85,
+        165
+      ],
+      "max_RF_phase_error_deg": 0.0165701965797169,
+      "normalized_k_error": 0.5196547716839826,
+      "error_over_noise_prediction": 1.0144492351719088,
+      "correlation_to_noiseless_signal": 0.9760127441893853,
+      "max_clipped_fraction": 0.0,
+      "reference_flags": []
+    },
+    "control": {
+      "target_source": "control.npz",
+      "noise": true,
+      "seed": 8107,
+      "shape": [
+        7,
+        7,
+        7
+      ],
+      "frames": 4900,
+      "adc_bytes": 32340000,
+      "off_commands": 3,
+      "steps_with_takeup": 2090,
+      "range_counts": [
+        87,
+        163
+      ],
+      "max_RF_phase_error_deg": 0.0165701965797169,
+      "normalized_k_error": 0.4328523313540504,
+      "error_over_noise_prediction": 1.0050915589748335,
+      "correlation_to_noiseless_signal": 0.9831965971152236,
+      "max_clipped_fraction": 0.0,
+      "reference_flags": []
+    },
+    "tube_without_noise": {
+      "target_source": "tube.npz",
+      "noise": false,
+      "seed": 8102,
+      "shape": [
+        9,
+        1,
+        9
+      ],
+      "frames": 648,
+      "adc_bytes": 4276800,
+      "off_commands": 3,
+      "steps_with_takeup": 0,
+      "range_counts": [
+        123,
+        126
+      ],
+      "max_RF_phase_error_deg": 0.0165701965797169,
+      "normalized_k_error": 0.31035414631680946,
+      "error_over_noise_prediction": 0.6002097561864373,
+      "correlation_to_noiseless_signal": 0.9606567221371065,
+      "max_clipped_fraction": 0.0,
+      "reference_flags": []
+    }
+  },
+  "plans": 416,
+  "total_frames": 14104,
+  "total_bytes": 93086400,
+  "source_hashes": {
+    "firmware/sequence.c": "275d83a137e36d0ae8e73932cdb8043c287ea91fa46e0f4ee33309d7510ce583",
+    "firmware/sequence.h": "3352409f9eef12ac95105dc8c6fc45306044ffe90496691fca634701f0779c15",
+    "engineering/loopback.py": "b081e9d3ac5983441aa0fb60e67d8250da86845c5797e35122d31c43affcfbf1",
+    "console/leaf.py": "ff050eb85ae8a2f080d7b586641ac75a797b6f3eacfbe4628e42f1b333262f67",
+    "console/imaging.py": "3b55f8fcbf208849b7c61f126712ee1460cd8093f2e758aa2f746f189b9e8766",
+    "console/verify_capture.py": "2f8f58f89369ffa9987ef53c8385cce0217ed0455de2150fb5583f1e5cc46bbd",
+    "console/drift.py": "859e63eafc627ab7799df691fd2fc6fa5ef7c0ecd6963bb3a1d2d753704732d9",
+    "console/presets.py": "720fd3a6624ed3ef259f33858c9c0d8c3d02f4c31b7871cda56cf7bb022d562f",
+    "console/instrument.py": "30af3cd57cdf14ff2834a2e1f94f4d153668db7f3218e203837e54a1c82353f8",
+    "engineering/results/virtual/profile.npz": "a3032a3dd68ed4b5e6bf1e5b5d45291663e81fc95604e1e026d312697212b7a9",
+    "engineering/results/virtual/tube.npz": "8717e1284606b65220d2200f4e911cc76a08f9b75f9781cd607af157154b83a1",
+    "engineering/results/virtual/disk.npz": "9e3a3dac61c7418b0ba20e0c4286fa46038eae9b4143ad31f1e57d3f12068bf1",
+    "engineering/results/virtual/cross.npz": "fd0c27490fe2e1654a4a341a84ef3abf56ca0fed822697059a543fe39711f7c7",
+    "engineering/results/virtual/volume.npz": "9ff54526c627af30f6587db36b205c3e69e62efcd4782d35a3cae786144ecc1a",
+    "engineering/results/virtual/control.npz": "efe38bb68ed6051d923e2283f4d73fd1b3a3d2755a51096b43ce0d681f261d12"
+  }
+}

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desktop MRI · Prototype guide</title>
+<meta name="color-scheme" content="light">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112f30;--muted:#415d5d;--rule:#cbd8d1;--green:#006051;--paper:#f5f6f1;--orange:#813811}
+html{background:var(--paper);color:var(--ink);font:16px/1.49 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body,figure,h1,h2,h3,p{margin:0}a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px;color:#053732}
+:focus-visible{outline:3px solid #2877ad;outline-offset:3px;border-radius:4px}
+main{width:min(1224px,93%);margin:0 auto}
+header,nav,.foot,.top,.actions,.picker{display:flex;align-items:center;gap:12px}
+header{height:74px;border-bottom:1px solid var(--rule);justify-content:space-between}
+.brand{font-size:1.04rem;display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:-.03em}
+.brand svg{height:33px;width:33px;color:var(--green)}
+nav{gap:26px;font-size:.88rem;font-weight:560}
+nav a,.actions a,.foot a{text-decoration:none}
+nav a:hover,.actions a:hover,.foot a:hover{text-decoration:underline}
+.hold{background:#ffead9;color:var(--orange);border-radius:24px;padding:7px 14px;display:inline-flex;align-items:center;gap:8px;font-size:.81rem;font-weight:660}
+.hold i{width:7px;height:7px;background:#a1461f;border-radius:50%}
+.hero{display:grid;grid-template-columns:minmax(0,1.91fr) minmax(277px,1fr);align-items:center;gap:clamp(23px,3.8vw,60px);padding:36px 0 32px}
+h1{font-size:clamp(2.45rem,3.8vw,3.5rem);line-height:1.07;letter-spacing:-.056em;font-weight:610;text-wrap:balance}
+h2{font-size:clamp(1.52rem,2.4vw,2rem);line-height:1.13;font-weight:605;letter-spacing:-.045em}
+h3{font-size:1.03rem;font-weight:645;line-height:1.3}
+.tiny{color:var(--green);text-transform:uppercase;letter-spacing:.11em;font-size:.715rem;font-weight:700}
+.intro .tiny{margin-bottom:13px}
+.intro p:not(.tiny){margin-top:17px;color:var(--muted);max-width:37ch;font-size:1.01rem}
+.intro .actions{margin-top:25px;align-items:flex-start;flex-direction:column;gap:14px;font-weight:600;font-size:.965rem}
+.actions a:first-child{color:white;background:var(--green);border-radius:9px;padding:11px 18px;font-weight:600}
+.actions a span{padding-left:12px}
+.media{position:relative;aspect-ratio:16/9;isolation:isolate;border-radius:21px;overflow:hidden;background:#ecefeb}
+video{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+button{color:inherit;font:inherit;cursor:pointer}
+#start{position:absolute;top:50%;left:33%;transform:translate(-50%,-50%);border:1px solid #ffffff99;border-radius:100%;background:#102e2dd9;color:white;width:66px;height:66px;display:grid;place-items:center;box-shadow:0 6px 22px #09292835}
+#start[hidden]{display:none}
+#start svg{width:24px;height:24px;margin-left:4px}
+#start:hover{background:#006051}
+.picker{padding-top:12px;gap:6px;flex-wrap:wrap;font-size:.8rem}
+.picker button{border:1px solid transparent;border-radius:22px;padding:7px 13px;background:transparent;color:var(--muted);font-weight:550}
+.picker button[aria-pressed=true]{color:var(--green);background:#e2eee7;border-color:#bad3c5}
+.picker button:hover{border-color:var(--rule)}
+.picker a{margin-left:auto;font-size:.8rem}
+#caption{display:block;margin-top:8px;color:var(--muted);font-size:.84rem;min-height:2.9em}
+.notice{background:#fff1e5;color:#613313;border:1px solid #efd5bd;border-radius:13px;padding:18px 22px;display:grid;grid-template-columns:160px 1fr auto;align-items:center;gap:20px;font-size:.91rem}
+.notice a{color:var(--orange);font-weight:610}
+.notice strong{font-size:1rem}
+.top{justify-content:space-between;padding:40px 0 20px;align-items:baseline}
+.top span{font-size:.86rem;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.item{border:1px solid #d5ded8;border-radius:15px;overflow:hidden;background:#fff;color:inherit;text-decoration:none}
+.item img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;background:#ecefea}
+.item:last-child img{object-fit:contain;background:#e1e2dd}
+.item div{padding:18px 20px}
+.item p{font-size:.88rem;color:var(--muted);margin-top:6px}
+.item h3 span{color:var(--green);float:right}
+.item:hover{border-color:#90b3a5}
+.columns{display:grid;grid-template-columns:repeat(3,1fr);column-gap:28px;padding-bottom:38px}
+.columns section{padding-top:16px;border-top:2px solid #296d62}
+.columns a{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding:11px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:.906rem}
+.columns a:hover{text-decoration:underline}
+.columns h3{margin-bottom:8px}
+.columns small{color:var(--muted);font:600 .69rem/1.35 ui-monospace,monospace;text-align:right}
+.foot{justify-content:space-between;font-size:.8rem;color:var(--muted);padding:22px 0;border-top:1px solid var(--rule)}
+.foot p{max-width:88ch}
+@media(max-width:940px){.hero{grid-template-columns:1.6fr 1fr;gap:22px}.intro p:not(.tiny){font-size:.92rem}.intro .actions{margin-top:17px}.picker button{padding:6px 10px}.notice{grid-template-columns:1fr;gap:5px}}
+@media(max-width:760px){.hero,.columns,.gallery{grid-template-columns:1fr}.hero{padding:22px 0}.intro{grid-row:1}.intro h1{font-size:2.21rem}.intro p:not(.tiny){max-width:none;margin-top:9px}.intro .actions{flex-direction:row;align-items:center;flex-wrap:wrap;gap:10px 19px;font-size:.86rem}.actions a:first-child{padding:9px 13px}.actions a span{padding-left:6px}.top span,nav>a:not(.hold){display:none}.columns{row-gap:24px}.item div{padding:16px}.foot{flex-wrap:wrap}.notice{padding:15px 17px}.picker{gap:3px}.picker button{padding:6px 8px}#start{width:49px;height:49px}header{height:65px}.hold{padding:6px 11px}.gallery{gap:14px}.top{padding:30px 0 16px}.intro .tiny{margin-bottom:9px}}
+</style></head>
+<body><main>
+<header>
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor"><circle cx="20" cy="20" r="17" stroke-width="3"/><circle cx="20" cy="20" r="12" stroke-width="2.5" stroke-dasharray="3.1 1.61"/><circle cx="20" cy="20" r="6.8" stroke-width="2.7"/></svg>Desktop MRI</div>
+<nav aria-label="Page links"><a href="#parts">Assembly</a><a href="#bench">Build files</a><a href="#review" class="hold"><i></i>Order on hold</a></nav>
+</header>
+<section class="hero">
+<figure>
+<div class="media">
+<video id="film" playsinline muted loop controls preload="metadata" poster="extra/media/desktop-mri.png" src="extra/media/desktop-mri.mp4" aria-label="Desktop MRI and an ideal reconstruction of a thick leaf" aria-describedby="caption"></video>
+<button id="start" type="button" aria-label="Play selected film"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 2L22 12 5 22Z"/></svg></button>
+</div>
+<div class="picker" role="group" aria-label="Choose a film">
+<button aria-pressed="true" data-path="extra/media/desktop-mri.mp4">Leaf</button>
+<button aria-pressed="false" data-path="extra/media/inside.mp4">Cutaway</button>
+<button aria-pressed="false" data-path="extra/media/loading.mp4">Loading</button>
+<a href="extra/media/desktop-mri.mp4" id="download" download>Save MP4 ↓</a>
+</div>
+<figcaption id="caption" aria-live="polite">The bright leaf is an ideal reconstruction. The coarse 7 × 7 × 7 simulation in the scan viewer is a closer estimate of the proposed machine’s output.</figcaption>
+</figure>
+<div class="intro">
+<p class="tiny">Tabletop prototype &nbsp; / &nbsp; Simulation</p>
+<h1>One motor turns the sample.</h1>
+<p>Four rings of magnets stay fixed. A copper coil listens for a faint echo from water. Two pairs of printed coils encode position across and along the tube.</p>
+<p>The films compress the motion. A full leaf scan would take at least 73 minutes. All images are simulated.</p>
+<div class="actions"><a href="extra/assembly-viewer.html">Inspect the assembly<span>→</span></a><a href="extra/scan-lab.html">Explore simulated scans<span>→</span></a></div>
+</div>
+</section>
+<aside id="review" class="notice"><strong>Hold the order</strong><p>The fab preview, discontinued flash and magnet grade remain unresolved. Several deliveries run past 3 January 2027. The retail cart is a guest session. Nothing has been purchased.</p><a href="extra/build/order-notes.pdf">Order notes ↗</a></aside>
+<div class="top" id="parts"><h2>Inside the machine</h2><span>Open any view at full resolution</span></div>
+<section class="gallery" aria-label="Studio views">
+<a class="item" href="extra/media/machine.png"><img alt="Motor, four magnet trays, sample and controller on a plywood base" src="extra/media/machine.png"><div><h3>On the bench <span>↗</span></h3><p>360 × 210 mm of plywood. The sample channel measures 15.8 mm across before padding.</p></div></a>
+<a class="item" href="extra/media/parts.png"><img loading="lazy" alt="Exploded layout of printed and purchased parts" src="extra/media/parts.png"><div><h3>Parts layout <span>↗</span></h3><p>38 installed prints, three assembly aids and 64 permanent magnets in four trays.</p></div></a>
+<a class="item" href="extra/media/boards.png"><img loading="lazy" alt="One populated controller PCB and two gradient PCBs" src="extra/media/boards.png"><div><h3>Two board designs <span>↗</span></h3><p>One USB console and two identical gradient boards. All three use two copper layers.</p></div></a>
+</section>
+<div class="top" id="bench"><h2>Build files</h2><span>Start with the unpowered fit gauges</span></div>
+<div class="columns">
+<section><h3>Mechanical</h3>
+<a href="extra/build/build-guide.pdf">Illustrated bench guide<small>20 PP</small></a>
+<a href="mech/motorized_open.step">Reference assembly<small>STEP</small></a>
+<a href="extra/print/01-gauges.3mf">First print · Fit gauges<small>3MF</small></a>
+<a href="extra/build/print-queue.pdf">Full print queue<small>PDF</small></a>
+<a href="extra/build/base-template.pdf">Plywood template<small>PDF</small></a>
+<a href="extra/build/retention.pdf">Insert retention<small>PDF</small></a>
+</section>
+<section><h3>Field and electronics</h3>
+<a href="extra/build/pole-template.pdf">Pole positions<small>PDF</small></a>
+<a href="extra/build/field-check.pdf">Five Hall readings<small>PDF</small></a>
+<a href="mfg/console/console-schematic.pdf">Console schematic<small>PDF</small></a>
+<a href="mfg/gradient/gradient-schematic.pdf">Gradient schematic<small>PDF</small></a>
+<a href="extra/build/placement-guide.pdf">Placement guide<small>PDF</small></a>
+<a href="extra/build/echo-test.pdf">First water test<small>PDF</small></a>
+</section>
+<section><h3>Evidence and sourcing</h3>
+<a href=".backplane/review.md">Manufacturing review<small>MD</small></a>
+<a href="extra/engineering/README.md">Simulations and limits<small>MD</small></a>
+<a href="extra/console/README.md">USB software guide<small>MD</small></a>
+<a href="extra/sourcing/retail.csv">Guest cart snapshot<small>CSV</small></a>
+<a href="extra/sourcing/alternatives.csv">Other sources<small>CSV</small></a>
+<a href="mfg/parts-stock.csv">Parts and stock<small>CSV</small></a>
+</section></div>
+<footer class="foot"><p>Inanimate samples only. Keep the magnets packed during fit testing. The powered system requires qualified supervision. Read the precautions on page 2 of the bench guide.</p><a href="README.md">Project notes ↗</a></footer>
+</main>
+<script>
+const film=document.querySelector('#film'),start=document.querySelector('#start'),caption=document.querySelector('#caption'),download=document.querySelector('#download');
+const messages=[caption.textContent,'The motor drives the slotted coupling and barrel. The specimen turns in steps while the RF winding and both printed gradient coils stay stationary.','The split insert carries a thick leaf. This animation shows the printed blanks. The real parts require shims and a retaining pin before rotation.'];
+film.controls=false;
+start.onclick=()=>film.play().catch(()=>{start.hidden=false;film.controls=true});
+film.onplay=()=>{start.hidden=true;film.controls=true};
+film.onpause=()=>start.hidden=false;
+const buttons=Array.from(document.querySelectorAll('.picker button'));
+buttons.forEach((b,i)=>b.onclick=()=>{
+ buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ caption.textContent=messages[i];
+ film.removeAttribute('poster');film.setAttribute('aria-label',b.textContent+' animation');film.src=b.dataset.path;download.href=b.dataset.path;
+ film.play().catch(()=>{start.hidden=false});
+});
+</script></body></html>
